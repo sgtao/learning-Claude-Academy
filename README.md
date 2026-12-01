@@ -18,6 +18,7 @@ Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy�
 03_outputs/
 ├── README.md              この地図
 ├── 00_index.md            索引（表は ledger.csv から自動で作る。表の外の文章は手で直してよい）
+├── CHANGELOG.md           版の記録（0.0.1〜）
 ├── ledger.csv             台帳。全 73 ページの ID・場所・状態・検査結果・学習済みの日（正本）
 ├── tools/                 台帳・索引・検査・参照のスクリプト（tools/README.md）
 ├── .work/                 構造を移したときのスクリプト（migrate-page-structure.sh。一度きり）
