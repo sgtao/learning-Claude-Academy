@@ -31,6 +31,16 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(tpl, self.text)                              # ひな形は、今の索引の形
         self.assertEqual(b.update_index(tpl, self.rows), tpl)
 
+    def test_course_sections_are_headed_course_and_ordered_c1_to_c4(self):
+        """コースの節は「## コース cN_…」で、c1→c2→c3→c4 の順。ステップの節の後ろに並ぶ。"""
+        heads = [l for l in self.text.split("\n") if l.startswith("## ")]
+        courses = [h for h in heads if h.startswith("## コース ")]
+        self.assertEqual([h.split()[2].split("_")[0] for h in courses], ["c1", "c2", "c3", "c4"])
+        self.assertFalse([h for h in heads if h.startswith("## 分野 ")])
+        last_step = max(i for i, h in enumerate(heads) if h.startswith("## ステップ "))
+        self.assertTrue(all(heads.index(h) > last_step for h in courses))
+        self.assertEqual(list(b.step_sections(self.rows))[-4:], sorted(k for k in b.step_sections(self.rows) if k.startswith("c")))
+
     def test_hand_edits_outside_the_tables_survive(self):
         edited = (self.text.replace("# 学習メモ 索引（Claude Academy）", "# 学習メモ 索引（手で直した題）\n\n手書きの補足。")
                   .replace("## note", "## 手書きの節").replace("手で直さない", "表以外は手で直してよい"))

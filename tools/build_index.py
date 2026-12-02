@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """台帳（ledger.csv）から、索引（00_index.md）と、各ステップ・各まとまりの README の台帳の表を作る。
 
-索引（00_index.md）は、「## ステップ N：…」の節の表だけを書き換える。表の外の文章（見出し・注記・フォルダの見方）は、
+索引（00_index.md）は、「## ステップ N：…」「## コース cN_…：…」の節の表だけを書き換える。表の外の文章（見出し・注記・フォルダの見方）は、
 手で直してよく、このスクリプトは触らない。索引が無いときだけ、ひな形（index_text）から作る。
 
 使い方:  python3 tools/build_index.py          書き込む
@@ -37,16 +37,19 @@ def table(rows, base):
 NOTE = "> このファイルは `tools/build_index.py` が `ledger.csv` から作る。手で直さない（直すなら `ledger.csv`）。"
 
 
-# v0-0-2：コースの分野（c1_〜c4_）は「分野」、従来のステップは「ステップ」と書く
+# v0-0-2：コース（c1_〜c4_）の節は「コース」、従来のステップは「ステップ」と書く
 def label(s):
-    return "分野" if s.startswith("c") else "ステップ"
+    return "コース" if s.startswith("c") else "ステップ"
 
 
 def step_sections(rows):
+    """節ごとの行。従来のステップは台帳の順、コース（c1_〜c4_）はその後ろに c1→c2→c3→c4 の順。"""
     by = OrderedDict()
     for r in rows:
         by.setdefault(r["step"], []).append(r)
-    return by
+    steps = [k for k in by if not k.startswith("c")]
+    courses = sorted(k for k in by if k.startswith("c"))
+    return OrderedDict((k, by[k]) for k in steps + courses)
 
 
 COURSES_GUIDE = """### もう 1 つの木：`courses/`（コースごとの木）
@@ -112,7 +115,7 @@ def update_index(old, rows):
         tbl = table(rs, ROOT).split("\n")
         at = next((i for i, l in enumerate(lines) if l.startswith(head)), None)
         if at is None:
-            ends = [i for i, l in enumerate(lines) if l.startswith("## ステップ ") or l.startswith("## 分野 ")]
+            ends = [i for i, l in enumerate(lines) if l.startswith("## ステップ ") or l.startswith("## コース ")]
             pos = len(lines)
             if ends:                                       # 最後のステップの節の終わり（次の「## 」の手前）
                 pos = next((i for i in range(ends[-1] + 1, len(lines)) if lines[i].startswith("## ")), len(lines))
