@@ -122,7 +122,7 @@
 |---|---|---|---|---|---|---|
 | c2-09 | [サブエージェント入門](courses/c2_products/09_introduction-to-subagents/00_course-overview/README.md) | 45 | 学習・ビジネス | 完了 |  | コース単位。レッスン 4 件を取得・連結し、解説メモ 5 本・スライド 8 枚を作成（レッスンは lessons.csv で管理） |
 | c2-06 | [実践Claude Code](courses/c2_products/06_claude-code-in-action/00_course-overview/README.md) | 60 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 29402 字）。解説メモ・スライドは未作成 |
-| c2-07 | [Model Context Protocol入門](courses/c2_products/07_introduction-to-model-context-protocol/00_course-overview/README.md) | 60 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 17058 字）。解説メモ・スライドは未作成 |
+| c2-07 | [Model Context Protocol入門](courses/c2_products/07_introduction-to-model-context-protocol/00_course-overview/README.md) | 60 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 17058 字）。解説メモ・スライドは未作成 |
 | c2-08 | [Model Context Protocol: 高度なトピック](courses/c2_products/08_model-context-protocol-advanced-topics/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 2449 字）。解説メモ・スライドは未作成 |
 | c2-10 | [Agent Skills入門](courses/c2_products/10_introduction-to-agent-skills/00_course-overview/README.md) | 60 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 19014 字）。解説メモ・スライドは未作成 |
 | c2-11 | [AIネイティブSDLCプレイブック](courses/c2_products/11_ai-native-sdlc-playbook/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 55363 字）。解説メモ・スライドは未作成 |
