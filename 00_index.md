@@ -140,7 +140,7 @@
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
 |---|---|---|---|---|---|---|
-| c3-15 | [効果的な人間とエージェントのチームを構築する（ベータ）](courses/c3_ai-fluency/15_building-effective-human-agent-teams/00_course-overview/README.md) | 45 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 7014 字）。解説メモ・スライドは未作成 |
+| c3-15 | [効果的な人間とエージェントのチームを構築する（ベータ）](courses/c3_ai-fluency/15_building-effective-human-agent-teams/00_course-overview/README.md) | 45 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 7014 字）。解説メモ・スライドは未作成 |
 | c3-16 | [ビルダーのためのAI活用力](courses/c3_ai-fluency/16_ai-fluency-for-builders/00_course-overview/README.md) | 180 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 11839 字）。解説メモ・スライドは未作成 |
 | c3-17 | [クリエイティブワークのためのAI活用力](courses/c3_ai-fluency/17_ai-fluency-for-creative-work/00_course-overview/README.md) | 300 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 6800 字）。解説メモ・スライドは未作成 |
 | c3-18 | [教育者のためのAI活用力](courses/c3_ai-fluency/18_ai-fluency-for-educators/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 7494 字）。解説メモ・スライドは未作成 |
