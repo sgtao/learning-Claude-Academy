@@ -1,0 +1,3829 @@
+{
+ "index": [
+  {
+   "slug": "claude-101",
+   "card": [
+    "Claude 101",
+    "·",
+    "13 レッスン · 1 クイズ",
+    "·",
+    "2.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "13 レッスン · 1 クイズ",
+    "·",
+    "2.5 時間"
+   ],
+   "cat": "旅を始める"
+  },
+  {
+   "slug": "claude-code-101",
+   "card": [
+    "Claude Code 101",
+    "·",
+    "12 レッスン · 1 クイズ",
+    "·",
+    "1.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "12 レッスン · 1 クイズ",
+    "·",
+    "1.5 時間"
+   ],
+   "cat": "旅を始める"
+  },
+  {
+   "slug": "introduction-to-claude-cowork",
+   "card": [
+    "Claude Cowork入門",
+    "·",
+    "14 レッスン · 1 クイズ",
+    "·",
+    "2.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "14 レッスン · 1 クイズ",
+    "·",
+    "2.5 時間"
+   ],
+   "cat": "旅を始める"
+  },
+  {
+   "slug": "introduction-to-claude-tag",
+   "card": [
+    "Claude Tag入門",
+    "·",
+    "11 レッスン · 1 クイズ",
+    "·",
+    "2.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "11 レッスン · 1 クイズ",
+    "·",
+    "2.5 時間"
+   ],
+   "cat": "旅を始める"
+  },
+  {
+   "slug": "claude-platform-101",
+   "card": [
+    "Claude Platform 101",
+    "·",
+    "13 レッスン · 1 クイズ",
+    "·",
+    "1.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "13 レッスン · 1 クイズ",
+    "·",
+    "1.5 時間"
+   ],
+   "cat": "旅を始める"
+  },
+  {
+   "slug": "claude-code-in-action",
+   "card": [
+    "実践Claude Code",
+    "·",
+    "9 レッスン · 1 クイズ",
+    "·",
+    "1 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "9 レッスン · 1 クイズ",
+    "·",
+    "1 時間"
+   ],
+   "cat": "製品を学ぶ"
+  },
+  {
+   "slug": "introduction-to-model-context-protocol",
+   "card": [
+    "Model Context Protocol入門",
+    "·",
+    "10 レッスン · 1 クイズ",
+    "·",
+    "1 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "10 レッスン · 1 クイズ",
+    "·",
+    "1 時間"
+   ],
+   "cat": "製品を学ぶ"
+  },
+  {
+   "slug": "model-context-protocol-advanced-topics",
+   "card": [
+    "Model Context Protocol: 高度なトピック",
+    "·",
+    "11 レッスン · 1 クイズ",
+    "·",
+    "1.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "11 レッスン · 1 クイズ",
+    "·",
+    "1.5 時間"
+   ],
+   "cat": "製品を学ぶ"
+  },
+  {
+   "slug": "introduction-to-subagents",
+   "card": [
+    "サブエージェント入門",
+    "·",
+    "4 レッスン",
+    "·",
+    "45 分"
+   ],
+   "cat": "製品を学ぶ"
+  },
+  {
+   "slug": "introduction-to-agent-skills",
+   "card": [
+    "Agent Skills入門",
+    "·",
+    "6 レッスン",
+    "·",
+    "1 時間"
+   ],
+   "cat": "製品を学ぶ"
+  },
+  {
+   "slug": "ai-native-sdlc-playbook",
+   "card": [
+    "AIネイティブSDLCプレイブック",
+    "·",
+    "14 レッスン",
+    "·",
+    "1.5 時間"
+   ],
+   "cat": "製品を学ぶ"
+  },
+  {
+   "slug": "deploying-claude-enterprise-with-confidence",
+   "card": [
+    "Claude Enterpriseを自信を持って導入する：ロールアウトを形作る5つの決定",
+    "·",
+    "14 レッスン · 1 クイズ",
+    "·",
+    "2.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "14 レッスン · 1 クイズ",
+    "·",
+    "2.5 時間"
+   ],
+   "cat": "製品を学ぶ"
+  },
+  {
+   "slug": "ai-fluency-framework-foundations",
+   "card": [
+    "AI活用力：フレームワーク&基礎",
+    "·",
+    "14 レッスン · 1 クイズ",
+    "·",
+    "4 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "14 レッスン · 1 クイズ",
+    "·",
+    "4 時間"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "ai-capabilities-and-limitations",
+   "card": [
+    "AIの能力と限界",
+    "·",
+    "13 レッスン · 1 クイズ",
+    "·",
+    "3.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "13 レッスン · 1 クイズ",
+    "·",
+    "3.5 時間"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "building-effective-human-agent-teams",
+   "card": [
+    "効果的な人間とエージェントのチームを構築する（ベータ）",
+    "·",
+    "5 レッスン · 1 クイズ",
+    "·",
+    "45 分",
+    "·",
+    "修了バッジ",
+    "·",
+    "5 レッスン · 1 クイズ",
+    "·",
+    "45 分"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "heading": "AI Fluency、あなたの世界のために",
+   "level": 3,
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "ai-fluency-for-builders",
+   "card": [
+    "ビルダー向け",
+    "9 レッスン · 1 クイズ"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "ai-fluency-for-creative-work",
+   "card": [
+    "クリエイティブな作業向け",
+    "8 レッスン · 1 クイズ"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "ai-fluency-for-educators",
+   "card": [
+    "教育者向け",
+    "4 レッスン · 1 クイズ"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "ai-fluency-for-k-12-educators",
+   "card": [
+    "幼稚園〜高校の教育者向け",
+    "10 レッスン · 1 クイズ"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "ai-fluency-for-pk-12-train-the-trainer",
+   "card": [
+    "幼稚園〜高校のトレーナー育成向け",
+    "4 レッスン"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "teaching-ai-fluency",
+   "card": [
+    "ファシリテーター向け",
+    "7 レッスン · 1 クイズ"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "ai-fluency-for-nonprofits",
+   "card": [
+    "非営利団体向け",
+    "9 レッスン · 1 クイズ"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "ai-fluency-for-small-businesses",
+   "card": [
+    "中小企業向け",
+    "8 レッスン · 1 クイズ"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "ai-fluency-for-students",
+   "card": [
+    "学生向け",
+    "5 レッスン · 1 クイズ"
+   ],
+   "cat": "AI に精通する"
+  },
+  {
+   "slug": "building-with-the-claude-api",
+   "card": [
+    "Claude APIで構築する",
+    "·",
+    "67 レッスン · 8 クイズ",
+    "·",
+    "9 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "67 レッスン · 8 クイズ",
+    "·",
+    "9 時間"
+   ],
+   "cat": "API で構築する"
+  },
+  {
+   "slug": "tool-use-with-the-messages-api",
+   "card": [
+    "Messages API を使ったツール使用",
+    "·",
+    "9 レッスン · 1 クイズ",
+    "·",
+    "1.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "9 レッスン · 1 クイズ",
+    "·",
+    "1.5 時間"
+   ],
+   "cat": "API で構築する"
+  },
+  {
+   "slug": "introduction-to-evals",
+   "card": [
+    "評価（Evals）入門",
+    "·",
+    "4 レッスン · 1 クイズ",
+    "·",
+    "1 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "4 レッスン · 1 クイズ",
+    "·",
+    "1 時間"
+   ],
+   "cat": "API で構築する"
+  },
+  {
+   "slug": "claude-with-amazon-bedrock",
+   "card": [
+    "Amazon BedrockでのClaude",
+    "·",
+    "65 レッスン · 8 クイズ",
+    "·",
+    "8 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "65 レッスン · 8 クイズ",
+    "·",
+    "8 時間"
+   ],
+   "cat": "API で構築する"
+  },
+  {
+   "slug": "claude-with-google-cloud-s-vertex-ai",
+   "card": [
+    "Google Cloud上のClaude",
+    "·",
+    "66 レッスン · 9 クイズ",
+    "·",
+    "8.5 時間",
+    "·",
+    "修了バッジ",
+    "·",
+    "66 レッスン · 9 クイズ",
+    "·",
+    "8.5 時間"
+   ],
+   "cat": "API で構築する"
+  }
+ ],
+ "courses": [
+  {
+   "title": "Claude 101",
+   "desc": "Claude を日常業務で使うための方法を、初めての会話や効果的なプロンプト作成から、プロジェクト、アーティファクト、Skills、連携ツールまで学びます。",
+   "lessons_label": "13 レッスン",
+   "time_label": "2.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "what-is-claude",
+     "title": "Claudeとは?",
+     "kind": "lesson",
+     "section": "Claude を知る"
+    },
+    {
+     "slug": "your-first-conversation-with-claude",
+     "title": "Claudeとの最初の会話",
+     "kind": "lesson",
+     "section": "Claude を知る"
+    },
+    {
+     "slug": "getting-better-results",
+     "title": "より良い結果を得る",
+     "kind": "lesson",
+     "section": "Claude を知る"
+    },
+    {
+     "slug": "claude-desktop-app-chat-cowork-code",
+     "title": "デスクトップでのClaudeの使い方",
+     "kind": "lesson",
+     "section": "Claude を知る"
+    },
+    {
+     "slug": "introduction-to-projects",
+     "title": "プロジェクト入門",
+     "kind": "lesson",
+     "section": "作業とナレッジを整理する"
+    },
+    {
+     "slug": "creating-with-artifacts",
+     "title": "アーティファクトで作成する",
+     "kind": "lesson",
+     "section": "作業とナレッジを整理する"
+    },
+    {
+     "slug": "working-with-skills",
+     "title": "Skillsの活用",
+     "kind": "lesson",
+     "section": "作業とナレッジを整理する"
+    },
+    {
+     "slug": "connecting-your-tools",
+     "title": "ツールを接続する",
+     "kind": "lesson",
+     "section": "Claude の活用範囲を広げる"
+    },
+    {
+     "slug": "enterprise-search",
+     "title": "Enterprise search",
+     "kind": "lesson",
+     "section": "Claude の活用範囲を広げる"
+    },
+    {
+     "slug": "research-mode-for-deep-dives",
+     "title": "深掘り調査のためのリサーチ機能",
+     "kind": "lesson",
+     "section": "Claude の活用範囲を広げる"
+    },
+    {
+     "slug": "claude-in-action-use-cases-by-role",
+     "title": "Claudeの活用例：職種別ユースケース",
+     "kind": "lesson",
+     "section": "すべてを統合する"
+    },
+    {
+     "slug": "other-ways-to-work-with-claude",
+     "title": "Claudeで作業するその他の方法",
+     "kind": "lesson",
+     "section": "すべてを統合する"
+    },
+    {
+     "slug": "what-s-next",
+     "title": "次のステップ",
+     "kind": "lesson",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "certificate-of-completion",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "まとめとバッジ"
+    }
+   ],
+   "slug": "claude-101",
+   "url": "https://academy.claude.com/ja/courses/claude-101"
+  },
+  {
+   "title": "Claude Code 101",
+   "desc": "コードベースでClaude Codeを使用すれば、午後丸々かかっていたタスクも1回のセッションで 完了できます。",
+   "lessons_label": "12 レッスン",
+   "time_label": "1.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "what-is-claude-code",
+     "title": "Claude Codeとは？",
+     "kind": "lesson",
+     "section": "Claude Codeとは？"
+    },
+    {
+     "slug": "how-claude-code-works",
+     "title": "Claude Codeの仕組み",
+     "kind": "lesson",
+     "section": "Claude Codeとは？"
+    },
+    {
+     "slug": "installing-claude-code",
+     "title": "Claude Codeのインストール",
+     "kind": "lesson",
+     "section": "最初のプロンプト"
+    },
+    {
+     "slug": "your-first-prompt",
+     "title": "初めてのプロンプト",
+     "kind": "lesson",
+     "section": "最初のプロンプト"
+    },
+    {
+     "slug": "the-explore-plan-code-commit-workflow",
+     "title": "探索 → 計画 → コーディング → コミットのワークフロー",
+     "kind": "lesson",
+     "section": "日常のワークフロー"
+    },
+    {
+     "slug": "context-management",
+     "title": "コンテキスト管理",
+     "kind": "lesson",
+     "section": "日常のワークフロー"
+    },
+    {
+     "slug": "code-review",
+     "title": "コードレビュー",
+     "kind": "lesson",
+     "section": "日常のワークフロー"
+    },
+    {
+     "slug": "the-claude-md-file",
+     "title": "CLAUDE.mdファイル",
+     "kind": "lesson",
+     "section": "Claude Codeをカスタマイズする"
+    },
+    {
+     "slug": "subagents",
+     "title": "サブエージェント",
+     "kind": "lesson",
+     "section": "Claude Codeをカスタマイズする"
+    },
+    {
+     "slug": "skills",
+     "title": "Skills",
+     "kind": "lesson",
+     "section": "Claude Codeをカスタマイズする"
+    },
+    {
+     "slug": "mcp",
+     "title": "MCP",
+     "kind": "lesson",
+     "section": "Claude Codeをカスタマイズする"
+    },
+    {
+     "slug": "hooks",
+     "title": "フック",
+     "kind": "lesson",
+     "section": "Claude Codeをカスタマイズする"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "Claude Codeをカスタマイズする"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "Claude Codeをカスタマイズする"
+    }
+   ],
+   "slug": "claude-code-101",
+   "url": "https://academy.claude.com/ja/courses/claude-code-101"
+  },
+  {
+   "title": "Claude Cowork入門",
+   "desc": "Cowork内でClaudeに複数ステップの作業を委任します。ワークスペースのセットアップ、コンテキストの提供、タスクループの実行、そしてリサーチ、ドキュメント、ブラウザタスク向けのプラグインの使用方法を学びます。",
+   "lessons_label": "14 レッスン",
+   "time_label": "2.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "what-is-cowork",
+     "title": "Claude Coworkとは",
+     "kind": "lesson",
+     "section": "Claude Coworkを知る"
+    },
+    {
+     "slug": "getting-set-up",
+     "title": "Claude Coworkのセットアップ",
+     "kind": "lesson",
+     "section": "Claude Coworkを知る"
+    },
+    {
+     "slug": "scheduled-tasks",
+     "title": "Claude Coworkでできること",
+     "kind": "lesson",
+     "section": "Claude Coworkを知る"
+    },
+    {
+     "slug": "the-task-loop",
+     "title": "Claude Cowork に最初のタスクを任せる",
+     "kind": "lesson",
+     "section": "Claude Coworkを知る"
+    },
+    {
+     "slug": "research-analysis-at-scale",
+     "title": "より速く、より良い結果を得る",
+     "kind": "lesson",
+     "section": "Claude Coworkを自分仕様にする"
+    },
+    {
+     "slug": "giving-cowork-context",
+     "title": "標準コンテキスト：グローバル指示とプロジェクト",
+     "kind": "lesson",
+     "section": "Claude Coworkを自分仕様にする"
+    },
+    {
+     "slug": "file-document-tasks",
+     "title": "Skills: あなたのやり方をClaude Coworkに教える",
+     "kind": "lesson",
+     "section": "Claude Coworkを自分仕様にする"
+    },
+    {
+     "slug": "plugins-cowork-as-a-specialist",
+     "title": "プラグイン：チームの専門知識を形式化する",
+     "kind": "lesson",
+     "section": "Claude Coworkを自分仕様にする"
+    },
+    {
+     "slug": "claude-in-chrome",
+     "title": "Claude in Chrome",
+     "kind": "lesson",
+     "section": "どこで作業していてもClaudeを使う"
+    },
+    {
+     "slug": "claude-for-microsoft-365",
+     "title": "Claude for Microsoft 365",
+     "kind": "lesson",
+     "section": "どこで作業していてもClaudeを使う"
+    },
+    {
+     "slug": "permissions-usage-choosing-your-model",
+     "title": "安全に作業するためのベストプラクティス",
+     "kind": "lesson",
+     "section": "Claude Coworkにおける共有と安全性"
+    },
+    {
+     "slug": "validating-skills-for-plugins",
+     "title": "プラグイン用スキルの検証",
+     "kind": "lesson",
+     "section": "Claude Coworkにおける共有と安全性"
+    },
+    {
+     "slug": "share-what-you-build-with-your-team",
+     "title": "作成したものをチームと共有する",
+     "kind": "lesson",
+     "section": "Claude Coworkにおける共有と安全性"
+    },
+    {
+     "slug": "troubleshooting-next-steps",
+     "title": "まとめと次のステップ",
+     "kind": "lesson",
+     "section": "Claude Coworkにおける共有と安全性"
+    },
+    {
+     "slug": "quiz-on-claude-cowork",
+     "title": "Claude Coworkに関するクイズ",
+     "kind": "quiz",
+     "section": "理解度を確認する"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "理解度を確認する"
+    }
+   ],
+   "slug": "introduction-to-claude-cowork",
+   "url": "https://academy.claude.com/ja/courses/introduction-to-claude-cowork"
+  },
+  {
+   "title": "Claude Tag入門",
+   "desc": "Claude Tag（ベータ版）は、ClaudeをチームのSlackワークスペースに導入します。どこで作業を任せるか、どのように方向づけて修正するか、そしてあなたとチームが時間とともにより多くを得るための習慣を学びます。",
+   "lessons_label": "11 レッスン",
+   "time_label": "2.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "tag-claude-and-see-what-happens",
+     "title": "Claudeをタグ付けしてできることを確認する",
+     "kind": "lesson",
+     "section": "Claude Tagを使い始める"
+    },
+    {
+     "slug": "claude-in-a-dm",
+     "title": "DMでのClaude",
+     "kind": "lesson",
+     "section": "Claude Tagを使い始める"
+    },
+    {
+     "slug": "claude-in-a-public-channel",
+     "title": "パブリックチャンネルでのClaude",
+     "kind": "lesson",
+     "section": "Claude Tagを使い始める"
+    },
+    {
+     "slug": "claude-in-a-private-channel",
+     "title": "プライベートチャンネルでのClaude",
+     "kind": "lesson",
+     "section": "Claude Tagを使い始める"
+    },
+    {
+     "slug": "pick-the-right-place-for-the-work",
+     "title": "作業に適した場所を選ぶ",
+     "kind": "lesson",
+     "section": "Claude Tagを使い始める"
+    },
+    {
+     "slug": "refine-claudes-learning-through-feedback",
+     "title": "メモリと指示を通じてClaudeの作業を改善する",
+     "kind": "lesson",
+     "section": "チャンネルでのClaudeの働き方を形づくる"
+    },
+    {
+     "slug": "proactivity-let-claude-reply-without-being-tagged",
+     "title": "プロアクティビティ: タグ付けなしでClaudeが返信できるようにする",
+     "kind": "lesson",
+     "section": "チャンネルでのClaudeの働き方を形づくる"
+    },
+    {
+     "slug": "put-recurring-work-on-a-schedule",
+     "title": "定期的な作業をスケジュールに組み込む",
+     "kind": "lesson",
+     "section": "チャンネルでのClaudeの働き方を形づくる"
+    },
+    {
+     "slug": "write-a-request-claude-can-work-with",
+     "title": "Claude が取り組めるリクエストを書く",
+     "kind": "lesson",
+     "section": "1つのタスクをうまくこなす"
+    },
+    {
+     "slug": "expand-what-claude-owns",
+     "title": "Claudeに任せる範囲を広げる",
+     "kind": "lesson",
+     "section": "Claudeの担当範囲をより大きなタスクや継続的な作業に広げる"
+    },
+    {
+     "slug": "review-your-teams-habits",
+     "title": "チームの習慣を見直す",
+     "kind": "lesson",
+     "section": "Claudeの担当範囲をより大きなタスクや継続的な作業に広げる"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "理解度を確認する"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "理解度を確認する"
+    }
+   ],
+   "slug": "introduction-to-claude-tag",
+   "url": "https://academy.claude.com/ja/courses/introduction-to-claude-tag"
+  },
+  {
+   "title": "Claude Platform 101",
+   "desc": "最初のAPI呼び出しからClaude Platform上で構築し、Claudeをあなたの製品の一部にしましょう。",
+   "lessons_label": "13 レッスン",
+   "time_label": "1.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "what-is-the-claude-platform",
+     "title": "Claude Platformとは？",
+     "kind": "lesson",
+     "section": "Claude Platformとは？"
+    },
+    {
+     "slug": "your-first-api-call",
+     "title": "はじめてのAPI呼び出し",
+     "kind": "lesson",
+     "section": "Claude Platformとは？"
+    },
+    {
+     "slug": "choosing-the-right-model",
+     "title": "適切なモデルを選ぶ",
+     "kind": "lesson",
+     "section": "Claude Platformとは？"
+    },
+    {
+     "slug": "the-agent-loop-explained",
+     "title": "エージェントループの仕組み",
+     "kind": "lesson",
+     "section": "エージェントに教える"
+    },
+    {
+     "slug": "what-is-tool-use",
+     "title": "ツール使用とは?",
+     "kind": "lesson",
+     "section": "エージェントに教える"
+    },
+    {
+     "slug": "what-is-thinking",
+     "title": "思考とは何か？",
+     "kind": "lesson",
+     "section": "エージェントに教える"
+    },
+    {
+     "slug": "built-in-tools",
+     "title": "組み込みツール",
+     "kind": "lesson",
+     "section": "エージェントを拡張する"
+    },
+    {
+     "slug": "skills",
+     "title": "Skills",
+     "kind": "lesson",
+     "section": "エージェントを拡張する"
+    },
+    {
+     "slug": "mcp",
+     "title": "MCP",
+     "kind": "lesson",
+     "section": "エージェントを拡張する"
+    },
+    {
+     "slug": "context-management",
+     "title": "コンテキスト管理",
+     "kind": "lesson",
+     "section": "エージェントを拡張する"
+    },
+    {
+     "slug": "what-are-managed-agents",
+     "title": "Managed Agentsとは?",
+     "kind": "lesson",
+     "section": "Managed Agents"
+    },
+    {
+     "slug": "building-your-first-managed-agent",
+     "title": "最初の Managed Agent を構築する",
+     "kind": "lesson",
+     "section": "Managed Agents"
+    },
+    {
+     "slug": "building-with-claude-code",
+     "title": "Claude Codeで構築する",
+     "kind": "lesson",
+     "section": "Claude Codeで構築する"
+    },
+    {
+     "slug": "claude-platform-101-quiz",
+     "title": "Claude Platform 101 クイズ",
+     "kind": "quiz",
+     "section": "Claude Codeで構築する"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "Claude Codeで構築する"
+    }
+   ],
+   "slug": "claude-platform-101",
+   "url": "https://academy.claude.com/ja/courses/claude-platform-101"
+  },
+  {
+   "title": "実践Claude Code",
+   "desc": "信頼して任せられる、長時間・ハンズオフなClaude Codeセッションを実行する：操作、設定、 自動化、検証",
+   "lessons_label": "9 レッスン",
+   "time_label": "1 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "steering-long-sessions",
+     "title": "長時間セッションを操縦する",
+     "kind": "lesson",
+     "section": "作業を操作する"
+    },
+    {
+     "slug": "a-claude-md-that-follows",
+     "title": "Claudeが実際に従うCLAUDE.mdの書き方",
+     "kind": "lesson",
+     "section": "Claudeを設定する"
+    },
+    {
+     "slug": "verification-skills",
+     "title": "検証スキル",
+     "kind": "lesson",
+     "section": "Claudeを設定する"
+    },
+    {
+     "slug": "permission-modes",
+     "title": "権限モード",
+     "kind": "lesson",
+     "section": "Claudeを設定する"
+    },
+    {
+     "slug": "hooks",
+     "title": "フック",
+     "kind": "lesson",
+     "section": "Claudeを設定する"
+    },
+    {
+     "slug": "routines-and-headless",
+     "title": "スケジュールタスクとヘッドレス",
+     "kind": "lesson",
+     "section": "繰り返しの作業を自動化する"
+    },
+    {
+     "slug": "github-actions-and-code-review",
+     "title": "GitHub Actionsとコードレビュー",
+     "kind": "lesson",
+     "section": "繰り返しの作業を自動化する"
+    },
+    {
+     "slug": "trust-it-verifying-unsupervised-runs",
+     "title": "信頼する：無人実行の検証",
+     "kind": "lesson",
+     "section": "検証して共有する"
+    },
+    {
+     "slug": "plugins",
+     "title": "プラグイン",
+     "kind": "lesson",
+     "section": "検証して共有する"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "検証して共有する"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "検証して共有する"
+    }
+   ],
+   "slug": "claude-code-in-action",
+   "url": "https://academy.claude.com/ja/courses/claude-code-in-action"
+  },
+  {
+   "title": "Model Context Protocol入門",
+   "desc": "Python SDKを使用してMCPサーバーとクライアントをゼロから構築し、Claudeを外部サービスに接続する3つのコアプリミティブ ——ツール、リソース、プロンプト——について学びます。",
+   "lessons_label": "10 レッスン",
+   "time_label": "1 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "introducing-mcp",
+     "title": "MCPの紹介",
+     "kind": "lesson",
+     "section": "はじめに"
+    },
+    {
+     "slug": "mcp-clients",
+     "title": "MCPクライアント",
+     "kind": "lesson",
+     "section": "はじめに"
+    },
+    {
+     "slug": "defining-tools-with-mcp",
+     "title": "MCPでツールを定義する",
+     "kind": "lesson",
+     "section": "MCPサーバーの実践"
+    },
+    {
+     "slug": "the-server-inspector",
+     "title": "サーバーインスペクター",
+     "kind": "lesson",
+     "section": "MCPサーバーの実践"
+    },
+    {
+     "slug": "implementing-a-client",
+     "title": "クライアントの実装",
+     "kind": "lesson",
+     "section": "MCPクライアントとの接続"
+    },
+    {
+     "slug": "defining-resources",
+     "title": "リソースの定義",
+     "kind": "lesson",
+     "section": "MCPクライアントとの接続"
+    },
+    {
+     "slug": "accessing-resources",
+     "title": "リソースへのアクセス",
+     "kind": "lesson",
+     "section": "MCPクライアントとの接続"
+    },
+    {
+     "slug": "defining-prompts",
+     "title": "プロンプトを定義する",
+     "kind": "lesson",
+     "section": "MCPクライアントとの接続"
+    },
+    {
+     "slug": "prompts-in-the-client",
+     "title": "クライアントでのプロンプト",
+     "kind": "lesson",
+     "section": "MCPクライアントとの接続"
+    },
+    {
+     "slug": "final-assessment-on-mcp",
+     "title": "MCPに関する最終評価",
+     "kind": "quiz",
+     "section": "評価とまとめ"
+    },
+    {
+     "slug": "mcp-review",
+     "title": "MCPの振り返り",
+     "kind": "lesson",
+     "section": "評価とまとめ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "評価とまとめ"
+    }
+   ],
+   "slug": "introduction-to-model-context-protocol",
+   "url": "https://academy.claude.com/ja/courses/introduction-to-model-context-protocol"
+  },
+  {
+   "title": "Model Context Protocol: 高度なトピック",
+   "desc": "MCPの基礎を超えて、サンプリング、通知、ルートについて、各プロトコルフローの インタラクティブなウォークスルーとともに学びます。",
+   "lessons_label": "11 レッスン",
+   "time_label": "1.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "sampling",
+     "title": "サンプリング",
+     "kind": "lesson",
+     "section": "コアMCP機能"
+    },
+    {
+     "slug": "sampling-walkthrough",
+     "title": "サンプリングウォークスルー",
+     "kind": "lesson",
+     "section": "コアMCP機能"
+    },
+    {
+     "slug": "log-and-progress-notifications",
+     "title": "ログと進捗通知",
+     "kind": "lesson",
+     "section": "コアMCP機能"
+    },
+    {
+     "slug": "notifications-walkthrough",
+     "title": "通知のウォークスルー",
+     "kind": "lesson",
+     "section": "コアMCP機能"
+    },
+    {
+     "slug": "roots",
+     "title": "Roots",
+     "kind": "lesson",
+     "section": "コアMCP機能"
+    },
+    {
+     "slug": "roots-walkthrough",
+     "title": "Rootsウォークスルー",
+     "kind": "lesson",
+     "section": "コアMCP機能"
+    },
+    {
+     "slug": "json-message-types",
+     "title": "JSONメッセージタイプ",
+     "kind": "lesson",
+     "section": "トランスポートと通信"
+    },
+    {
+     "slug": "the-stdio-transport",
+     "title": "STDIOトランスポート",
+     "kind": "lesson",
+     "section": "トランスポートと通信"
+    },
+    {
+     "slug": "the-streamablehttp-transport",
+     "title": "StreamableHTTPトランスポート",
+     "kind": "lesson",
+     "section": "トランスポートと通信"
+    },
+    {
+     "slug": "streamablehttp-in-depth",
+     "title": "StreamableHTTPを徹底解説",
+     "kind": "lesson",
+     "section": "トランスポートと通信"
+    },
+    {
+     "slug": "state-and-the-streamablehttp-transport",
+     "title": "状態とStreamableHTTPトランスポート",
+     "kind": "lesson",
+     "section": "トランスポートと通信"
+    },
+    {
+     "slug": "assessment-on-mcp-concepts",
+     "title": "MCPの概念に関する評価",
+     "kind": "quiz",
+     "section": "評価と次のステップ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "評価と次のステップ"
+    }
+   ],
+   "slug": "model-context-protocol-advanced-topics",
+   "url": "https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics"
+  },
+  {
+   "title": "サブエージェント入門",
+   "desc": "独自のコンテキスト ウィンドウで作業し、要点をまとめた要約を返すClaude Codeのサブエージェントにタスクを委任します。",
+   "lessons_label": "4 レッスン",
+   "time_label": "45 分",
+   "lessons": [
+    {
+     "slug": "what-are-subagents",
+     "title": "サブエージェントとは?",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "creating-a-subagent",
+     "title": "サブエージェントを作成する",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "designing-effective-subagents",
+     "title": "効果的なサブエージェントの設計",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "using-subagents-effectively",
+     "title": "サブエージェントを効果的に使う",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "complete",
+     "title": "",
+     "kind": "badge",
+     "section": "レッスン"
+    }
+   ],
+   "slug": "introduction-to-subagents",
+   "url": "https://academy.claude.com/ja/courses/introduction-to-subagents"
+  },
+  {
+   "title": "Agent Skills入門",
+   "desc": "Skillsを使ってClaude Codeにあなたの基準を一度教えれば、 常に一貫してそれを適用するようになります。",
+   "lessons_label": "6 レッスン",
+   "time_label": "1 時間",
+   "lessons": [
+    {
+     "slug": "what-are-skills",
+     "title": "Skillsとは？",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "creating-your-first-skill",
+     "title": "最初のスキルを作成する",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "configuration-and-multi-file-skills",
+     "title": "設定と複数ファイルスキル",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "skills-vs-other-claude-code-features",
+     "title": "Skillsとその他のClaude Code機能の比較",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "sharing-skills",
+     "title": "スキルを共有する",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "troubleshooting-skills",
+     "title": "スキルのトラブルシューティング",
+     "kind": "lesson",
+     "section": "レッスン"
+    },
+    {
+     "slug": "complete",
+     "title": "",
+     "kind": "badge",
+     "section": "レッスン"
+    }
+   ],
+   "slug": "introduction-to-agent-skills",
+   "url": "https://academy.claude.com/ja/courses/introduction-to-agent-skills"
+  },
+  {
+   "title": "AIネイティブSDLCプレイブック",
+   "desc": "Claudeを組織のソフトウェア開発ライフサイクルの各段階に取り入れ、レビューと承認がAIが書いたコードに追いつけるようにします。",
+   "lessons_label": "14 レッスン",
+   "time_label": "1.5 時間",
+   "lessons": [
+    {
+     "slug": "introduction",
+     "title": "何が変わり、どこから始めるか",
+     "kind": "lesson",
+     "section": "イントロダクション"
+    },
+    {
+     "slug": "capture-intent",
+     "title": "intent.mdとして記録する",
+     "kind": "lesson",
+     "section": "ステージ1: 計画"
+    },
+    {
+     "slug": "requirements-and-design",
+     "title": "要件と設計",
+     "kind": "lesson",
+     "section": "ステージ2: 設計"
+    },
+    {
+     "slug": "plan-mode",
+     "title": "Claude Codeのプランモードをデフォルトの出発点にする",
+     "kind": "lesson",
+     "section": "ステージ3: ビルド"
+    },
+    {
+     "slug": "claude-md",
+     "title": "CLAUDE.mdについて",
+     "kind": "lesson",
+     "section": "ステージ3: ビルド"
+    },
+    {
+     "slug": "skills-as-institutional-knowledge",
+     "title": "組織の知識としてのSkills",
+     "kind": "lesson",
+     "section": "ステージ3: ビルド"
+    },
+    {
+     "slug": "parallel-sessions-and-subagents",
+     "title": "並列セッションとサブエージェント",
+     "kind": "lesson",
+     "section": "ステージ3: ビルド"
+    },
+    {
+     "slug": "give-claude-a-feedback-loop",
+     "title": "Claudeにフィードバックループを与える",
+     "kind": "lesson",
+     "section": "ステージ4: テスト"
+    },
+    {
+     "slug": "continuous-evals-in-ci",
+     "title": "CIにおける継続的評価",
+     "kind": "lesson",
+     "section": "ステージ4: テスト"
+    },
+    {
+     "slug": "ai-in-the-pr-review-loop",
+     "title": "PRレビューループにおけるAI",
+     "kind": "lesson",
+     "section": "ステージ5: デプロイ"
+    },
+    {
+     "slug": "hooks-as-approval-gates",
+     "title": "承認ゲートとしてのフック",
+     "kind": "lesson",
+     "section": "ステージ5: デプロイ"
+    },
+    {
+     "slug": "ci-cd-integration-and-deployment",
+     "title": "CI/CD統合とデプロイ",
+     "kind": "lesson",
+     "section": "ステージ5: デプロイ"
+    },
+    {
+     "slug": "closing-the-loop-on-metrics",
+     "title": "メトリクスのループを閉じる",
+     "kind": "lesson",
+     "section": "ステージ6: 保守"
+    },
+    {
+     "slug": "closing-thoughts-and-resources",
+     "title": "結びの言葉とリソース",
+     "kind": "lesson",
+     "section": "まとめ"
+    },
+    {
+     "slug": "complete",
+     "title": "",
+     "kind": "badge",
+     "section": "まとめ"
+    }
+   ],
+   "slug": "ai-native-sdlc-playbook",
+   "url": "https://academy.claude.com/ja/courses/ai-native-sdlc-playbook"
+  },
+  {
+   "title": "Claude Enterpriseを自信を持って導入する：ロールアウトを形作る5つの決定",
+   "desc": "Claudeが組織でどのように機能するかを形作る5つの決定——構造とアイデンティティ、 アクセス、ガバナンス、支出、可視性——を行い、それらを保持するロールアウトプランに 記録します。",
+   "lessons_label": "14 レッスン",
+   "time_label": "2.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "five-decisions-and-the-frame",
+     "title": "5つの決定事項とフレーム",
+     "kind": "lesson",
+     "section": "プラン"
+    },
+    {
+     "slug": "owners-and-intake",
+     "title": "オーナーとインテーク",
+     "kind": "lesson",
+     "section": "プラン"
+    },
+    {
+     "slug": "prerequisites",
+     "title": "前提条件",
+     "kind": "lesson",
+     "section": "プラン"
+    },
+    {
+     "slug": "one-organization-or-many",
+     "title": "組織は1つか、複数か",
+     "kind": "lesson",
+     "section": "構造とアイデンティティ"
+    },
+    {
+     "slug": "your-groups",
+     "title": "あなたのグループ",
+     "kind": "lesson",
+     "section": "構造とアイデンティティ"
+    },
+    {
+     "slug": "surfaces-each-group-gets",
+     "title": "各グループが利用できるサーフェス",
+     "kind": "lesson",
+     "section": "アクセス"
+    },
+    {
+     "slug": "connectors",
+     "title": "コネクタ",
+     "kind": "lesson",
+     "section": "アクセス"
+    },
+    {
+     "slug": "governing-customizations",
+     "title": "カスタマイズのガバナンス",
+     "kind": "lesson",
+     "section": "ガバナンス"
+    },
+    {
+     "slug": "spend-caps",
+     "title": "支出上限",
+     "kind": "lesson",
+     "section": "支出"
+    },
+    {
+     "slug": "managing-spend",
+     "title": "支出の管理",
+     "kind": "lesson",
+     "section": "支出"
+    },
+    {
+     "slug": "visibility-what-you-can-measure",
+     "title": "可視性:測定できる範囲",
+     "kind": "lesson",
+     "section": "可視性"
+    },
+    {
+     "slug": "adoption-signals",
+     "title": "導入シグナル",
+     "kind": "lesson",
+     "section": "可視性"
+    },
+    {
+     "slug": "how-the-decisions-connect",
+     "title": "意思決定のつながり",
+     "kind": "lesson",
+     "section": "あなたのロールアウト"
+    },
+    {
+     "slug": "when-a-new-product-arrives",
+     "title": "新しい製品が登場したとき",
+     "kind": "lesson",
+     "section": "あなたのロールアウト"
+    },
+    {
+     "slug": "certificate-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "あなたのロールアウト"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "あなたのロールアウト"
+    }
+   ],
+   "slug": "deploying-claude-enterprise-with-confidence",
+   "url": "https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence"
+  },
+  {
+   "title": "AI活用力：フレームワーク&基礎",
+   "desc": "4Dフレームワーク（委任力、記述力、評価力、倫理的責任）を使って、効果的・効率的・倫理的かつ安全にAIと協働する方法を学びます。",
+   "lessons_label": "14 レッスン",
+   "time_label": "4 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "introduction-to-ai-fluency",
+     "title": "AI活用力入門",
+     "kind": "lesson",
+     "section": "AI活用力入門"
+    },
+    {
+     "slug": "why-do-we-need-ai-fluency",
+     "title": "なぜAI活用力が必要なのか？",
+     "kind": "lesson",
+     "section": "AI活用力フレームワーク"
+    },
+    {
+     "slug": "the-4d-framework",
+     "title": "4D フレームワーク",
+     "kind": "lesson",
+     "section": "AI活用力フレームワーク"
+    },
+    {
+     "slug": "generative-ai-fundamentals",
+     "title": "生成 AI の基礎",
+     "kind": "lesson",
+     "section": "詳細解説1：生成 AI とは何か？（第1部）"
+    },
+    {
+     "slug": "capabilities-limitations",
+     "title": "生成 AI の能力と限界",
+     "kind": "lesson",
+     "section": "詳細解説1：生成 AI とは何か？（第1部）"
+    },
+    {
+     "slug": "a-closer-look-at-delegation",
+     "title": "委任力 (Delegation) を詳しく見る",
+     "kind": "lesson",
+     "section": "委任力 (Delegation)"
+    },
+    {
+     "slug": "project-planning-and-delegation",
+     "title": "プロジェクト計画と委任力",
+     "kind": "lesson",
+     "section": "委任力 (Delegation)"
+    },
+    {
+     "slug": "a-closer-look-at-description",
+     "title": "記述力 (Description) を詳しく見る",
+     "kind": "lesson",
+     "section": "記述力 (Description)"
+    },
+    {
+     "slug": "effective-prompting-techniques",
+     "title": "効果的なプロンプティング技法",
+     "kind": "lesson",
+     "section": "詳細解説2：効果的なプロンプト技法"
+    },
+    {
+     "slug": "a-closer-look-at-discernment",
+     "title": "評価力 (Discernment) を詳しく見る",
+     "kind": "lesson",
+     "section": "評価力 (Discernment)"
+    },
+    {
+     "slug": "the-description-discernment-loop",
+     "title": "記述・評価のループ",
+     "kind": "lesson",
+     "section": "記述・評価のループ"
+    },
+    {
+     "slug": "a-closer-look-at-diligence",
+     "title": "倫理的責任 (Diligence) を詳しく見る",
+     "kind": "lesson",
+     "section": "倫理的責任 (Diligence)"
+    },
+    {
+     "slug": "conclusion",
+     "title": "まとめ",
+     "kind": "lesson",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "certificate-of-completion",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "additional-activities",
+     "title": "追加アクティビティ",
+     "kind": "lesson",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "まとめとバッジ"
+    }
+   ],
+   "slug": "ai-fluency-framework-foundations",
+   "url": "https://academy.claude.com/ja/courses/ai-fluency-framework-foundations"
+  },
+  {
+   "title": "AIの能力と限界",
+   "desc": "大規模言語モデルにできること・できないことについて、正確なメンタルモデルを構築します。次トークン予測、知識、作業記憶、 操縦性、そしてコンテキストの限界について扱います。",
+   "lessons_label": "13 レッスン",
+   "time_label": "3.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "intro-to-ai-capabilities-and-limitations",
+     "title": "AIの能力と限界の概要",
+     "kind": "lesson",
+     "section": "はじめに"
+    },
+    {
+     "slug": "what-we-mean-by-ai",
+     "title": "AIが意味すること",
+     "kind": "lesson",
+     "section": "はじめに"
+    },
+    {
+     "slug": "how-ai-gets-its-character",
+     "title": "AIが個性を獲得する仕組み",
+     "kind": "lesson",
+     "section": "はじめに"
+    },
+    {
+     "slug": "next-token-prediction",
+     "title": "次トークン予測",
+     "kind": "lesson",
+     "section": "次トークン予測"
+    },
+    {
+     "slug": "try-it-out",
+     "title": "試してみよう：次トークン予測",
+     "kind": "lesson",
+     "section": "次トークン予測"
+    },
+    {
+     "slug": "knowledge",
+     "title": "知識",
+     "kind": "lesson",
+     "section": "知識"
+    },
+    {
+     "slug": "try-it-out-31vzkl2dgi907",
+     "title": "試してみる：知識",
+     "kind": "lesson",
+     "section": "知識"
+    },
+    {
+     "slug": "working-memory",
+     "title": "ワーキングメモリ",
+     "kind": "lesson",
+     "section": "作業記憶"
+    },
+    {
+     "slug": "try-it-out-q7hdjm9twcbt",
+     "title": "実際に試してみる：ワーキングメモリ",
+     "kind": "lesson",
+     "section": "作業記憶"
+    },
+    {
+     "slug": "steerability",
+     "title": "ステアラビリティ",
+     "kind": "lesson",
+     "section": "操縦性"
+    },
+    {
+     "slug": "try-it-out-y02xgkpa6wa7",
+     "title": "試してみよう：ステアラビリティ",
+     "kind": "lesson",
+     "section": "操縦性"
+    },
+    {
+     "slug": "when-properties-collide",
+     "title": "特性が衝突するとき",
+     "kind": "lesson",
+     "section": "すべてをまとめて、次のステップへ"
+    },
+    {
+     "slug": "next-steps",
+     "title": "次のステップ",
+     "kind": "lesson",
+     "section": "すべてをまとめて、次のステップへ"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "すべてをまとめて、次のステップへ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "すべてをまとめて、次のステップへ"
+    }
+   ],
+   "slug": "ai-capabilities-and-limitations",
+   "url": "https://academy.claude.com/ja/courses/ai-capabilities-and-limitations"
+  },
+  {
+   "title": "効果的な人間とエージェントのチームを構築する（ベータ）",
+   "desc": "シングルプレイヤーAIからマルチプレイヤーAIへの移行によるメリットを探り、その変化に向けてチームを準備する方法を学びます。",
+   "lessons_label": "5 レッスン",
+   "time_label": "45 分",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "why-multiplayer-ai-matters",
+     "title": "マルチプレイヤーAIが重要な理由",
+     "kind": "lesson",
+     "section": "マルチプレイヤーへの移行"
+    },
+    {
+     "slug": "how-multiplayer-agents-differ",
+     "title": "マルチプレイヤーエージェントは従来のAIツールとどう違うのか?",
+     "kind": "lesson",
+     "section": "エージェントをチームメイトにするもの"
+    },
+    {
+     "slug": "what-a-strong-team-looks-like",
+     "title": "優れたヒューマン・エージェントチームとはどのようなものか",
+     "kind": "lesson",
+     "section": "エージェントをチームメイトにするもの"
+    },
+    {
+     "slug": "organizational-checklist",
+     "title": "組織のチェックリスト",
+     "kind": "lesson",
+     "section": "組織の準備を整える"
+    },
+    {
+     "slug": "practical-ways-to-get-started",
+     "title": "始めるための実践的な方法",
+     "kind": "lesson",
+     "section": "組織の準備を整える"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "組織の準備を整える"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "組織の準備を整える"
+    }
+   ],
+   "slug": "building-effective-human-agent-teams",
+   "url": "https://academy.claude.com/ja/courses/building-effective-human-agent-teams"
+  },
+  {
+   "title": "ビルダーのためのAI活用力",
+   "desc": "このコースは、ビルダーがAI活用力を伸ばせるよう後押しします。問題からソリューションの出荷までの全工程を自分ごととして引き受けるという本質を保ちながら、インパクトと効率を高めます。",
+   "lessons_label": "9 レッスン",
+   "time_label": "3 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "ai-fluency-for-builders",
+     "title": "ビルダーのためのAI活用力へようこそ",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力フレームワーク"
+    },
+    {
+     "slug": "the-4d-framework",
+     "title": "4Dフレームワーク",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力フレームワーク"
+    },
+    {
+     "slug": "ai-capabilities-and-limitations",
+     "title": "AIの能力と限界",
+     "kind": "lesson",
+     "section": "AIの仕組み"
+    },
+    {
+     "slug": "delegation-the-builder-s-toolkit",
+     "title": "委任力とビルダーのツールキット",
+     "kind": "lesson",
+     "section": "ビルダーのための4Dフレームワーク"
+    },
+    {
+     "slug": "description-building-great-things",
+     "title": "記述力と優れたものづくり",
+     "kind": "lesson",
+     "section": "ビルダーのための4Dフレームワーク"
+    },
+    {
+     "slug": "discernment-for-code",
+     "title": "コードのための評価力",
+     "kind": "lesson",
+     "section": "ビルダーのための評価力"
+    },
+    {
+     "slug": "discernment-for-user-experience",
+     "title": "ユーザー体験のための評価力",
+     "kind": "lesson",
+     "section": "ビルダーのための評価力"
+    },
+    {
+     "slug": "stand-behind-what-you-build",
+     "title": "自分が作ったものに責任を持つ",
+     "kind": "lesson",
+     "section": "すべてをつなぎ合わせる"
+    },
+    {
+     "slug": "closure-looking-forward",
+     "title": "まとめと今後の展望",
+     "kind": "lesson",
+     "section": "まとめ"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "まとめ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "まとめ"
+    }
+   ],
+   "slug": "ai-fluency-for-builders",
+   "url": "https://academy.claude.com/ja/courses/ai-fluency-for-builders"
+  },
+  {
+   "title": "クリエイティブワークのためのAI活用力",
+   "desc": "このコースは、クリエイティブ専門職がAI活用力を身につけ、自らの作品を独自のものにしている要素を守りながら、クリエイティブな実践におけるAIの活用について、意図的で分析に基づいた意思決定を行えるようにするものです。",
+   "lessons_label": "8 レッスン",
+   "time_label": "5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "welcome-to-ai-fluency-for-creative-work",
+     "title": "クリエイティブワークのためのAI活用力へようこそ",
+     "kind": "lesson",
+     "section": "はじめに"
+    },
+    {
+     "slug": "the-creative-value-lens",
+     "title": "創造的価値のレンズ",
+     "kind": "lesson",
+     "section": "クリエイティブ・レンズ"
+    },
+    {
+     "slug": "the-production-lens",
+     "title": "プロダクションレンズ",
+     "kind": "lesson",
+     "section": "クリエイティブ・レンズ"
+    },
+    {
+     "slug": "the-4d-framework",
+     "title": "4Dフレームワーク",
+     "kind": "lesson",
+     "section": "AI活用力フレームワーク"
+    },
+    {
+     "slug": "description-and-discernment",
+     "title": "記述力と評価力",
+     "kind": "lesson",
+     "section": "内側のループ"
+    },
+    {
+     "slug": "delegation-and-diligence",
+     "title": "委任力と倫理的責任",
+     "kind": "lesson",
+     "section": "外側のループ"
+    },
+    {
+     "slug": "ai-roles-as-delegation-outcomes",
+     "title": "委任力の結果としてのAIの役割",
+     "kind": "lesson",
+     "section": "すべてを統合する"
+    },
+    {
+     "slug": "putting-it-all-together",
+     "title": "すべてを統合する",
+     "kind": "lesson",
+     "section": "すべてを統合する"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "まとめとバッジ"
+    }
+   ],
+   "slug": "ai-fluency-for-creative-work",
+   "url": "https://academy.claude.com/ja/courses/ai-fluency-for-creative-work"
+  },
+  {
+   "title": "教育者のためのAI活用力",
+   "desc": "教員、インストラクショナルデザイナー、教育リーダーが、4D AI活用力フレームワークをコース設計、学習教材、指導実践に適用できるよう支援します。",
+   "lessons_label": "4 レッスン",
+   "time_label": "1.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "introduction-to-ai-fluency-for-educators",
+     "title": "教育者向けAI活用力入門",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力フレームワーク"
+    },
+    {
+     "slug": "ai-fluency-framework-review",
+     "title": "AI活用力フレームワークレビュー",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力フレームワーク"
+    },
+    {
+     "slug": "applying-ai-fluency-to-course-design-and-learning-outcomes",
+     "title": "AI活用力をコース設計と学習成果に適用する",
+     "kind": "lesson",
+     "section": "教育者向けのAI活用力の応用"
+    },
+    {
+     "slug": "applying-ai-fluency-to-learning-materials-and-assignments",
+     "title": "AI活用力を学習教材と課題に適用する",
+     "kind": "lesson",
+     "section": "教育者向けのAI活用力の応用"
+    },
+    {
+     "slug": "certificate-of-completion",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "結論とバッジ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "結論とバッジ"
+    }
+   ],
+   "slug": "ai-fluency-for-educators",
+   "url": "https://academy.claude.com/ja/courses/ai-fluency-for-educators"
+  },
+  {
+   "title": "pK–12教育者のためのAI活用力",
+   "desc": "pK–12教育者が4Dフレームワークを通じて実践的なAI活用力を身につけることを支援し、使命と価値観に忠実でありながら、生徒の学びをサポートします。Teach For Americaとの提携により作成されました。",
+   "lessons_label": "10 レッスン",
+   "time_label": "3 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "how-this-course-was-made",
+     "title": "このコースの制作について",
+     "kind": "lesson",
+     "section": "このコースの制作方法"
+    },
+    {
+     "slug": "welcome-to-ai-fluency-for-k-12-educators",
+     "title": "教育者のためのAI Fluencyへようこそ",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力フレームワーク"
+    },
+    {
+     "slug": "the-4d-framework",
+     "title": "4Dフレームワーク",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力フレームワーク"
+    },
+    {
+     "slug": "explore",
+     "title": "探索しよう！",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力フレームワーク"
+    },
+    {
+     "slug": "ai-capabilities-and-limitations",
+     "title": "AIの能力と限界",
+     "kind": "lesson",
+     "section": "AIの仕組み"
+    },
+    {
+     "slug": "creating-high-quality-ai-outputs-in-your-teaching-practice",
+     "title": "質の高いAI出力を作成する",
+     "kind": "lesson",
+     "section": "AIを責任を持って使用する"
+    },
+    {
+     "slug": "ethics-responsible-use",
+     "title": "倫理と責任あるAI利用",
+     "kind": "lesson",
+     "section": "AIを責任を持って使用する"
+    },
+    {
+     "slug": "ai-s-constitution-pedagogy-and-you",
+     "title": "AIの憲法、教育法、そしてあなた",
+     "kind": "lesson",
+     "section": "AIを責任を持って使用する"
+    },
+    {
+     "slug": "tying-it-all-together",
+     "title": "すべてをまとめる",
+     "kind": "lesson",
+     "section": "すべてをまとめる"
+    },
+    {
+     "slug": "closure-and-enrichment",
+     "title": "締めくくりと発展",
+     "kind": "lesson",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "まとめとバッジ"
+    }
+   ],
+   "slug": "ai-fluency-for-k-12-educators",
+   "url": "https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators"
+  },
+  {
+   "title": "pK-12向けAI活用力トレーナー養成",
+   "desc": "このコースは、pK-12の教育者が同僚向けにAI活用力研修を主導できるようにするものです。4Dフレームワークに基づいた、すぐに実施できるワークショップキットを提供しながら、教育者の使命と価値観に忠実であり続けます。",
+   "lessons_label": "4 レッスン",
+   "time_label": "45 分",
+   "lessons": [
+    {
+     "slug": "introduction-from-learner-to-trainer",
+     "title": "はじめに：学習者からトレーナーへ",
+     "kind": "lesson",
+     "section": "ようこそ"
+    },
+    {
+     "slug": "how-to-use-the-kit",
+     "title": "キットの使い方",
+     "kind": "lesson",
+     "section": "pK-12トレーナー養成キット"
+    },
+    {
+     "slug": "deck-and-facilitator-guide",
+     "title": "デッキとファシリテーターガイド",
+     "kind": "lesson",
+     "section": "pK-12トレーナー養成キット"
+    },
+    {
+     "slug": "learner-workbook",
+     "title": "学習者用ワークブック",
+     "kind": "lesson",
+     "section": "pK-12トレーナー養成キット"
+    },
+    {
+     "slug": "complete",
+     "title": "",
+     "kind": "badge",
+     "section": "pK-12トレーナー養成キット"
+    }
+   ],
+   "slug": "ai-fluency-for-pk-12-train-the-trainer",
+   "url": "https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer"
+  },
+  {
+   "title": "AI活用力を教える",
+   "desc": "教員やインストラクショナルデザイナーが、指導者主導の環境でAI活用力を教え、評価できるようにします。4D AI活用力フレームワークを基盤とし、評価、課題設計、分野別の応用に関する戦略を提供します。",
+   "lessons_label": "7 レッスン",
+   "time_label": "4.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "welcome-approaches-to-teaching-ai-fluency",
+     "title": "ウェルカムとAI Fluencyの教え方へのアプローチ",
+     "kind": "lesson",
+     "section": "AI活用力を教えるための導入とアプローチ"
+    },
+    {
+     "slug": "the-delegation-diligence-loop",
+     "title": "デリゲーション・ディリジェンスループ",
+     "kind": "lesson",
+     "section": "AI活用力を教えるための導入とアプローチ"
+    },
+    {
+     "slug": "the-description-discernment-loop",
+     "title": "記述-洞察ループ",
+     "kind": "lesson",
+     "section": "AI活用力を教えるための導入とアプローチ"
+    },
+    {
+     "slug": "how-do-we-assess-the-4ds",
+     "title": "4Dをどのように評価するか？",
+     "kind": "lesson",
+     "section": "AI活用力を評価する"
+    },
+    {
+     "slug": "designing-assignments-for-ai-fluency",
+     "title": "AI Fluencyのための課題設計",
+     "kind": "lesson",
+     "section": "AI活用力を評価する"
+    },
+    {
+     "slug": "ai-s-impact-and-your-discipline",
+     "title": "AIの影響とあなたの専門分野",
+     "kind": "lesson",
+     "section": "AIが専門分野の内容に与える影響"
+    },
+    {
+     "slug": "applying-discipline-expertise-to-ai-fluency",
+     "title": "専門分野の知見をAI活用力に応用する",
+     "kind": "lesson",
+     "section": "AIが専門分野の内容に与える影響"
+    },
+    {
+     "slug": "certificate-of-completion",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "まとめとバッジ"
+    }
+   ],
+   "slug": "teaching-ai-fluency",
+   "url": "https://academy.claude.com/ja/courses/teaching-ai-fluency"
+  },
+  {
+   "title": "非営利団体向けAI活用力",
+   "desc": "4Dフレームワーク（委任力・記述力・評価力・倫理的責任）を使用して、非営利団体の業務に実践的なAI協働スキルを 身につけます。リサーチ、ライティング、データ分析、そして組織全体でのAI導入について、ミッションと価値観に忠実 であり続けながら学びます。",
+   "lessons_label": "9 レッスン",
+   "time_label": "4 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "welcome-to-ai-fluency-for-nonprofits",
+     "title": "非営利団体向けAI Fluencyへようこそ",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力のフレームワーク"
+    },
+    {
+     "slug": "the-4d-framework",
+     "title": "4Dフレームワーク",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力のフレームワーク"
+    },
+    {
+     "slug": "researching-with-ai",
+     "title": "AIを使ったリサーチ",
+     "kind": "lesson",
+     "section": "記述力と評価力のループ"
+    },
+    {
+     "slug": "writing-with-ai",
+     "title": "AIを使った文章作成",
+     "kind": "lesson",
+     "section": "記述力と評価力のループ"
+    },
+    {
+     "slug": "understanding-privacy-and-data",
+     "title": "プライバシーとデータの理解",
+     "kind": "lesson",
+     "section": "委任力と倫理的責任のループ"
+    },
+    {
+     "slug": "data-analysis-with-ai",
+     "title": "AIによるデータ分析",
+     "kind": "lesson",
+     "section": "委任力と倫理的責任のループ"
+    },
+    {
+     "slug": "workflow-augmentation",
+     "title": "ワークフロー拡張",
+     "kind": "lesson",
+     "section": "すべてを統合する"
+    },
+    {
+     "slug": "integration",
+     "title": "統合",
+     "kind": "lesson",
+     "section": "すべてを統合する"
+    },
+    {
+     "slug": "next-steps",
+     "title": "次のステップ",
+     "kind": "lesson",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "まとめとバッジ"
+    }
+   ],
+   "slug": "ai-fluency-for-nonprofits",
+   "url": "https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits"
+  },
+  {
+   "title": "中小企業のためのAI活用力",
+   "desc": "委任力、記述力、評価力、倫理的責任からなる4Dフレームワークを使って、中小企業のオーナーやスタッフが実践的なAIコラボレーションスキルを 身につけられるよう支援します。自社のミッションと価値観に忠実でありながら、リサーチ、顧客データ、業務運営といった日常的な 業務タスクにこのフレームワークを適用します。",
+   "lessons_label": "8 レッスン",
+   "time_label": "3.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "ai-fluency-for-small-businesses",
+     "title": "中小企業のためのAI活用力",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力フレームワーク"
+    },
+    {
+     "slug": "the-4d-framework",
+     "title": "4Dフレームワーク",
+     "kind": "lesson",
+     "section": "はじめにとAI活用力フレームワーク"
+    },
+    {
+     "slug": "ai-capabilities-and-limits",
+     "title": "AIの能力と限界",
+     "kind": "lesson",
+     "section": "AIの仕組み"
+    },
+    {
+     "slug": "researching-with-ai",
+     "title": "AIによる改善",
+     "kind": "lesson",
+     "section": "記述力-評価力のループ"
+    },
+    {
+     "slug": "using-data-with-ai",
+     "title": "透明なAI利用",
+     "kind": "lesson",
+     "section": "委任力-倫理的責任のループ"
+    },
+    {
+     "slug": "tying-it-all-together",
+     "title": "すべてを統合する",
+     "kind": "lesson",
+     "section": "すべてをまとめる"
+    },
+    {
+     "slug": "human-in-the-loop",
+     "title": "ヒューマン・イン・ザ・ループ",
+     "kind": "lesson",
+     "section": "すべてをまとめる"
+    },
+    {
+     "slug": "closure-and-looking-forward",
+     "title": "まとめと今後の展望",
+     "kind": "lesson",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "まとめとバッジ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "まとめとバッジ"
+    }
+   ],
+   "slug": "ai-fluency-for-small-businesses",
+   "url": "https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses"
+  },
+  {
+   "title": "学生向けAI活用力",
+   "desc": "学生が責任あるAI協働を通じて、学習、キャリアプランニング、学業成功のための AI活用力スキルを身につけることを支援します。4Dフレームワーク（委任力、記述力、 評価力、倫理的責任）を学生生活に適用します。",
+   "lessons_label": "5 レッスン",
+   "time_label": "3 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "welcome-to-ai-fluency-for-students",
+     "title": "学生のためのAI活用力へようこそ",
+     "kind": "lesson",
+     "section": "イントロダクションとAI活用力フレームワーク"
+    },
+    {
+     "slug": "ai-fluency-framework",
+     "title": "AI活用力フレームワーク",
+     "kind": "lesson",
+     "section": "イントロダクションとAI活用力フレームワーク"
+    },
+    {
+     "slug": "ai-as-a-learning-partner",
+     "title": "学習パートナーとしてのAI",
+     "kind": "lesson",
+     "section": "学生向けAI活用力フレームワークの応用"
+    },
+    {
+     "slug": "ai-in-career-planning",
+     "title": "キャリアプランニングにおけるAI",
+     "kind": "lesson",
+     "section": "学生向けAI活用力フレームワークの応用"
+    },
+    {
+     "slug": "being-the-human-in-the-loop",
+     "title": "ループの中の人間であること",
+     "kind": "lesson",
+     "section": "結論とバッジ"
+    },
+    {
+     "slug": "certificate-of-completion",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "結論とバッジ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "結論とバッジ"
+    }
+   ],
+   "slug": "ai-fluency-for-students",
+   "url": "https://academy.claude.com/ja/courses/ai-fluency-for-students"
+  },
+  {
+   "title": "Claude APIで構築する",
+   "desc": "Claude APIを使用してAnthropicモデルを扱うためのあらゆる側面を網羅します: プロンプト、ツール使用、RAG、エージェント、MCP、そして本番運用パターン。",
+   "lessons_label": "67 レッスン",
+   "time_label": "9 時間",
+   "quiz_label": "8 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "accessing-the-api",
+     "title": "APIへのアクセス",
+     "kind": "lesson",
+     "section": "APIでのClaudeへのアクセス"
+    },
+    {
+     "slug": "getting-an-api-key",
+     "title": "APIキーを取得する",
+     "kind": "lesson",
+     "section": "APIでのClaudeへのアクセス"
+    },
+    {
+     "slug": "making-a-request",
+     "title": "リクエストを送信する",
+     "kind": "lesson",
+     "section": "APIでのClaudeへのアクセス"
+    },
+    {
+     "slug": "multi-turn-conversations",
+     "title": "マルチターン会話",
+     "kind": "lesson",
+     "section": "APIでのClaudeへのアクセス"
+    },
+    {
+     "slug": "system-prompts",
+     "title": "システムプロンプト",
+     "kind": "lesson",
+     "section": "APIでのClaudeへのアクセス"
+    },
+    {
+     "slug": "temperature",
+     "title": "Temperature",
+     "kind": "lesson",
+     "section": "APIでのClaudeへのアクセス"
+    },
+    {
+     "slug": "response-streaming",
+     "title": "レスポンスのストリーミング",
+     "kind": "lesson",
+     "section": "APIでのClaudeへのアクセス"
+    },
+    {
+     "slug": "structured-data",
+     "title": "構造化データ",
+     "kind": "lesson",
+     "section": "APIでのClaudeへのアクセス"
+    },
+    {
+     "slug": "quiz-on-accessing-claude-with-the-api",
+     "title": "APIでClaudeにアクセスするクイズ",
+     "kind": "quiz",
+     "section": "APIでのClaudeへのアクセス"
+    },
+    {
+     "slug": "prompt-evaluation",
+     "title": "プロンプト評価",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "a-typical-eval-workflow",
+     "title": "一般的な評価ワークフロー",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "generating-test-datasets",
+     "title": "テストデータセットの生成",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "running-the-eval",
+     "title": "Evalの実行",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "model-based-grading",
+     "title": "モデルベースの採点",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "code-based-grading",
+     "title": "コードベースの採点",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "quiz-on-prompt-evaluation",
+     "title": "プロンプト評価に関するクイズ",
+     "kind": "quiz",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "prompt-engineering",
+     "title": "プロンプトエンジニアリング",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "being-clear-and-direct",
+     "title": "明確かつ直接的であること",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "being-specific",
+     "title": "具体的に指示する",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "structure-with-xml-tags",
+     "title": "XMLタグで構造化する",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "providing-examples",
+     "title": "例を示す",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "quiz-on-prompt-engineering-techniques",
+     "title": "プロンプトエンジニアリング技術に関するクイズ",
+     "kind": "quiz",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "introducing-tool-use",
+     "title": "ツール使用の紹介",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "project-overview",
+     "title": "プロジェクト概要",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "tool-functions",
+     "title": "ツール関数",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "tool-schemas",
+     "title": "ツールスキーマ",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "handling-message-blocks",
+     "title": "メッセージブロックの処理",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "sending-tool-results",
+     "title": "ツール結果を送信する",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "multi-turn-conversations-with-tools",
+     "title": "Multi-turn conversations with tools",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "implementing-multiple-turns",
+     "title": "複数ターンの実装",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "using-multiple-tools",
+     "title": "複数のツールを使う",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "fine-grained-tool-calling",
+     "title": "細粒度ツール呼び出し",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "the-text-edit-tool",
+     "title": "テキスト編集ツール",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "the-web-search-tool",
+     "title": "ウェブ検索ツール",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "quiz-on-tool-use-with-claude",
+     "title": "Claudeのツール使用に関するクイズ",
+     "kind": "quiz",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "introducing-retrieval-augmented-generation",
+     "title": "Retrieval Augmented Generationの紹介",
+     "kind": "lesson",
+     "section": "RAGとエージェント型検索"
+    },
+    {
+     "slug": "text-chunking-strategies",
+     "title": "テキストチャンキング戦略",
+     "kind": "lesson",
+     "section": "RAGとエージェント型検索"
+    },
+    {
+     "slug": "text-embeddings",
+     "title": "テキスト埋め込み",
+     "kind": "lesson",
+     "section": "RAGとエージェント型検索"
+    },
+    {
+     "slug": "the-full-rag-flow",
+     "title": "RAGの全体的な流れ",
+     "kind": "lesson",
+     "section": "RAGとエージェント型検索"
+    },
+    {
+     "slug": "implementing-the-rag-flow",
+     "title": "RAGフローの実装",
+     "kind": "lesson",
+     "section": "RAGとエージェント型検索"
+    },
+    {
+     "slug": "bm25-lexical-search",
+     "title": "BM25字句検索",
+     "kind": "lesson",
+     "section": "RAGとエージェント型検索"
+    },
+    {
+     "slug": "a-multi-index-rag-pipeline",
+     "title": "マルチインデックスRAGパイプライン",
+     "kind": "lesson",
+     "section": "RAGとエージェント型検索"
+    },
+    {
+     "slug": "extended-thinking",
+     "title": "拡張思考",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "image-support",
+     "title": "画像サポート",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "pdf-support",
+     "title": "PDFサポート",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "citations",
+     "title": "引用",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "prompt-caching",
+     "title": "プロンプトキャッシュ",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "rules-of-prompt-caching",
+     "title": "プロンプトキャッシュのルール",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "prompt-caching-in-action",
+     "title": "プロンプトキャッシュの実践",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "code-execution-and-the-files-api",
+     "title": "コード実行とFiles API",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "quiz-on-features-of-claude",
+     "title": "Claudeの機能に関するクイズ",
+     "kind": "quiz",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "introducing-mcp",
+     "title": "MCPの紹介",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "mcp-clients",
+     "title": "MCPクライアント",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "project-setup",
+     "title": "プロジェクトのセットアップ",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "defining-tools-with-mcp",
+     "title": "MCPでツールを定義する",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "the-server-inspector",
+     "title": "サーバーインスペクター",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "implementing-a-client",
+     "title": "クライアントの実装",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "defining-resources",
+     "title": "リソースを定義する",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "accessing-resources",
+     "title": "リソースへのアクセス",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "defining-prompts",
+     "title": "プロンプトの定義",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "prompts-in-the-client",
+     "title": "クライアント内のプロンプト",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "quiz-on-model-context-protocol",
+     "title": "Model Context Protocolに関するクイズ",
+     "kind": "quiz",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "anthropic-apps",
+     "title": "Anthropicのアプリ：Claude Codeとコンピューター操作",
+     "kind": "lesson",
+     "section": "Anthropicのアプリ - Claude Codeとコンピューター操作"
+    },
+    {
+     "slug": "claude-code-setup",
+     "title": "Claude Codeのセットアップ",
+     "kind": "lesson",
+     "section": "Anthropicのアプリ - Claude Codeとコンピューター操作"
+    },
+    {
+     "slug": "claude-code-in-action",
+     "title": "Claude Codeの実践",
+     "kind": "lesson",
+     "section": "Anthropicのアプリ - Claude Codeとコンピューター操作"
+    },
+    {
+     "slug": "enhancements-with-mcp-servers",
+     "title": "Claude CodeへのMCPサーバーの追加",
+     "kind": "lesson",
+     "section": "Anthropicのアプリ - Claude Codeとコンピューター操作"
+    },
+    {
+     "slug": "agents-and-workflows",
+     "title": "エージェントとワークフロー",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "parallelization-workflows",
+     "title": "並列化ワークフロー",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "chaining-workflows",
+     "title": "ワークフローの連鎖",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "routing-workflows",
+     "title": "ルーティングワークフロー",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "agents-and-tools",
+     "title": "エージェントとツール",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "environment-inspection",
+     "title": "環境の検査",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "workflows-vs-agents",
+     "title": "ワークフローとエージェントの比較",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "quiz-on-agents-and-workflows",
+     "title": "エージェントとワークフローに関するクイズ",
+     "kind": "quiz",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "final-assessment",
+     "title": "最終評価",
+     "kind": "quiz",
+     "section": "最終評価"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "最終評価"
+    }
+   ],
+   "slug": "building-with-the-claude-api",
+   "url": "https://academy.claude.com/ja/courses/building-with-the-claude-api"
+  },
+  {
+   "title": "Messages API を使ったツール使用",
+   "desc": "すでに機能しているツール使用を、信頼性が高く、応答性に優れ、より安価に実行できるようにし、 その上でAnthropicが提供するツールを追加します。",
+   "lessons_label": "9 レッスン",
+   "time_label": "1.5 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "creating-tools-that-claude-picks",
+     "title": "Claudeが選ぶツールを作成する",
+     "kind": "lesson",
+     "section": "信頼性の高い呼び出し"
+    },
+    {
+     "slug": "strict-tool-use",
+     "title": "厳格なツール使用：自分自身の呼び出しを拒否するのをやめる",
+     "kind": "lesson",
+     "section": "信頼性の高い呼び出し"
+    },
+    {
+     "slug": "parallel-tool-calling",
+     "title": "並列ツール呼び出し：レイテンシを削減する",
+     "kind": "lesson",
+     "section": "並列処理とストリーミングによるツール呼び出し"
+    },
+    {
+     "slug": "streaming-tool-calls",
+     "title": "ツール呼び出しのストリーミング: 固まったスピナーとはもうお別れ",
+     "kind": "lesson",
+     "section": "並列処理とストリーミングによるツール呼び出し"
+    },
+    {
+     "slug": "code-execution",
+     "title": "コード実行：Claudeが自ら書いたコードを実行する",
+     "kind": "lesson",
+     "section": "Anthropic が提供するツール"
+    },
+    {
+     "slug": "web-search",
+     "title": "ウェブ検索: 信頼できるサイトからの回答",
+     "kind": "lesson",
+     "section": "Anthropic が提供するツール"
+    },
+    {
+     "slug": "computer-use",
+     "title": "コンピューター操作: APIなしでデスクトップソフトウェアを自動化する",
+     "kind": "lesson",
+     "section": "Anthropic が提供するツール"
+    },
+    {
+     "slug": "cut-the-cost-of-tool-heavy-workflows",
+     "title": "ツール多用型ワークフローのコストを削減する",
+     "kind": "lesson",
+     "section": "ツール使用が多いリクエストのコスト"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "クイズと次のステップ"
+    },
+    {
+     "slug": "next-steps",
+     "title": "自分のツールの修正を始めましょう",
+     "kind": "lesson",
+     "section": "クイズと次のステップ"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "クイズと次のステップ"
+    }
+   ],
+   "slug": "tool-use-with-the-messages-api",
+   "url": "https://academy.claude.com/ja/courses/tool-use-with-the-messages-api"
+  },
+  {
+   "title": "評価（Evals）入門",
+   "desc": "自分のデータで小規模な評価（eval）を構築し、根拠に基づいてClaudeのモデルと プロンプトを選択します。",
+   "lessons_label": "4 レッスン",
+   "time_label": "1 時間",
+   "quiz_label": "1 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "when-to-use-what-model",
+     "title": "どのモデルをいつ使うか",
+     "kind": "lesson",
+     "section": "公開前"
+    },
+    {
+     "slug": "build-a-minimum-viable-eval",
+     "title": "実用最小限の評価（eval）を構築する",
+     "kind": "lesson",
+     "section": "公開前"
+    },
+    {
+     "slug": "iterate-the-prompt-before-you-upgrade-the-model",
+     "title": "モデルをアップグレードする前にプロンプトを反復改善する",
+     "kind": "lesson",
+     "section": "公開前"
+    },
+    {
+     "slug": "evals-in-production",
+     "title": "本番環境でのEval：CI、バッチ処理、ドリフト",
+     "kind": "lesson",
+     "section": "公開後"
+    },
+    {
+     "slug": "course-quiz",
+     "title": "コースクイズ",
+     "kind": "quiz",
+     "section": "公開後"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "公開後"
+    }
+   ],
+   "slug": "introduction-to-evals",
+   "url": "https://academy.claude.com/ja/courses/introduction-to-evals"
+  },
+  {
+   "title": "Amazon BedrockでのClaude",
+   "desc": "Amazon BedrockによるClaudeの統合とデプロイ：API実装、 ツール使用、RAGパイプライン、エージェント、AWS上での本番対応アプリケーション。",
+   "lessons_label": "65 レッスン",
+   "time_label": "8 時間",
+   "quiz_label": "8 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "overview-of-claude-models",
+     "title": "Claudeモデルの概要",
+     "kind": "lesson",
+     "section": "コース紹介"
+    },
+    {
+     "slug": "accessing-the-api",
+     "title": "APIへのアクセス",
+     "kind": "lesson",
+     "section": "APIの操作"
+    },
+    {
+     "slug": "making-a-request",
+     "title": "リクエストを送信する",
+     "kind": "lesson",
+     "section": "APIの操作"
+    },
+    {
+     "slug": "multi-turn-conversations",
+     "title": "マルチターン会話",
+     "kind": "lesson",
+     "section": "APIの操作"
+    },
+    {
+     "slug": "system-prompts",
+     "title": "システムプロンプト",
+     "kind": "lesson",
+     "section": "APIの操作"
+    },
+    {
+     "slug": "temperature",
+     "title": "Temperature",
+     "kind": "lesson",
+     "section": "APIの操作"
+    },
+    {
+     "slug": "streaming",
+     "title": "ストリーミング",
+     "kind": "lesson",
+     "section": "APIの操作"
+    },
+    {
+     "slug": "controlling-model-output",
+     "title": "モデルの出力を制御する",
+     "kind": "lesson",
+     "section": "APIの操作"
+    },
+    {
+     "slug": "structured-data",
+     "title": "構造化データ",
+     "kind": "lesson",
+     "section": "APIの操作"
+    },
+    {
+     "slug": "quiz-on-working-with-the-api",
+     "title": "APIの操作に関するクイズ",
+     "kind": "quiz",
+     "section": "APIの操作"
+    },
+    {
+     "slug": "prompt-evaluation",
+     "title": "プロンプト評価",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "a-typical-eval-workflow",
+     "title": "典型的な評価ワークフロー",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "generating-test-datasets",
+     "title": "テストデータセットの生成",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "running-the-eval",
+     "title": "評価の実行",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "model-based-grading",
+     "title": "モデルベースの採点",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "code-based-grading",
+     "title": "コードベースの採点",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "quiz-on-prompt-evaluations",
+     "title": "プロンプト評価に関するクイズ",
+     "kind": "quiz",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "prompt-engineering",
+     "title": "プロンプトエンジニアリング",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリング"
+    },
+    {
+     "slug": "being-clear-and-direct",
+     "title": "明確で直接的であること",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリング"
+    },
+    {
+     "slug": "being-specific",
+     "title": "具体的であること",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリング"
+    },
+    {
+     "slug": "structure-with-xml-tags",
+     "title": "XMLタグで構造化する",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリング"
+    },
+    {
+     "slug": "providing-examples",
+     "title": "例を提供する",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリング"
+    },
+    {
+     "slug": "quiz-on-prompt-engineering",
+     "title": "プロンプトエンジニアリングに関するクイズ",
+     "kind": "quiz",
+     "section": "プロンプトエンジニアリング"
+    },
+    {
+     "slug": "introducing-tool-use",
+     "title": "ツール使用の紹介",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "tool-functions",
+     "title": "ツール関数",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "json-schema-for-tools",
+     "title": "ツール用のJSONスキーマ",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "handling-tool-use-responses",
+     "title": "ツール使用レスポンスの処理",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "running-tool-functions",
+     "title": "ツール関数を実行する",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "sending-tool-results",
+     "title": "ツール結果の送信",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "multi-turn-conversations-with-tools",
+     "title": "ツールを使ったマルチターン会話",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "adding-multiple-tools",
+     "title": "複数のツールの追加",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "batch-tool-use",
+     "title": "バッチツール使用",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "structured-data-with-tools",
+     "title": "ツールを使った構造化データ",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "flexible-tool-extraction",
+     "title": "柔軟なツール抽出",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "the-text-editor-tool",
+     "title": "テキストエディタツール",
+     "kind": "lesson",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "quiz-on-tool-use",
+     "title": "ツール使用に関するクイズ",
+     "kind": "quiz",
+     "section": "ツール使用"
+    },
+    {
+     "slug": "introducing-retrieval-augmented-generation",
+     "title": "Retrieval Augmented Generation(検索拡張生成)の紹介",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "text-chunking-strategies",
+     "title": "テキストチャンキング戦略",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "text-embeddings",
+     "title": "テキスト埋め込み",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "the-full-rag-flow",
+     "title": "RAGの全体フロー",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "implementing-the-rag-flow",
+     "title": "RAGフローを実装する",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "bm25-lexical-search",
+     "title": "BM25 レキシカル検索",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "a-multi-search-rag-pipeline",
+     "title": "マルチサーチRAGパイプライン",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "reranking-results",
+     "title": "結果のリランキング",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "contextual-retrieval",
+     "title": "コンテキスト取得",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "quiz-on-retrieval-augmented-generation",
+     "title": "検索拡張生成（RAG）に関するクイズ",
+     "kind": "quiz",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "extended-thinking",
+     "title": "拡張思考",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "image-support",
+     "title": "画像サポート",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "pdf-support",
+     "title": "PDFサポート",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "citations",
+     "title": "引用",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "prompt-caching",
+     "title": "プロンプトキャッシュ",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "rules-of-prompt-caching",
+     "title": "プロンプトキャッシュのルール",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "quiz-on-features-of-claude",
+     "title": "Claudeの機能に関するクイズ",
+     "kind": "quiz",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "introducing-mcp",
+     "title": "MCPの紹介",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "mcp-clients",
+     "title": "MCPクライアント",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "project-setup",
+     "title": "プロジェクトのセットアップ",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "defining-tools-with-mcp",
+     "title": "MCPでツールを定義する",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "the-server-inspector",
+     "title": "サーバーインスペクター",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "implementing-a-client",
+     "title": "クライアントの実装",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "defining-resources",
+     "title": "リソースを定義する",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "accessing-resources",
+     "title": "リソースへのアクセス",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "defining-prompts",
+     "title": "プロンプトを定義する",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "prompts-in-the-client",
+     "title": "クライアント内のプロンプト",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "mcp-review",
+     "title": "MCPレビュー",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "quiz-on-model-context-protocol",
+     "title": "Model Context Protocolに関するクイズ",
+     "kind": "quiz",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "claude-code-in-action",
+     "title": "実践 Claude Code",
+     "kind": "lesson",
+     "section": "エージェント"
+    },
+    {
+     "slug": "enhancements-with-mcp-servers",
+     "title": "Claude CodeへのMCPサーバーの追加",
+     "kind": "lesson",
+     "section": "エージェント"
+    },
+    {
+     "slug": "parallelizing-claude-code",
+     "title": "Claude Codeの並列化",
+     "kind": "lesson",
+     "section": "エージェント"
+    },
+    {
+     "slug": "automated-debugging",
+     "title": "自動デバッグ",
+     "kind": "lesson",
+     "section": "エージェント"
+    },
+    {
+     "slug": "computer-use",
+     "title": "コンピューター操作",
+     "kind": "lesson",
+     "section": "エージェント"
+    },
+    {
+     "slug": "how-computer-use-works",
+     "title": "Computer Useの仕組み",
+     "kind": "lesson",
+     "section": "エージェント"
+    },
+    {
+     "slug": "qualities-of-agents",
+     "title": "エージェントの特性",
+     "kind": "lesson",
+     "section": "エージェント"
+    },
+    {
+     "slug": "final-assessment-quiz",
+     "title": "最終確認クイズ",
+     "kind": "quiz",
+     "section": "最終評価"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "最終評価"
+    }
+   ],
+   "slug": "claude-with-amazon-bedrock",
+   "url": "https://academy.claude.com/ja/courses/claude-with-amazon-bedrock"
+  },
+  {
+   "title": "Google Cloud上のClaude",
+   "desc": "Google Cloud's Agent Platformを通じてAnthropicモデルを扱う方法：セットアップ、 プロンプティング、ツール使用、RAG、エージェント、本番環境デプロイパターン。",
+   "lessons_label": "66 レッスン",
+   "time_label": "8.5 時間",
+   "quiz_label": "9 クイズ",
+   "badge": true,
+   "lessons": [
+    {
+     "slug": "accessing-the-api",
+     "title": "APIへのアクセス",
+     "kind": "lesson",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "vertex-ai-setup",
+     "title": "Vertex AI セットアップ",
+     "kind": "lesson",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "making-a-request",
+     "title": "リクエストを送る",
+     "kind": "lesson",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "multi-turn-conversations",
+     "title": "マルチターン会話",
+     "kind": "lesson",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "system-prompts",
+     "title": "システムプロンプト",
+     "kind": "lesson",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "temperature",
+     "title": "Temperature",
+     "kind": "lesson",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "response-streaming",
+     "title": "レスポンスストリーミング",
+     "kind": "lesson",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "controlling-model-output",
+     "title": "モデル出力の制御",
+     "kind": "lesson",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "structured-data",
+     "title": "構造化データ",
+     "kind": "lesson",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "quiz-on-accessing-claude-with-the-api",
+     "title": "APIでClaudeにアクセスするクイズ",
+     "kind": "quiz",
+     "section": "APIでClaudeにアクセスする"
+    },
+    {
+     "slug": "prompt-evaluation",
+     "title": "プロンプト評価",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "a-typical-eval-workflow",
+     "title": "典型的な評価ワークフロー",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "generating-test-datasets",
+     "title": "テストデータセットの生成",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "running-the-eval",
+     "title": "評価の実行",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "model-based-grading",
+     "title": "モデルベースの採点",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "code-based-grading",
+     "title": "コードベースの採点",
+     "kind": "lesson",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "quiz-on-prompt-evaluation",
+     "title": "プロンプト評価に関するクイズ",
+     "kind": "quiz",
+     "section": "プロンプト評価"
+    },
+    {
+     "slug": "prompt-engineering",
+     "title": "プロンプトエンジニアリング",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "being-clear-and-direct",
+     "title": "明確かつ直接的に伝える",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "being-specific",
+     "title": "具体的に伝える",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "structure-with-xml-tags",
+     "title": "XMLタグで構造化する",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "providing-examples",
+     "title": "例の提示",
+     "kind": "lesson",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "quiz-on-prompt-engineering-techniques",
+     "title": "プロンプトエンジニアリング技術に関するクイズ",
+     "kind": "quiz",
+     "section": "プロンプトエンジニアリングの手法"
+    },
+    {
+     "slug": "introducing-tool-use",
+     "title": "ツール使用の紹介",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "project-overview",
+     "title": "プロジェクト概要",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "tool-functions",
+     "title": "ツール関数",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "tool-schemas",
+     "title": "ツールスキーマ",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "handling-message-blocks",
+     "title": "メッセージブロックの処理",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "sending-tool-results",
+     "title": "ツール結果の送信",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "multi-turn-conversations-with-tools",
+     "title": "ツールを使ったマルチターン会話",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "implementing-multiple-turns",
+     "title": "複数ターンの実装",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "using-multiple-tools",
+     "title": "複数のツールを使用する",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "the-batch-tool",
+     "title": "バッチツール",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "tools-for-structured-data",
+     "title": "構造化データのためのツール",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "the-text-edit-tool",
+     "title": "テキスト編集ツール",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "the-web-search-tool",
+     "title": "ウェブ検索ツール",
+     "kind": "lesson",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "quiz-on-tool-use-with-claude",
+     "title": "Claudeのツール使用に関するクイズ",
+     "kind": "quiz",
+     "section": "Claudeでのツール使用"
+    },
+    {
+     "slug": "introducing-retrieval-augmented-generation",
+     "title": "Retrieval Augmented Generationの紹介",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "text-chunking-strategies",
+     "title": "テキストのチャンク分割戦略",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "text-embeddings",
+     "title": "テキスト埋め込み",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "the-full-rag-flow",
+     "title": "RAGの完全なフロー",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "implementing-the-rag-flow",
+     "title": "RAGフローの実装",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "bm25-lexical-search",
+     "title": "BM25 レキシカル検索",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "a-multi-index-rag-pipeline",
+     "title": "マルチインデックスRAGパイプライン",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "reranking-results",
+     "title": "結果のリランキング",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "contextual-retrieval",
+     "title": "コンテキストリトリーバル",
+     "kind": "lesson",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "quiz-on-retrieval-augmented-generation",
+     "title": "Retrieval Augmented Generationに関するクイズ",
+     "kind": "quiz",
+     "section": "検索拡張生成"
+    },
+    {
+     "slug": "extended-thinking",
+     "title": "拡張思考",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "image-support",
+     "title": "画像サポート",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "citations",
+     "title": "引用",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "prompt-caching",
+     "title": "プロンプトキャッシュ",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "rules-of-prompt-caching",
+     "title": "プロンプトキャッシュのルール",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "prompt-caching-in-action",
+     "title": "プロンプトキャッシュの実践",
+     "kind": "lesson",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "quiz-on-features-of-claude",
+     "title": "Claudeの機能に関するクイズ",
+     "kind": "quiz",
+     "section": "Claudeの機能"
+    },
+    {
+     "slug": "introducing-mcp",
+     "title": "MCPの紹介",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "mcp-clients",
+     "title": "MCPクライアント",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "project-setup",
+     "title": "プロジェクトのセットアップ",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "defining-tools-with-mcp",
+     "title": "MCPでツールを定義する",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "the-server-inspector",
+     "title": "サーバーインスペクター",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "implementing-a-client",
+     "title": "クライアントの実装",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "defining-resources",
+     "title": "リソースを定義する",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "accessing-resources",
+     "title": "リソースへのアクセス",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "defining-prompts",
+     "title": "プロンプトを定義する",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "prompts-in-the-client",
+     "title": "クライアントにおけるプロンプト",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "mcp-review",
+     "title": "MCPのレビュー",
+     "kind": "lesson",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "quiz-on-model-context-protocol",
+     "title": "Model Context Protocolに関するクイズ",
+     "kind": "quiz",
+     "section": "Model Context Protocol"
+    },
+    {
+     "slug": "agents-and-workflows",
+     "title": "エージェントとワークフロー",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "parallelization-workflows",
+     "title": "並列化ワークフロー",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "chaining-workflows",
+     "title": "ワークフローのチェーン化",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "routing-workflows",
+     "title": "ルーティングワークフロー",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "agents-and-tools",
+     "title": "エージェントとツール",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "environment-inspection",
+     "title": "環境検査",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "workflows-vs-agents",
+     "title": "ワークフロー対エージェント",
+     "kind": "lesson",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "quiz-on-agents-and-workflows",
+     "title": "エージェントとワークフローに関するクイズ",
+     "kind": "quiz",
+     "section": "エージェントとワークフロー"
+    },
+    {
+     "slug": "final-assessment-quiz",
+     "title": "最終評価クイズ",
+     "kind": "quiz",
+     "section": "最終評価"
+    },
+    {
+     "slug": "badge",
+     "title": "修了バッジ",
+     "kind": "badge",
+     "section": "最終評価"
+    }
+   ],
+   "slug": "claude-with-google-cloud-s-vertex-ai",
+   "url": "https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai"
+  }
+ ]
+}
