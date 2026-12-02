@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/ai-capabilities-and-limitations.md](../00_originals/ai-capabilities-and-limitations.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations) |
 | 解説メモ（入口） | [ai-capabilities-and-limitations_explained/README.md](../README.md) |
 | 解説スライド | [ai-capabilities-and-limitations-explained-slides.html](../docs/ai-capabilities-and-limitations-explained-slides.html)（原稿: [.md](../docs/ai-capabilities-and-limitations-explained-slides.md)） |
 

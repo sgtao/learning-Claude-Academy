@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/creating-with-artifacts.md](../00_originals/creating-with-artifacts.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/creating-with-artifacts) |
 | 解説メモ（入口） | [creating-with-artifacts_explained/README.md](../README.md) |
 | 解説スライド | [creating-with-artifacts-explained-slides.html](../docs/creating-with-artifacts-explained-slides.html)（原稿: [.md](../docs/creating-with-artifacts-explained-slides.md)） |
 

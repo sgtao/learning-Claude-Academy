@@ -33,7 +33,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- [原本（公開していない）](https://academy.claude.com/ja/use-cases/vendor-negotiation)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

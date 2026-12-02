@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/oncall-handoff-brief.md](../00_originals/oncall-handoff-brief.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/oncall-handoff-brief) |
 | 解説メモ（入口） | [oncall-handoff-brief_explained/README.md](../README.md) |
 | 解説スライド | [oncall-handoff-brief-explained-slides.html](../docs/oncall-handoff-brief-explained-slides.html)（原稿: [.md](../docs/oncall-handoff-brief-explained-slides.md)） |
 

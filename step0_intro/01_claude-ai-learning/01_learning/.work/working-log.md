@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/learning.md](../00_originals/learning.md)（取得したままの文字: [learning.raw.txt](../00_originals/learning.raw.txt)） |
+| 原本 | [原本（公開していない）](https://claude.ai/learning)（取得したままの文字: [learning.raw.txt](https://claude.ai/learning)） |
 | 解説メモ（入口） | [learning_explained/README.md](../README.md) |
 | 解説スライド | [learning-explained-slides.html](../docs/learning-explained-slides.html)（原稿: [.md](../docs/learning-explained-slides.md)） |
 

@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/prd-from-a-one-pager.md](../00_originals/prd-from-a-one-pager.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/prd-from-a-one-pager) |
 | 解説メモ（入口） | [prd-from-a-one-pager_explained/README.md](../README.md) |
 | 解説スライド | [prd-from-a-one-pager-explained-slides.html](../docs/prd-from-a-one-pager-explained-slides.html)（原稿: [.md](../docs/prd-from-a-one-pager-explained-slides.md)） |
 

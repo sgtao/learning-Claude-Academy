@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/create-new-hire-onboarding-guides.md](../00_originals/create-new-hire-onboarding-guides.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/create-new-hire-onboarding-guides) |
 | 解説メモ（入口） | [create-new-hire-onboarding-guides_explained/README.md](../README.md) |
 | 解説スライド | [create-new-hire-onboarding-guides-explained-slides.html](../docs/create-new-hire-onboarding-guides-explained-slides.html)（原稿: [.md](../docs/create-new-hire-onboarding-guides-explained-slides.md)） |
 

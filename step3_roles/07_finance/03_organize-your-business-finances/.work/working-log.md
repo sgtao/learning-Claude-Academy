@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/organize-your-business-finances.md](../00_originals/organize-your-business-finances.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/organize-your-business-finances) |
 | 解説メモ（入口） | [organize-your-business-finances_explained/README.md](../README.md) |
 | 解説スライド | [organize-your-business-finances-explained-slides.html](../docs/organize-your-business-finances-explained-slides.html)（原稿: [.md](../docs/organize-your-business-finances-explained-slides.md)） |
 

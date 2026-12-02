@@ -13,9 +13,9 @@
 ## セクション
 入力の見出しによる区切りです。
 
-- 1 : [文書インベントリ](./01_source.md#文書インベントリ)
-- 2 : [管理領域別のカバレッジ](./01_source.md#管理領域別のカバレッジ)
-- 3 : [特定された不足箇所](./01_source.md#特定された不足箇所)
+- 1 : [文書インベントリ](https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit)
+- 2 : [管理領域別のカバレッジ](https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit)
+- 3 : [特定された不足箇所](https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit)
 
 -----
 [toTop](#totoppage)
@@ -36,7 +36,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- [原本（公開していない）](https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

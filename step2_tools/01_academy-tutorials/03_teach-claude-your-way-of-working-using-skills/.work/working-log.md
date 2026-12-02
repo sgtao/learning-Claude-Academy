@@ -25,7 +25,7 @@
 | FAQ（8 件） | [11_question_and_answer.md](../11_question_and_answer.md) |
 | ガイド役のプロンプト | [12_LLM_prompts_as_guide.md](../12_LLM_prompts_as_guide.md) |
 | 解説スライド（9 枚） | [HTML](../docs/teach-claude-your-way-of-working-using-skills-explained-slides.html)・[MD](../docs/teach-claude-your-way-of-working-using-skills-explained-slides.md) |
-| 原本 | [00_originals](../00_originals/teach-claude-your-way-of-working-using-skills.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/tutorials/teach-claude-your-way-of-working-using-skills) |
 
 ## 検査の結果（2026-11-24。実際に出力を確認したもの）
 - 解説メモ：check_docs C-1〜C-12 の 12 PASS

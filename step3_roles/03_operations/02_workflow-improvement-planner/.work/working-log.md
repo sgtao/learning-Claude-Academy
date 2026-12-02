@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/workflow-improvement-planner.md](../00_originals/workflow-improvement-planner.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/workflow-improvement-planner) |
 | 解説メモ（入口） | [workflow-improvement-planner_explained/README.md](../README.md) |
 | 解説スライド | [workflow-improvement-planner-explained-slides.html](../docs/workflow-improvement-planner-explained-slides.html)（原稿: [.md](../docs/workflow-improvement-planner-explained-slides.md)） |
 

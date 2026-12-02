@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/verify-statistics-from-raw-data.md](../00_originals/verify-statistics-from-raw-data.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/verify-statistics-from-raw-data) |
 | 解説メモ（入口） | [verify-statistics-from-raw-data_explained/README.md](../README.md) |
 | 解説スライド | [verify-statistics-from-raw-data-explained-slides.html](../docs/verify-statistics-from-raw-data-explained-slides.html)（原稿: [.md](../docs/verify-statistics-from-raw-data-explained-slides.md)） |
 

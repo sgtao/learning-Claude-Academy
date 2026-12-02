@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/ai-fluency-framework-foundations.md](../00_originals/ai-fluency-framework-foundations.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations) |
 | 解説メモ（入口） | [ai-fluency-framework-foundations_explained/README.md](../README.md) |
 | 解説スライド | [ai-fluency-framework-foundations-explained-slides.html](../docs/ai-fluency-framework-foundations-explained-slides.html)（原稿: [.md](../docs/ai-fluency-framework-foundations-explained-slides.md)） |
 

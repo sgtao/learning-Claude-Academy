@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/claude-in-action-use-cases-by-role.md](../00_originals/claude-in-action-use-cases-by-role.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/claude-in-action-use-cases-by-role) |
 | 解説メモ（入口） | [claude-in-action-use-cases-by-role_explained/README.md](../README.md) |
 | 解説スライド | [claude-in-action-use-cases-by-role-explained-slides.html](../docs/claude-in-action-use-cases-by-role-explained-slides.html)（原稿: [.md](../docs/claude-in-action-use-cases-by-role-explained-slides.md)） |
 

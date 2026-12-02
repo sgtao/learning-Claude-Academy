@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/getting-better-results.md](../00_originals/getting-better-results.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/getting-better-results) |
 | 解説メモ（入口） | [getting-better-results_explained/README.md](../README.md) |
 | 解説スライド | [getting-better-results-explained-slides.html](../docs/getting-better-results-explained-slides.html)（原稿: [.md](../docs/getting-better-results-explained-slides.md)） |
 

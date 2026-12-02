@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/roles-operations.md](../00_originals/roles-operations.md) |
+| 原本 | [原本（公開していない）](https://claude.ai/learning/roles/operations) |
 | 解説メモ（入口） | [roles-operations_explained/README.md](../README.md) |
 | 解説スライド | [roles-operations-explained-slides.html](../docs/roles-operations-explained-slides.html)（原稿: [.md](../docs/roles-operations-explained-slides.md)） |
 

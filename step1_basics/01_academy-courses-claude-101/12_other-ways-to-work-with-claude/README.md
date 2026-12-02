@@ -32,7 +32,7 @@ Claude Academy のコース「Claude 101」のレッスン 12 の本文です。
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/other-ways-to-work-with-claude)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

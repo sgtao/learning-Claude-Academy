@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/campaign-brief.md](../00_originals/campaign-brief.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/campaign-brief) |
 | 解説メモ（入口） | [campaign-brief_explained/README.md](../README.md) |
 | 解説スライド | [campaign-brief-explained-slides.html](../docs/campaign-brief-explained-slides.html)（原稿: [.md](../docs/campaign-brief-explained-slides.md)） |
 

@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/roles-hr.md](../00_originals/roles-hr.md) |
+| 原本 | [原本（公開していない）](https://claude.ai/learning/roles/hr) |
 | 解説メモ（入口） | [roles-hr_explained/README.md](../README.md) |
 | 解説スライド | [roles-hr-explained-slides.html](../docs/roles-hr-explained-slides.html)（原稿: [.md](../docs/roles-hr-explained-slides.md)） |
 

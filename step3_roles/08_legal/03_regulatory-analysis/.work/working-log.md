@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/regulatory-analysis.md](../00_originals/regulatory-analysis.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/regulatory-analysis) |
 | 解説メモ（入口） | [regulatory-analysis_explained/README.md](../README.md) |
 | 解説スライド | [regulatory-analysis-explained-slides.html](../docs/regulatory-analysis-explained-slides.html)（原稿: [.md](../docs/regulatory-analysis-explained-slides.md)） |
 

@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/on-brand-content.md](../00_originals/on-brand-content.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/on-brand-content) |
 | 解説メモ（入口） | [on-brand-content_explained/README.md](../README.md) |
 | 解説スライド | [on-brand-content-explained-slides.html](../docs/on-brand-content-explained-slides.html)（原稿: [.md](../docs/on-brand-content-explained-slides.md)） |
 

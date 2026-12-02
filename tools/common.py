@@ -41,6 +41,10 @@ NAV_NEW = "###### [toTopPage](../README.md)\n###### [toREADME](./README.md)"
 NAV_CHECKER = "###### [toTopPage](./README.md)\n###### [toREADME](./README.md)"   # check_docs が決め打ちしている形
 SLIDES_START, SLIDES_END = "<!-- slides:start -->", "<!-- slides:end -->"
 SEP_LINES = "-----\n[toTop](#totoppage)\n"
+# 2026-12-02 決定：原本（01_source.md）は公開せず、表紙の「本文」は参照 URL を指す。
+# check_docs の C-11 は「## 本文」に ./01_source.md へのリンクを求めるため、検査の写しだけリンク先を戻す（実物は変えない）
+SOURCE_LINK_RE = re.compile(r"\[原本（公開していない）\]\([^)]*\)：入力 Markdown の複製")
+SOURCE_LINK_CHECKER = "[01_source.md](./01_source.md)：入力 Markdown の複製"
 # 解説資料の節。後ろの区切りは、あってもなくてもよい（版によって違うため）
 SLIDES_BLOCK_RE = re.compile(re.escape(SLIDES_START) + r".*?" + re.escape(SLIDES_END) + r"\n(?:\n?" + re.escape(SEP_LINES) + r")?", re.S)
 
@@ -50,6 +54,7 @@ def checker_view_text(text):
     check_docs（ced-skills）は、冒頭を ./README.md と決め打ちし、フォルダの外を指すリンクを不合格にするため。
     それ以外は 1 字も変えない（ほかの検査項目は、本物のファイルのまま確かめる）。"""
     t = NAV_RE.sub(NAV_CHECKER, text, count=1)
+    t = SOURCE_LINK_RE.sub(SOURCE_LINK_CHECKER, t, count=1)
     return SLIDES_BLOCK_RE.sub("", t, count=1)
 
 

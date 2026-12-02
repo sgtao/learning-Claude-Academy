@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/roles-product.md](../00_originals/roles-product.md) |
+| 原本 | [原本（公開していない）](https://claude.ai/learning/roles/product) |
 | 解説メモ（入口） | [roles-product_explained/README.md](../README.md) |
 | 解説スライド | [roles-product-explained-slides.html](../docs/roles-product-explained-slides.html)（原稿: [.md](../docs/roles-product-explained-slides.md)） |
 

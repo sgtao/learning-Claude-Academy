@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/variance-exec-slides.md](../00_originals/variance-exec-slides.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/variance-exec-slides) |
 | 解説メモ（入口） | [variance-exec-slides_explained/README.md](../README.md) |
 | 解説スライド | [variance-exec-slides-explained-slides.html](../docs/variance-exec-slides-explained-slides.html)（原稿: [.md](../docs/variance-exec-slides-explained-slides.md)） |
 

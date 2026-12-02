@@ -18,7 +18,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/get-started-in-claude-cowork-in-three-steps.md](../00_originals/get-started-in-claude-cowork-in-three-steps.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/tutorials/get-started-in-claude-cowork-in-three-steps) |
 | 解説メモ（入口） | [get-started-in-claude-cowork-in-three-steps_explained/README.md](../README.md) |
 | 解説スライド | [get-started-in-claude-cowork-in-three-steps-explained-slides.html](../docs/get-started-in-claude-cowork-in-three-steps-explained-slides.html)（原稿: [.md](../docs/get-started-in-claude-cowork-in-three-steps-explained-slides.md)） |
 

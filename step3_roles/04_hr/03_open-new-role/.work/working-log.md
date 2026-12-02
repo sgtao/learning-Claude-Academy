@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/open-new-role.md](../00_originals/open-new-role.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/open-new-role) |
 | 解説メモ（入口） | [open-new-role_explained/README.md](../README.md) |
 | 解説スライド | [open-new-role-explained-slides.html](../docs/open-new-role-explained-slides.html)（原稿: [.md](../docs/open-new-role-explained-slides.md)） |
 

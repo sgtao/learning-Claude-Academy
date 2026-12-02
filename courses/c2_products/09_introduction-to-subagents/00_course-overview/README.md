@@ -37,7 +37,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- レッスン原本は公開していない。参照先：[コースのページ](https://academy.claude.com/ja/courses/introduction-to-subagents)（レッスンごとのリンクは上の一覧）
+- [原本（公開していない）](https://academy.claude.com/ja/courses/introduction-to-subagents)：入力 Markdown の複製（本文は変更していません）。レッスンごとのリンクは上の一覧
 
 -----
 [toTop](#totoppage)

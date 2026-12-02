@@ -18,7 +18,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/delegating-your-first-task-in-claude-cowork.md](../00_originals/delegating-your-first-task-in-claude-cowork.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/tutorials/delegating-your-first-task-in-claude-cowork) |
 | 解説メモ（入口） | [delegating-your-first-task-in-claude-cowork_explained/README.md](../README.md) |
 | 解説スライド | [delegating-your-first-task-in-claude-cowork-explained-slides.html](../docs/delegating-your-first-task-in-claude-cowork-explained-slides.html)（原稿: [.md](../docs/delegating-your-first-task-in-claude-cowork-explained-slides.md)） |
 

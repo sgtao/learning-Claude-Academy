@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/plan-your-literature-review.md](../00_originals/plan-your-literature-review.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/plan-your-literature-review) |
 | 解説メモ（入口） | [plan-your-literature-review_explained/README.md](../README.md) |
 | 解説スライド | [plan-your-literature-review-explained-slides.html](../docs/plan-your-literature-review-explained-slides.html)（原稿: [.md](../docs/plan-your-literature-review-explained-slides.md)） |
 

@@ -13,7 +13,7 @@
 ## セクション
 入力の見出しによる区切りです。
 
-- 1 : [プラグインの例](./01_source.md#プラグインの例)
+- 1 : [プラグインの例](https://academy.claude.com/ja/tutorials/customize-claude-cowork)
 
 -----
 [toTop](#totoppage)
@@ -34,7 +34,7 @@ Claude をカスタマイズし、自分のシステムとチームのやり方�
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- [原本（公開していない）](https://academy.claude.com/ja/tutorials/customize-claude-cowork)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

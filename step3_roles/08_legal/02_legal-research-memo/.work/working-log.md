@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/legal-research-memo.md](../00_originals/legal-research-memo.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/legal-research-memo) |
 | 解説メモ（入口） | [legal-research-memo_explained/README.md](../README.md) |
 | 解説スライド | [legal-research-memo-explained-slides.html](../docs/legal-research-memo-explained-slides.html)（原稿: [.md](../docs/legal-research-memo-explained-slides.md)） |
 

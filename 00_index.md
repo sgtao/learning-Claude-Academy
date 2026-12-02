@@ -121,45 +121,45 @@
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
 |---|---|---|---|---|---|---|
 | c2-09 | [サブエージェント入門](courses/c2_products/09_introduction-to-subagents/00_course-overview/README.md) | 45 | 学習・ビジネス | 完了 |  | コース単位。レッスン 4 件を取得・連結し、解説メモ 5 本・スライド 8 枚を作成（レッスンは lessons.csv で管理） |
-| c2-06 | [実践Claude Code](courses/c2_products/06_claude-code-in-action/00_course-overview/README.md) | 60 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 29402 字）。解説メモ・スライドは未作成 |
-| c2-07 | [Model Context Protocol入門](courses/c2_products/07_introduction-to-model-context-protocol/00_course-overview/README.md) | 60 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 17058 字）。解説メモ・スライドは未作成 |
-| c2-08 | [Model Context Protocol: 高度なトピック](courses/c2_products/08_model-context-protocol-advanced-topics/00_course-overview/README.md) | 90 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 2449 字）。解説メモ・スライドは未作成 |
-| c2-10 | [Agent Skills入門](courses/c2_products/10_introduction-to-agent-skills/00_course-overview/README.md) | 60 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 19014 字）。解説メモ・スライドは未作成 |
-| c2-11 | [AIネイティブSDLCプレイブック](courses/c2_products/11_ai-native-sdlc-playbook/00_course-overview/README.md) | 90 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 55363 字）。解説メモ・スライドは未作成 |
-| c2-12 | [Claude Enterpriseを自信を持って導入する：ロールアウトを形作る5つの決定](courses/c2_products/12_deploying-claude-enterprise-with-confidence/00_course-overview/README.md) | 150 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 61698 字）。解説メモ・スライドは未作成 |
+| c2-06 | [実践Claude Code](courses/c2_products/06_claude-code-in-action/00_course-overview/README.md) | 60 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 29402 字）。解説メモ・スライドは未作成 |
+| c2-07 | [Model Context Protocol入門](courses/c2_products/07_introduction-to-model-context-protocol/00_course-overview/README.md) | 60 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 17058 字）。解説メモ・スライドは未作成 |
+| c2-08 | [Model Context Protocol: 高度なトピック](courses/c2_products/08_model-context-protocol-advanced-topics/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 2449 字）。解説メモ・スライドは未作成 |
+| c2-10 | [Agent Skills入門](courses/c2_products/10_introduction-to-agent-skills/00_course-overview/README.md) | 60 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 19014 字）。解説メモ・スライドは未作成 |
+| c2-11 | [AIネイティブSDLCプレイブック](courses/c2_products/11_ai-native-sdlc-playbook/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 55363 字）。解説メモ・スライドは未作成 |
+| c2-12 | [Claude Enterpriseを自信を持って導入する：ロールアウトを形作る5つの決定](courses/c2_products/12_deploying-claude-enterprise-with-confidence/00_course-overview/README.md) | 150 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 61698 字）。解説メモ・スライドは未作成 |
 
 ## 分野 c1_getting-started：旅を始める（`courses/c1_getting-started/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
 |---|---|---|---|---|---|---|
-| c1-02 | [Claude Code 101](courses/c1_getting-started/02_claude-code-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 21880 字）。解説メモ・スライドは未作成 |
-| c1-04 | [Claude Tag入門](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/README.md) | 150 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 27220 字）。解説メモ・スライドは未作成 |
-| c1-05 | [Claude Platform 101](courses/c1_getting-started/05_claude-platform-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 40436 字）。解説メモ・スライドは未作成 |
+| c1-02 | [Claude Code 101](courses/c1_getting-started/02_claude-code-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 21880 字）。解説メモ・スライドは未作成 |
+| c1-04 | [Claude Tag入門](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/README.md) | 150 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 27220 字）。解説メモ・スライドは未作成 |
+| c1-05 | [Claude Platform 101](courses/c1_getting-started/05_claude-platform-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 40436 字）。解説メモ・スライドは未作成 |
 
 ## 分野 c3_ai-fluency：AI に精通する（`courses/c3_ai-fluency/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
 |---|---|---|---|---|---|---|
-| c3-15 | [効果的な人間とエージェントのチームを構築する（ベータ）](courses/c3_ai-fluency/15_building-effective-human-agent-teams/00_course-overview/README.md) | 45 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 7014 字）。解説メモ・スライドは未作成 |
-| c3-16 | [ビルダーのためのAI活用力](courses/c3_ai-fluency/16_ai-fluency-for-builders/00_course-overview/README.md) | 180 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 11839 字）。解説メモ・スライドは未作成 |
-| c3-17 | [クリエイティブワークのためのAI活用力](courses/c3_ai-fluency/17_ai-fluency-for-creative-work/00_course-overview/README.md) | 300 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 6800 字）。解説メモ・スライドは未作成 |
-| c3-18 | [教育者のためのAI活用力](courses/c3_ai-fluency/18_ai-fluency-for-educators/00_course-overview/README.md) | 90 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 7494 字）。解説メモ・スライドは未作成 |
-| c3-19 | [pK–12教育者のためのAI活用力](courses/c3_ai-fluency/19_ai-fluency-for-k-12-educators/00_course-overview/README.md) | 180 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 3599 字）。解説メモ・スライドは未作成 |
-| c3-20 | [pK-12向けAI活用力トレーナー養成](courses/c3_ai-fluency/20_ai-fluency-for-pk-12-train-the-trainer/00_course-overview/README.md) | 45 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 2443 字）。解説メモ・スライドは未作成 |
-| c3-21 | [AI活用力を教える](courses/c3_ai-fluency/21_teaching-ai-fluency/00_course-overview/README.md) | 270 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 10452 字）。解説メモ・スライドは未作成 |
-| c3-22 | [非営利団体向けAI活用力](courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/README.md) | 240 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 15689 字）。解説メモ・スライドは未作成 |
-| c3-23 | [中小企業のためのAI活用力](courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview/README.md) | 210 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 13029 字）。解説メモ・スライドは未作成 |
-| c3-24 | [学生向けAI活用力](courses/c3_ai-fluency/24_ai-fluency-for-students/00_course-overview/README.md) | 180 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 7237 字）。解説メモ・スライドは未作成 |
+| c3-15 | [効果的な人間とエージェントのチームを構築する（ベータ）](courses/c3_ai-fluency/15_building-effective-human-agent-teams/00_course-overview/README.md) | 45 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 7014 字）。解説メモ・スライドは未作成 |
+| c3-16 | [ビルダーのためのAI活用力](courses/c3_ai-fluency/16_ai-fluency-for-builders/00_course-overview/README.md) | 180 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 11839 字）。解説メモ・スライドは未作成 |
+| c3-17 | [クリエイティブワークのためのAI活用力](courses/c3_ai-fluency/17_ai-fluency-for-creative-work/00_course-overview/README.md) | 300 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 6800 字）。解説メモ・スライドは未作成 |
+| c3-18 | [教育者のためのAI活用力](courses/c3_ai-fluency/18_ai-fluency-for-educators/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 7494 字）。解説メモ・スライドは未作成 |
+| c3-19 | [pK–12教育者のためのAI活用力](courses/c3_ai-fluency/19_ai-fluency-for-k-12-educators/00_course-overview/README.md) | 180 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 3599 字）。解説メモ・スライドは未作成 |
+| c3-20 | [pK-12向けAI活用力トレーナー養成](courses/c3_ai-fluency/20_ai-fluency-for-pk-12-train-the-trainer/00_course-overview/README.md) | 45 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 2443 字）。解説メモ・スライドは未作成 |
+| c3-21 | [AI活用力を教える](courses/c3_ai-fluency/21_teaching-ai-fluency/00_course-overview/README.md) | 270 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 10452 字）。解説メモ・スライドは未作成 |
+| c3-22 | [非営利団体向けAI活用力](courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/README.md) | 240 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 15689 字）。解説メモ・スライドは未作成 |
+| c3-23 | [中小企業のためのAI活用力](courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview/README.md) | 210 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 13029 字）。解説メモ・スライドは未作成 |
+| c3-24 | [学生向けAI活用力](courses/c3_ai-fluency/24_ai-fluency-for-students/00_course-overview/README.md) | 180 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 7237 字）。解説メモ・スライドは未作成 |
 
 ## 分野 c4_api：API で構築する（`courses/c4_api/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
 |---|---|---|---|---|---|---|
-| c4-25 | [Claude APIで構築する](courses/c4_api/25_building-with-the-claude-api/00_course-overview/README.md) | 540 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 122835 字）。解説メモ・スライドは未作成 |
-| c4-26 | [Messages API を使ったツール使用](courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/README.md) | 90 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 27251 字）。解説メモ・スライドは未作成 |
-| c4-27 | [評価（Evals）入門](courses/c4_api/27_introduction-to-evals/00_course-overview/README.md) | 60 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 19949 字）。解説メモ・スライドは未作成 |
-| c4-28 | [Amazon BedrockでのClaude](courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/README.md) | 480 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 117577 字）。解説メモ・スライドは未作成 |
-| c4-29 | [Google Cloud上のClaude](courses/c4_api/29_claude-with-google-cloud-s-vertex-ai/00_course-overview/README.md) | 510 | 学習・ビジネス | 取得済 |  | レッスン原本を取得・連結（本文 118450 字）。解説メモ・スライドは未作成 |
+| c4-25 | [Claude APIで構築する](courses/c4_api/25_building-with-the-claude-api/00_course-overview/README.md) | 540 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 122835 字）。解説メモ・スライドは未作成 |
+| c4-26 | [Messages API を使ったツール使用](courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 27251 字）。解説メモ・スライドは未作成 |
+| c4-27 | [評価（Evals）入門](courses/c4_api/27_introduction-to-evals/00_course-overview/README.md) | 60 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 19949 字）。解説メモ・スライドは未作成 |
+| c4-28 | [Amazon BedrockでのClaude](courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/README.md) | 480 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 117577 字）。解説メモ・スライドは未作成 |
+| c4-29 | [Google Cloud上のClaude](courses/c4_api/29_claude-with-google-cloud-s-vertex-ai/00_course-overview/README.md) | 510 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 118450 字）。解説メモ・スライドは未作成 |
 
 ## note
 

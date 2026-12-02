@@ -32,7 +32,7 @@ Claude Academy のチュートリアル。何度も Claude に説明している
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- [原本（公開していない）](https://academy.claude.com/ja/tutorials/teach-claude-your-way-of-working-using-skills)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

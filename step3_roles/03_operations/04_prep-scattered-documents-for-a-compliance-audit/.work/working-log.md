@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/prep-scattered-documents-for-a-compliance-audit.md](../00_originals/prep-scattered-documents-for-a-compliance-audit.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit) |
 | 解説メモ（入口） | [prep-scattered-documents-for-a-compliance-audit_explained/README.md](../README.md) |
 | 解説スライド | [prep-scattered-documents-for-a-compliance-audit-explained-slides.html](../docs/prep-scattered-documents-for-a-compliance-audit-explained-slides.html)（原稿: [.md](../docs/prep-scattered-documents-for-a-compliance-audit-explained-slides.md)） |
 

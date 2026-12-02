@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/design-spec-from-threads.md](../00_originals/design-spec-from-threads.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/design-spec-from-threads) |
 | 解説メモ（入口） | [design-spec-from-threads_explained/README.md](../README.md) |
 | 解説スライド | [design-spec-from-threads-explained-slides.html](../docs/design-spec-from-threads-explained-slides.html)（原稿: [.md](../docs/design-spec-from-threads-explained-slides.md)） |
 

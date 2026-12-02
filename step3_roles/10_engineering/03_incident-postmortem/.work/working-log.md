@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/incident-postmortem.md](../00_originals/incident-postmortem.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/incident-postmortem) |
 | 解説メモ（入口） | [incident-postmortem_explained/README.md](../README.md) |
 | 解説スライド | [incident-postmortem-explained-slides.html](../docs/incident-postmortem-explained-slides.html)（原稿: [.md](../docs/incident-postmortem-explained-slides.md)） |
 

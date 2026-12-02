@@ -64,3 +64,9 @@ build/
 courses/**/00_lessons/
 courses/**/00_originals/
 courses/**/01_source.md
+
+# ---- 2026-12-02 決定（方針変更）: 全ページのレッスン・記事の原本は公開せず、参照 URL で扱う ----
+# 原本は手元に残すが git では追跡しない（履歴には残る）。取り直しは台帳の url から
+00_originals/
+00_lessons/
+01_source.md

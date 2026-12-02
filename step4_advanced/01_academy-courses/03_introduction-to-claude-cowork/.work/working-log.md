@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/introduction-to-claude-cowork.md](../00_originals/introduction-to-claude-cowork.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/introduction-to-claude-cowork) |
 | 解説メモ（入口） | [introduction-to-claude-cowork_explained/README.md](../README.md) |
 | 解説スライド | [introduction-to-claude-cowork-explained-slides.html](../docs/introduction-to-claude-cowork-explained-slides.html)（原稿: [.md](../docs/introduction-to-claude-cowork-explained-slides.md)） |
 

@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/configuration-and-multi-file-skills.md](../00_originals/configuration-and-multi-file-skills.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/tutorials/configuration-and-multi-file-skills) |
 | 解説メモ（入口） | [configuration-and-multi-file-skills_explained/README.md](../README.md) |
 | 解説スライド | [configuration-and-multi-file-skills-explained-slides.html](../docs/configuration-and-multi-file-skills-explained-slides.html)（原稿: [.md](../docs/configuration-and-multi-file-skills-explained-slides.md)） |
 

@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/vendor-negotiation.md](../00_originals/vendor-negotiation.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/vendor-negotiation) |
 | 解説メモ（入口） | [vendor-negotiation_explained/README.md](../README.md) |
 | 解説スライド | [vendor-negotiation-explained-slides.html](../docs/vendor-negotiation-explained-slides.html)（原稿: [.md](../docs/vendor-negotiation-explained-slides.md)） |
 

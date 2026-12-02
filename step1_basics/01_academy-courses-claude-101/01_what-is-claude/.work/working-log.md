@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/what-is-claude.md](../00_originals/what-is-claude.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/what-is-claude) |
 | 解説メモ（入口） | [what-is-claude_explained/README.md](../README.md) |
 | 解説スライド | [what-is-claude-explained-slides.html](../docs/what-is-claude-explained-slides.html)（原稿: [.md](../docs/what-is-claude-explained-slides.md)） |
 

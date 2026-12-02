@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/what-s-next.md](../00_originals/what-s-next.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/what-s-next) |
 | 解説メモ（入口） | [what-s-next_explained/README.md](../README.md) |
 | 解説スライド | [what-s-next-explained-slides.html](../docs/what-s-next-explained-slides.html)（原稿: [.md](../docs/what-s-next-explained-slides.md)） |
 

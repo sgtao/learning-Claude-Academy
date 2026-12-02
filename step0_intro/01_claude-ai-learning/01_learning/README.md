@@ -13,11 +13,11 @@
 ## セクション
 入力の見出しによる区切りです。
 
-- 1 : [注目のラーニング](./01_source.md#注目のラーニング)
-- 2 : [はじめに](./01_source.md#はじめに)
-- 3 : [デザイン、デッキ、ドキュメントを作成](./01_source.md#デザインデッキドキュメントを作成)
-- 4 : [役割別に探す](./01_source.md#役割別に探す)
-- 5 : [学習チェックインをスケジュールする](./01_source.md#学習チェックインをスケジュールする)
+- 1 : [注目のラーニング](https://claude.ai/learning)
+- 2 : [はじめに](https://claude.ai/learning)
+- 3 : [デザイン、デッキ、ドキュメントを作成](https://claude.ai/learning)
+- 4 : [役割別に探す](https://claude.ai/learning)
+- 5 : [学習チェックインをスケジュールする](https://claude.ai/learning)
 
 -----
 [toTop](#totoppage)
@@ -40,7 +40,7 @@ Claude の学習ページ（claude.ai/learning）の入口を起こした資料�
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- [原本（公開していない）](https://claude.ai/learning)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

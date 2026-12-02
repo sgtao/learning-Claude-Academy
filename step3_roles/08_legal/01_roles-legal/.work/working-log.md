@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/roles-legal.md](../00_originals/roles-legal.md) |
+| 原本 | [原本（公開していない）](https://claude.ai/learning/roles/legal) |
 | 解説メモ（入口） | [roles-legal_explained/README.md](../README.md) |
 | 解説スライド | [roles-legal-explained-slides.html](../docs/roles-legal-explained-slides.html)（原稿: [.md](../docs/roles-legal-explained-slides.md)） |
 

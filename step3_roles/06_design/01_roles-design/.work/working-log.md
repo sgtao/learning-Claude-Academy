@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/roles-design.md](../00_originals/roles-design.md) |
+| 原本 | [原本（公開していない）](https://claude.ai/learning/roles/design) |
 | 解説メモ（入口） | [roles-design_explained/README.md](../README.md) |
 | 解説スライド | [roles-design-explained-slides.html](../docs/roles-design-explained-slides.html)（原稿: [.md](../docs/roles-design-explained-slides.md)） |
 

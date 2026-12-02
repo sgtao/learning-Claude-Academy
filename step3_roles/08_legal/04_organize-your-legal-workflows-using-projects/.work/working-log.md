@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/organize-your-legal-workflows-using-projects.md](../00_originals/organize-your-legal-workflows-using-projects.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/organize-your-legal-workflows-using-projects) |
 | 解説メモ（入口） | [organize-your-legal-workflows-using-projects_explained/README.md](../README.md) |
 | 解説スライド | [organize-your-legal-workflows-using-projects-explained-slides.html](../docs/organize-your-legal-workflows-using-projects-explained-slides.html)（原稿: [.md](../docs/organize-your-legal-workflows-using-projects-explained-slides.md)） |
 

@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/uxr-synthesis.md](../00_originals/uxr-synthesis.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/uxr-synthesis) |
 | 解説メモ（入口） | [uxr-synthesis_explained/README.md](../README.md) |
 | 解説スライド | [uxr-synthesis-explained-slides.html](../docs/uxr-synthesis-explained-slides.html)（原稿: [.md](../docs/uxr-synthesis-explained-slides.md)） |
 

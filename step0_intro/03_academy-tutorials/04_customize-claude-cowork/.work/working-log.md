@@ -18,7 +18,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/customize-claude-cowork.md](../00_originals/customize-claude-cowork.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/tutorials/customize-claude-cowork) |
 | 解説メモ（入口） | [customize-claude-cowork_explained/README.md](../README.md) |
 | 解説スライド | [customize-claude-cowork-explained-slides.html](../docs/customize-claude-cowork-explained-slides.html)（原稿: [.md](../docs/customize-claude-cowork-explained-slides.md)） |
 

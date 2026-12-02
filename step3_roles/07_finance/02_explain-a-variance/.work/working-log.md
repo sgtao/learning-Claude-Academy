@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/explain-a-variance.md](../00_originals/explain-a-variance.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/explain-a-variance) |
 | 解説メモ（入口） | [explain-a-variance_explained/README.md](../README.md) |
 | 解説スライド | [explain-a-variance-explained-slides.html](../docs/explain-a-variance-explained-slides.html)（原稿: [.md](../docs/explain-a-variance-explained-slides.md)） |
 

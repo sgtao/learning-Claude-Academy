@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/work-through-grant-options-in-chat-with-claude.md](../00_originals/work-through-grant-options-in-chat-with-claude.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/work-through-grant-options-in-chat-with-claude) |
 | 解説メモ（入口） | [work-through-grant-options-in-chat-with-claude_explained/README.md](../README.md) |
 | 解説スライド | [work-through-grant-options-in-chat-with-claude-explained-slides.html](../docs/work-through-grant-options-in-chat-with-claude-explained-slides.html)（原稿: [.md](../docs/work-through-grant-options-in-chat-with-claude-explained-slides.md)） |
 

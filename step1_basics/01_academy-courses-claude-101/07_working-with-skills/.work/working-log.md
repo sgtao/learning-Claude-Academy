@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/working-with-skills.md](../00_originals/working-with-skills.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/working-with-skills) |
 | 解説メモ（入口） | [working-with-skills_explained/README.md](../README.md) |
 | 解説スライド | [working-with-skills-explained-slides.html](../docs/working-with-skills-explained-slides.html)（原稿: [.md](../docs/working-with-skills-explained-slides.md)） |
 

@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/introduction-to-projects.md](../00_originals/introduction-to-projects.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/introduction-to-projects) |
 | 解説メモ（入口） | [introduction-to-projects_explained/README.md](../README.md) |
 | 解説スライド | [introduction-to-projects-explained-slides.html](../docs/introduction-to-projects-explained-slides.html)（原稿: [.md](../docs/introduction-to-projects-explained-slides.md)） |
 

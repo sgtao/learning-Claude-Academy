@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/claude-desktop-app-chat-cowork-code.md](../00_originals/claude-desktop-app-chat-cowork-code.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/claude-desktop-app-chat-cowork-code) |
 | 解説メモ（入口） | [claude-desktop-app-chat-cowork-code_explained/README.md](../README.md) |
 | 解説スライド | [claude-desktop-app-chat-cowork-code-explained-slides.html](../docs/claude-desktop-app-chat-cowork-code-explained-slides.html)（原稿: [.md](../docs/claude-desktop-app-chat-cowork-code-explained-slides.md)） |
 

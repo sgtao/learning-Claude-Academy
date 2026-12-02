@@ -13,7 +13,7 @@
 ## セクション
 入力の見出しによる区切りです。
 
-- 1 : [一貫した品質のためにSkill（新しいタブで開きます）を作成する](./01_source.md#一貫した品質のためにskill新しいタブで開きますを作成する)
+- 1 : [一貫した品質のためにSkill（新しいタブで開きます）を作成する](https://academy.claude.com/ja/use-cases/create-brand-assets)
 
 -----
 [toTop](#totoppage)
@@ -35,7 +35,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- [原本（公開していない）](https://academy.claude.com/ja/use-cases/create-brand-assets)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/account-research-brief.md](../00_originals/account-research-brief.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/use-cases/account-research-brief) |
 | 解説メモ（入口） | [account-research-brief_explained/README.md](../README.md) |
 | 解説スライド | [account-research-brief-explained-slides.html](../docs/account-research-brief-explained-slides.html)（原稿: [.md](../docs/account-research-brief-explained-slides.md)） |
 

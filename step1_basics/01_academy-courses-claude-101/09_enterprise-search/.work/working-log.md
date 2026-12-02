@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/enterprise-search.md](../00_originals/enterprise-search.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/enterprise-search) |
 | 解説メモ（入口） | [enterprise-search_explained/README.md](../README.md) |
 | 解説スライド | [enterprise-search-explained-slides.html](../docs/enterprise-search-explained-slides.html)（原稿: [.md](../docs/enterprise-search-explained-slides.md)） |
 

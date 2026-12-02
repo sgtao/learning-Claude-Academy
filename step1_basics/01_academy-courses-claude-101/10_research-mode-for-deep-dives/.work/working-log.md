@@ -17,7 +17,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [00_originals/research-mode-for-deep-dives.md](../00_originals/research-mode-for-deep-dives.md) |
+| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/research-mode-for-deep-dives) |
 | 解説メモ（入口） | [research-mode-for-deep-dives_explained/README.md](../README.md) |
 | 解説スライド | [research-mode-for-deep-dives-explained-slides.html](../docs/research-mode-for-deep-dives-explained-slides.html)（原稿: [.md](../docs/research-mode-for-deep-dives-explained-slides.md)） |
 

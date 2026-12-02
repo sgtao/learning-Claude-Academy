@@ -32,7 +32,7 @@ Claude 101 はコースのトップページの本文で、本文は短く、概
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)
