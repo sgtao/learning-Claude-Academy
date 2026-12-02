@@ -3,3 +3,383 @@ c2-09,1,what-are-subagents,サブエージェントとは?,レッスン,https://
 c2-09,2,creating-a-subagent,サブエージェントを作成する,レッスン,https://academy.claude.com/ja/courses/introduction-to-subagents/creating-a-subagent,取得済,3283,2026-12-02
 c2-09,3,designing-effective-subagents,効果的なサブエージェントの設計,レッスン,https://academy.claude.com/ja/courses/introduction-to-subagents/designing-effective-subagents,取得済,2896,2026-12-02
 c2-09,4,using-subagents-effectively,サブエージェントを効果的に使う,レッスン,https://academy.claude.com/ja/courses/introduction-to-subagents/using-subagents-effectively,取得済,2676,2026-12-02
+c1-02,1,what-is-claude-code,Claude Codeとは？,Claude Codeとは？,https://academy.claude.com/ja/courses/claude-code-101/what-is-claude-code,取得済,1459,2026-12-02
+c1-02,2,how-claude-code-works,Claude Codeの仕組み,Claude Codeとは？,https://academy.claude.com/ja/courses/claude-code-101/how-claude-code-works,取得済,1663,2026-12-02
+c1-02,3,installing-claude-code,Claude Codeのインストール,最初のプロンプト,https://academy.claude.com/ja/courses/claude-code-101/installing-claude-code,取得済,2298,2026-12-02
+c1-02,4,your-first-prompt,初めてのプロンプト,最初のプロンプト,https://academy.claude.com/ja/courses/claude-code-101/your-first-prompt,取得済,1507,2026-12-02
+c1-02,5,the-explore-plan-code-commit-workflow,探索 → 計画 → コーディング → コミットのワークフロー,日常のワークフロー,https://academy.claude.com/ja/courses/claude-code-101/the-explore-plan-code-commit-workflow,取得済,1813,2026-12-02
+c1-02,6,context-management,コンテキスト管理,日常のワークフロー,https://academy.claude.com/ja/courses/claude-code-101/context-management,取得済,1778,2026-12-02
+c1-02,7,code-review,コードレビュー,日常のワークフロー,https://academy.claude.com/ja/courses/claude-code-101/code-review,取得済,2057,2026-12-02
+c1-02,8,the-claude-md-file,CLAUDE.mdファイル,Claude Codeをカスタマイズする,https://academy.claude.com/ja/courses/claude-code-101/the-claude-md-file,取得済,1980,2026-12-02
+c1-02,9,subagents,サブエージェント,Claude Codeをカスタマイズする,https://academy.claude.com/ja/courses/claude-code-101/subagents,取得済,1335,2026-12-02
+c1-02,10,skills,Skills,Claude Codeをカスタマイズする,https://academy.claude.com/ja/courses/claude-code-101/skills,取得済,1782,2026-12-02
+c1-02,11,mcp,MCP,Claude Codeをカスタマイズする,https://academy.claude.com/ja/courses/claude-code-101/mcp,取得済,1570,2026-12-02
+c1-02,12,hooks,フック,Claude Codeをカスタマイズする,https://academy.claude.com/ja/courses/claude-code-101/hooks,取得済,2216,2026-12-02
+c1-04,1,tag-claude-and-see-what-happens,Claudeをタグ付けしてできることを確認する,Claude Tagを使い始める,https://academy.claude.com/ja/courses/introduction-to-claude-tag/tag-claude-and-see-what-happens,取得済,1687,2026-12-02
+c1-04,2,claude-in-a-dm,DMでのClaude,Claude Tagを使い始める,https://academy.claude.com/ja/courses/introduction-to-claude-tag/claude-in-a-dm,取得済,2846,2026-12-02
+c1-04,3,claude-in-a-public-channel,パブリックチャンネルでのClaude,Claude Tagを使い始める,https://academy.claude.com/ja/courses/introduction-to-claude-tag/claude-in-a-public-channel,取得済,3227,2026-12-02
+c1-04,4,claude-in-a-private-channel,プライベートチャンネルでのClaude,Claude Tagを使い始める,https://academy.claude.com/ja/courses/introduction-to-claude-tag/claude-in-a-private-channel,取得済,1755,2026-12-02
+c1-04,5,pick-the-right-place-for-the-work,作業に適した場所を選ぶ,Claude Tagを使い始める,https://academy.claude.com/ja/courses/introduction-to-claude-tag/pick-the-right-place-for-the-work,取得済,1232,2026-12-02
+c1-04,6,refine-claudes-learning-through-feedback,メモリと指示を通じてClaudeの作業を改善する,チャンネルでのClaudeの働き方を形づくる,https://academy.claude.com/ja/courses/introduction-to-claude-tag/refine-claudes-learning-through-feedback,取得済,4212,2026-12-02
+c1-04,7,proactivity-let-claude-reply-without-being-tagged,プロアクティビティ: タグ付けなしでClaudeが返信できるようにする,チャンネルでのClaudeの働き方を形づくる,https://academy.claude.com/ja/courses/introduction-to-claude-tag/proactivity-let-claude-reply-without-being-tagged,取得済,3021,2026-12-02
+c1-04,8,put-recurring-work-on-a-schedule,定期的な作業をスケジュールに組み込む,チャンネルでのClaudeの働き方を形づくる,https://academy.claude.com/ja/courses/introduction-to-claude-tag/put-recurring-work-on-a-schedule,取得済,1760,2026-12-02
+c1-04,9,write-a-request-claude-can-work-with,Claude が取り組めるリクエストを書く,1つのタスクをうまくこなす,https://academy.claude.com/ja/courses/introduction-to-claude-tag/write-a-request-claude-can-work-with,取得済,3815,2026-12-02
+c1-04,10,expand-what-claude-owns,Claudeに任せる範囲を広げる,Claudeの担当範囲をより大きなタスクや継続的な作業に広げる,https://academy.claude.com/ja/courses/introduction-to-claude-tag/expand-what-claude-owns,取得済,2370,2026-12-02
+c1-04,11,review-your-teams-habits,チームの習慣を見直す,Claudeの担当範囲をより大きなタスクや継続的な作業に広げる,https://academy.claude.com/ja/courses/introduction-to-claude-tag/review-your-teams-habits,取得済,642,2026-12-02
+c1-05,1,what-is-the-claude-platform,Claude Platformとは？,Claude Platformとは？,https://academy.claude.com/ja/courses/claude-platform-101/what-is-the-claude-platform,取得済,2679,2026-12-02
+c1-05,2,your-first-api-call,はじめてのAPI呼び出し,Claude Platformとは？,https://academy.claude.com/ja/courses/claude-platform-101/your-first-api-call,取得済,2358,2026-12-02
+c1-05,3,choosing-the-right-model,適切なモデルを選ぶ,Claude Platformとは？,https://academy.claude.com/ja/courses/claude-platform-101/choosing-the-right-model,取得済,2458,2026-12-02
+c1-05,4,the-agent-loop-explained,エージェントループの仕組み,エージェントに教える,https://academy.claude.com/ja/courses/claude-platform-101/the-agent-loop-explained,取得済,4207,2026-12-02
+c1-05,5,what-is-tool-use,ツール使用とは?,エージェントに教える,https://academy.claude.com/ja/courses/claude-platform-101/what-is-tool-use,取得済,5995,2026-12-02
+c1-05,6,what-is-thinking,思考とは何か？,エージェントに教える,https://academy.claude.com/ja/courses/claude-platform-101/what-is-thinking,取得済,2301,2026-12-02
+c1-05,7,built-in-tools,組み込みツール,エージェントを拡張する,https://academy.claude.com/ja/courses/claude-platform-101/built-in-tools,取得済,2878,2026-12-02
+c1-05,8,skills,Skills,エージェントを拡張する,https://academy.claude.com/ja/courses/claude-platform-101/skills,取得済,2876,2026-12-02
+c1-05,9,mcp,MCP,エージェントを拡張する,https://academy.claude.com/ja/courses/claude-platform-101/mcp,取得済,3180,2026-12-02
+c1-05,10,context-management,コンテキスト管理,エージェントを拡張する,https://academy.claude.com/ja/courses/claude-platform-101/context-management,取得済,2186,2026-12-02
+c1-05,11,what-are-managed-agents,Managed Agentsとは?,Managed Agents,https://academy.claude.com/ja/courses/claude-platform-101/what-are-managed-agents,取得済,3023,2026-12-02
+c1-05,12,building-your-first-managed-agent,最初の Managed Agent を構築する,Managed Agents,https://academy.claude.com/ja/courses/claude-platform-101/building-your-first-managed-agent,取得済,4515,2026-12-02
+c1-05,13,building-with-claude-code,Claude Codeで構築する,Claude Codeで構築する,https://academy.claude.com/ja/courses/claude-platform-101/building-with-claude-code,取得済,1269,2026-12-02
+c2-06,1,steering-long-sessions,長時間セッションを操縦する,作業を操作する,https://academy.claude.com/ja/courses/claude-code-in-action/steering-long-sessions,取得済,2728,2026-12-02
+c2-06,2,a-claude-md-that-follows,Claudeが実際に従うCLAUDE.mdの書き方,Claudeを設定する,https://academy.claude.com/ja/courses/claude-code-in-action/a-claude-md-that-follows,取得済,3238,2026-12-02
+c2-06,3,verification-skills,検証スキル,Claudeを設定する,https://academy.claude.com/ja/courses/claude-code-in-action/verification-skills,取得済,1872,2026-12-02
+c2-06,4,permission-modes,権限モード,Claudeを設定する,https://academy.claude.com/ja/courses/claude-code-in-action/permission-modes,取得済,2498,2026-12-02
+c2-06,5,hooks,フック,Claudeを設定する,https://academy.claude.com/ja/courses/claude-code-in-action/hooks,取得済,4551,2026-12-02
+c2-06,6,routines-and-headless,スケジュールタスクとヘッドレス,繰り返しの作業を自動化する,https://academy.claude.com/ja/courses/claude-code-in-action/routines-and-headless,取得済,4046,2026-12-02
+c2-06,7,github-actions-and-code-review,GitHub Actionsとコードレビュー,繰り返しの作業を自動化する,https://academy.claude.com/ja/courses/claude-code-in-action/github-actions-and-code-review,取得済,4429,2026-12-02
+c2-06,8,trust-it-verifying-unsupervised-runs,信頼する：無人実行の検証,検証して共有する,https://academy.claude.com/ja/courses/claude-code-in-action/trust-it-verifying-unsupervised-runs,取得済,1669,2026-12-02
+c2-06,9,plugins,プラグイン,検証して共有する,https://academy.claude.com/ja/courses/claude-code-in-action/plugins,取得済,3991,2026-12-02
+c2-07,1,introducing-mcp,MCPの紹介,はじめに,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/introducing-mcp,取得済,1497,2026-12-02
+c2-07,2,mcp-clients,MCPクライアント,はじめに,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/mcp-clients,取得済,1657,2026-12-02
+c2-07,3,defining-tools-with-mcp,MCPでツールを定義する,MCPサーバーの実践,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/defining-tools-with-mcp,取得済,2770,2026-12-02
+c2-07,4,the-server-inspector,サーバーインスペクター,MCPサーバーの実践,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/the-server-inspector,取得済,1282,2026-12-02
+c2-07,5,implementing-a-client,クライアントの実装,MCPクライアントとの接続,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/implementing-a-client,取得済,1747,2026-12-02
+c2-07,6,defining-resources,リソースの定義,MCPクライアントとの接続,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/defining-resources,取得済,1841,2026-12-02
+c2-07,7,accessing-resources,リソースへのアクセス,MCPクライアントとの接続,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/accessing-resources,取得済,1354,2026-12-02
+c2-07,8,defining-prompts,プロンプトを定義する,MCPクライアントとの接続,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/defining-prompts,取得済,1947,2026-12-02
+c2-07,9,prompts-in-the-client,クライアントでのプロンプト,MCPクライアントとの接続,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/prompts-in-the-client,取得済,1309,2026-12-02
+c2-07,10,mcp-review,MCPの振り返り,評価とまとめ,https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/mcp-review,取得済,1265,2026-12-02
+c2-08,1,sampling,サンプリング,コアMCP機能,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/sampling,取得済,2098,2026-12-02
+c2-08,2,sampling-walkthrough,サンプリングウォークスルー,コアMCP機能,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/sampling-walkthrough,薄い,240,2026-12-02
+c2-08,3,log-and-progress-notifications,ログと進捗通知,コアMCP機能,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/log-and-progress-notifications,取得済,2061,2026-12-02
+c2-08,4,notifications-walkthrough,通知のウォークスルー,コアMCP機能,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/notifications-walkthrough,薄い,230,2026-12-02
+c2-08,5,roots,Roots,コアMCP機能,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/roots,取得済,1558,2026-12-02
+c2-08,6,roots-walkthrough,Rootsウォークスルー,コアMCP機能,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/roots-walkthrough,薄い,241,2026-12-02
+c2-08,7,json-message-types,JSONメッセージタイプ,トランスポートと通信,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/json-message-types,取得済,1507,2026-12-02
+c2-08,8,the-stdio-transport,STDIOトランスポート,トランスポートと通信,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/the-stdio-transport,取得済,1652,2026-12-02
+c2-08,9,the-streamablehttp-transport,StreamableHTTPトランスポート,トランスポートと通信,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/the-streamablehttp-transport,取得済,1427,2026-12-02
+c2-08,10,streamablehttp-in-depth,StreamableHTTPを徹底解説,トランスポートと通信,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/streamablehttp-in-depth,取得済,1547,2026-12-02
+c2-08,11,state-and-the-streamablehttp-transport,状態とStreamableHTTPトランスポート,トランスポートと通信,https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/state-and-the-streamablehttp-transport,取得済,1637,2026-12-02
+c2-10,1,what-are-skills,Skillsとは？,レッスン,https://academy.claude.com/ja/courses/introduction-to-agent-skills/what-are-skills,取得済,2905,2026-12-02
+c2-10,2,creating-your-first-skill,最初のスキルを作成する,レッスン,https://academy.claude.com/ja/courses/introduction-to-agent-skills/creating-your-first-skill,取得済,3457,2026-12-02
+c2-10,3,configuration-and-multi-file-skills,設定と複数ファイルスキル,レッスン,https://academy.claude.com/ja/courses/introduction-to-agent-skills/configuration-and-multi-file-skills,取得済,3484,2026-12-02
+c2-10,4,skills-vs-other-claude-code-features,Skillsとその他のClaude Code機能の比較,レッスン,https://academy.claude.com/ja/courses/introduction-to-agent-skills/skills-vs-other-claude-code-features,取得済,2365,2026-12-02
+c2-10,5,sharing-skills,スキルを共有する,レッスン,https://academy.claude.com/ja/courses/introduction-to-agent-skills/sharing-skills,取得済,3437,2026-12-02
+c2-10,6,troubleshooting-skills,スキルのトラブルシューティング,レッスン,https://academy.claude.com/ja/courses/introduction-to-agent-skills/troubleshooting-skills,取得済,3056,2026-12-02
+c2-11,1,introduction,何が変わり、どこから始めるか,イントロダクション,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/introduction,取得済,1712,2026-12-02
+c2-11,2,capture-intent,intent.mdとして記録する,ステージ1: 計画,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/capture-intent,取得済,2818,2026-12-02
+c2-11,3,requirements-and-design,要件と設計,ステージ2: 設計,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/requirements-and-design,取得済,3712,2026-12-02
+c2-11,4,plan-mode,Claude Codeのプランモードをデフォルトの出発点にする,ステージ3: ビルド,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/plan-mode,取得済,3448,2026-12-02
+c2-11,5,claude-md,CLAUDE.mdについて,ステージ3: ビルド,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/claude-md,取得済,1724,2026-12-02
+c2-11,6,skills-as-institutional-knowledge,組織の知識としてのSkills,ステージ3: ビルド,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge,取得済,4241,2026-12-02
+c2-11,7,parallel-sessions-and-subagents,並列セッションとサブエージェント,ステージ3: ビルド,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents,取得済,2211,2026-12-02
+c2-11,8,give-claude-a-feedback-loop,Claudeにフィードバックループを与える,ステージ4: テスト,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop,取得済,2574,2026-12-02
+c2-11,9,continuous-evals-in-ci,CIにおける継続的評価,ステージ4: テスト,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/continuous-evals-in-ci,取得済,4435,2026-12-02
+c2-11,10,ai-in-the-pr-review-loop,PRレビューループにおけるAI,ステージ5: デプロイ,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop,取得済,3527,2026-12-02
+c2-11,11,hooks-as-approval-gates,承認ゲートとしてのフック,ステージ5: デプロイ,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/hooks-as-approval-gates,取得済,12670,2026-12-02
+c2-11,12,ci-cd-integration-and-deployment,CI/CD統合とデプロイ,ステージ5: デプロイ,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/ci-cd-integration-and-deployment,取得済,4577,2026-12-02
+c2-11,13,closing-the-loop-on-metrics,メトリクスのループを閉じる,ステージ6: 保守,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics,取得済,6345,2026-12-02
+c2-11,14,closing-thoughts-and-resources,結びの言葉とリソース,まとめ,https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources,取得済,717,2026-12-02
+c2-12,1,five-decisions-and-the-frame,5つの決定事項とフレーム,プラン,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame,取得済,3191,2026-12-02
+c2-12,2,owners-and-intake,オーナーとインテーク,プラン,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/owners-and-intake,取得済,2031,2026-12-02
+c2-12,3,prerequisites,前提条件,プラン,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/prerequisites,取得済,5579,2026-12-02
+c2-12,4,one-organization-or-many,組織は1つか、複数か,構造とアイデンティティ,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/one-organization-or-many,取得済,3007,2026-12-02
+c2-12,5,your-groups,あなたのグループ,構造とアイデンティティ,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/your-groups,取得済,4264,2026-12-02
+c2-12,6,surfaces-each-group-gets,各グループが利用できるサーフェス,アクセス,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/surfaces-each-group-gets,取得済,5277,2026-12-02
+c2-12,7,connectors,コネクタ,アクセス,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/connectors,取得済,4942,2026-12-02
+c2-12,8,governing-customizations,カスタマイズのガバナンス,ガバナンス,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/governing-customizations,取得済,6441,2026-12-02
+c2-12,9,spend-caps,支出上限,支出,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/spend-caps,取得済,4602,2026-12-02
+c2-12,10,managing-spend,支出の管理,支出,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/managing-spend,取得済,5127,2026-12-02
+c2-12,11,visibility-what-you-can-measure,可視性:測定できる範囲,可視性,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/visibility-what-you-can-measure,取得済,6801,2026-12-02
+c2-12,12,adoption-signals,導入シグナル,可視性,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/adoption-signals,取得済,3129,2026-12-02
+c2-12,13,how-the-decisions-connect,意思決定のつながり,あなたのロールアウト,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/how-the-decisions-connect,取得済,3446,2026-12-02
+c2-12,14,when-a-new-product-arrives,新しい製品が登場したとき,あなたのロールアウト,https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence/when-a-new-product-arrives,取得済,3312,2026-12-02
+c3-15,1,why-multiplayer-ai-matters,マルチプレイヤーAIが重要な理由,マルチプレイヤーへの移行,https://academy.claude.com/ja/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters,取得済,1235,2026-12-02
+c3-15,2,how-multiplayer-agents-differ,マルチプレイヤーエージェントは従来のAIツールとどう違うのか?,エージェントをチームメイトにするもの,https://academy.claude.com/ja/courses/building-effective-human-agent-teams/how-multiplayer-agents-differ,取得済,1195,2026-12-02
+c3-15,3,what-a-strong-team-looks-like,優れたヒューマン・エージェントチームとはどのようなものか,エージェントをチームメイトにするもの,https://academy.claude.com/ja/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like,取得済,1197,2026-12-02
+c3-15,4,organizational-checklist,組織のチェックリスト,組織の準備を整える,https://academy.claude.com/ja/courses/building-effective-human-agent-teams/organizational-checklist,取得済,900,2026-12-02
+c3-15,5,practical-ways-to-get-started,始めるための実践的な方法,組織の準備を整える,https://academy.claude.com/ja/courses/building-effective-human-agent-teams/practical-ways-to-get-started,取得済,2170,2026-12-02
+c3-16,1,ai-fluency-for-builders,ビルダーのためのAI活用力へようこそ,はじめにとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-builders/ai-fluency-for-builders,取得済,1369,2026-12-02
+c3-16,2,the-4d-framework,4Dフレームワーク,はじめにとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-builders/the-4d-framework,取得済,1292,2026-12-02
+c3-16,3,ai-capabilities-and-limitations,AIの能力と限界,AIの仕組み,https://academy.claude.com/ja/courses/ai-fluency-for-builders/ai-capabilities-and-limitations,取得済,1805,2026-12-02
+c3-16,4,delegation-the-builder-s-toolkit,委任力とビルダーのツールキット,ビルダーのための4Dフレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit,取得済,1367,2026-12-02
+c3-16,5,description-building-great-things,記述力と優れたものづくり,ビルダーのための4Dフレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-builders/description-building-great-things,取得済,1565,2026-12-02
+c3-16,6,discernment-for-code,コードのための評価力,ビルダーのための評価力,https://academy.claude.com/ja/courses/ai-fluency-for-builders/discernment-for-code,取得済,711,2026-12-02
+c3-16,7,discernment-for-user-experience,ユーザー体験のための評価力,ビルダーのための評価力,https://academy.claude.com/ja/courses/ai-fluency-for-builders/discernment-for-user-experience,取得済,1036,2026-12-02
+c3-16,8,stand-behind-what-you-build,自分が作ったものに責任を持つ,すべてをつなぎ合わせる,https://academy.claude.com/ja/courses/ai-fluency-for-builders/stand-behind-what-you-build,取得済,1193,2026-12-02
+c3-16,9,closure-looking-forward,まとめと今後の展望,まとめ,https://academy.claude.com/ja/courses/ai-fluency-for-builders/closure-looking-forward,取得済,1059,2026-12-02
+c3-17,1,welcome-to-ai-fluency-for-creative-work,クリエイティブワークのためのAI活用力へようこそ,はじめに,https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work,取得済,1031,2026-12-02
+c3-17,2,the-creative-value-lens,創造的価値のレンズ,クリエイティブ・レンズ,https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/the-creative-value-lens,取得済,803,2026-12-02
+c3-17,3,the-production-lens,プロダクションレンズ,クリエイティブ・レンズ,https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/the-production-lens,取得済,757,2026-12-02
+c3-17,4,the-4d-framework,4Dフレームワーク,AI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/the-4d-framework,取得済,1187,2026-12-02
+c3-17,5,description-and-discernment,記述力と評価力,内側のループ,https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/description-and-discernment,取得済,727,2026-12-02
+c3-17,6,delegation-and-diligence,委任力と倫理的責任,外側のループ,https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/delegation-and-diligence,取得済,652,2026-12-02
+c3-17,7,ai-roles-as-delegation-outcomes,委任力の結果としてのAIの役割,すべてを統合する,https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes,取得済,606,2026-12-02
+c3-17,8,putting-it-all-together,すべてを統合する,すべてを統合する,https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/putting-it-all-together,取得済,648,2026-12-02
+c3-18,1,introduction-to-ai-fluency-for-educators,教育者向けAI活用力入門,はじめにとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators,取得済,1733,2026-12-02
+c3-18,2,ai-fluency-framework-review,AI活用力フレームワークレビュー,はじめにとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-educators/ai-fluency-framework-review,取得済,786,2026-12-02
+c3-18,3,applying-ai-fluency-to-course-design-and-learning-outcomes,AI活用力をコース設計と学習成果に適用する,教育者向けのAI活用力の応用,https://academy.claude.com/ja/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes,取得済,2123,2026-12-02
+c3-18,4,applying-ai-fluency-to-learning-materials-and-assignments,AI活用力を学習教材と課題に適用する,教育者向けのAI活用力の応用,https://academy.claude.com/ja/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments,取得済,2539,2026-12-02
+c3-19,1,how-this-course-was-made,このコースの制作について,このコースの制作方法,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/how-this-course-was-made,取得済,523,2026-12-02
+c3-19,2,welcome-to-ai-fluency-for-k-12-educators,教育者のためのAI Fluencyへようこそ,はじめにとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/welcome-to-ai-fluency-for-k-12-educators,取得済,938,2026-12-02
+c3-19,3,the-4d-framework,4Dフレームワーク,はじめにとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/the-4d-framework,取得済,1706,2026-12-02
+c3-19,4,explore,探索しよう！,はじめにとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/explore,薄い,228,2026-12-02
+c3-19,5,ai-capabilities-and-limitations,AIの能力と限界,AIの仕組み,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations,取得済,1215,2026-12-02
+c3-19,6,creating-high-quality-ai-outputs-in-your-teaching-practice,質の高いAI出力を作成する,AIを責任を持って使用する,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/creating-high-quality-ai-outputs-in-your-teaching-practice,取得済,1777,2026-12-02
+c3-19,7,ethics-responsible-use,倫理と責任あるAI利用,AIを責任を持って使用する,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/ethics-responsible-use,取得済,2002,2026-12-02
+c3-19,8,ai-s-constitution-pedagogy-and-you,AIの憲法、教育法、そしてあなた,AIを責任を持って使用する,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you,取得済,1231,2026-12-02
+c3-19,9,tying-it-all-together,すべてをまとめる,すべてをまとめる,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/tying-it-all-together,取得済,1627,2026-12-02
+c3-19,10,closure-and-enrichment,締めくくりと発展,まとめとバッジ,https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/closure-and-enrichment,取得済,1207,2026-12-02
+c3-20,1,introduction-from-learner-to-trainer,はじめに：学習者からトレーナーへ,ようこそ,https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer,取得済,1082,2026-12-02
+c3-20,2,how-to-use-the-kit,キットの使い方,pK-12トレーナー養成キット,https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer/how-to-use-the-kit,取得済,946,2026-12-02
+c3-20,3,deck-and-facilitator-guide,デッキとファシリテーターガイド,pK-12トレーナー養成キット,https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer/deck-and-facilitator-guide,薄い,226,2026-12-02
+c3-20,4,learner-workbook,学習者用ワークブック,pK-12トレーナー養成キット,https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer/learner-workbook,取得済,698,2026-12-02
+c3-21,1,welcome-approaches-to-teaching-ai-fluency,ウェルカムとAI Fluencyの教え方へのアプローチ,AI活用力を教えるための導入とアプローチ,https://academy.claude.com/ja/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency,取得済,1763,2026-12-02
+c3-21,2,the-delegation-diligence-loop,デリゲーション・ディリジェンスループ,AI活用力を教えるための導入とアプローチ,https://academy.claude.com/ja/courses/teaching-ai-fluency/the-delegation-diligence-loop,取得済,1149,2026-12-02
+c3-21,3,the-description-discernment-loop,記述-洞察ループ,AI活用力を教えるための導入とアプローチ,https://academy.claude.com/ja/courses/teaching-ai-fluency/the-description-discernment-loop,取得済,1271,2026-12-02
+c3-21,4,how-do-we-assess-the-4ds,4Dをどのように評価するか？,AI活用力を評価する,https://academy.claude.com/ja/courses/teaching-ai-fluency/how-do-we-assess-the-4ds,取得済,1268,2026-12-02
+c3-21,5,designing-assignments-for-ai-fluency,AI Fluencyのための課題設計,AI活用力を評価する,https://academy.claude.com/ja/courses/teaching-ai-fluency/designing-assignments-for-ai-fluency,取得済,1294,2026-12-02
+c3-21,6,ai-s-impact-and-your-discipline,AIの影響とあなたの専門分野,AIが専門分野の内容に与える影響,https://academy.claude.com/ja/courses/teaching-ai-fluency/ai-s-impact-and-your-discipline,取得済,1377,2026-12-02
+c3-21,7,applying-discipline-expertise-to-ai-fluency,専門分野の知見をAI活用力に応用する,AIが専門分野の内容に与える影響,https://academy.claude.com/ja/courses/teaching-ai-fluency/applying-discipline-expertise-to-ai-fluency,取得済,1899,2026-12-02
+c3-22,1,welcome-to-ai-fluency-for-nonprofits,非営利団体向けAI Fluencyへようこそ,はじめにとAI活用力のフレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/welcome-to-ai-fluency-for-nonprofits,取得済,1949,2026-12-02
+c3-22,2,the-4d-framework,4Dフレームワーク,はじめにとAI活用力のフレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/the-4d-framework,取得済,1465,2026-12-02
+c3-22,3,researching-with-ai,AIを使ったリサーチ,記述力と評価力のループ,https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/researching-with-ai,取得済,1467,2026-12-02
+c3-22,4,writing-with-ai,AIを使った文章作成,記述力と評価力のループ,https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/writing-with-ai,取得済,1668,2026-12-02
+c3-22,5,understanding-privacy-and-data,プライバシーとデータの理解,委任力と倫理的責任のループ,https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/understanding-privacy-and-data,取得済,1435,2026-12-02
+c3-22,6,data-analysis-with-ai,AIによるデータ分析,委任力と倫理的責任のループ,https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/data-analysis-with-ai,取得済,1729,2026-12-02
+c3-22,7,workflow-augmentation,ワークフロー拡張,すべてを統合する,https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/workflow-augmentation,取得済,1621,2026-12-02
+c3-22,8,integration,統合,すべてを統合する,https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/integration,取得済,2182,2026-12-02
+c3-22,9,next-steps,次のステップ,まとめとバッジ,https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/next-steps,取得済,1805,2026-12-02
+c3-23,1,ai-fluency-for-small-businesses,中小企業のためのAI活用力,はじめにとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/ai-fluency-for-small-businesses,取得済,860,2026-12-02
+c3-23,2,the-4d-framework,4Dフレームワーク,はじめにとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/the-4d-framework,取得済,1384,2026-12-02
+c3-23,3,ai-capabilities-and-limits,AIの能力と限界,AIの仕組み,https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/ai-capabilities-and-limits,取得済,2046,2026-12-02
+c3-23,4,researching-with-ai,AIによる改善,記述力-評価力のループ,https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/researching-with-ai,取得済,1551,2026-12-02
+c3-23,5,using-data-with-ai,透明なAI利用,委任力-倫理的責任のループ,https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/using-data-with-ai,取得済,1387,2026-12-02
+c3-23,6,tying-it-all-together,すべてを統合する,すべてをまとめる,https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/tying-it-all-together,取得済,1630,2026-12-02
+c3-23,7,human-in-the-loop,ヒューマン・イン・ザ・ループ,すべてをまとめる,https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/human-in-the-loop,取得済,1611,2026-12-02
+c3-23,8,closure-and-looking-forward,まとめと今後の展望,まとめとバッジ,https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/closure-and-looking-forward,取得済,2211,2026-12-02
+c3-24,1,welcome-to-ai-fluency-for-students,学生のためのAI活用力へようこそ,イントロダクションとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students,取得済,489,2026-12-02
+c3-24,2,ai-fluency-framework,AI活用力フレームワーク,イントロダクションとAI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-for-students/ai-fluency-framework,取得済,1439,2026-12-02
+c3-24,3,ai-as-a-learning-partner,学習パートナーとしてのAI,学生向けAI活用力フレームワークの応用,https://academy.claude.com/ja/courses/ai-fluency-for-students/ai-as-a-learning-partner,取得済,2171,2026-12-02
+c3-24,4,ai-in-career-planning,キャリアプランニングにおけるAI,学生向けAI活用力フレームワークの応用,https://academy.claude.com/ja/courses/ai-fluency-for-students/ai-in-career-planning,取得済,1489,2026-12-02
+c3-24,5,being-the-human-in-the-loop,ループの中の人間であること,結論とバッジ,https://academy.claude.com/ja/courses/ai-fluency-for-students/being-the-human-in-the-loop,取得済,1383,2026-12-02
+c4-25,1,accessing-the-api,APIへのアクセス,APIでのClaudeへのアクセス,https://academy.claude.com/ja/courses/building-with-the-claude-api/accessing-the-api,取得済,2031,2026-12-02
+c4-25,2,getting-an-api-key,APIキーを取得する,APIでのClaudeへのアクセス,https://academy.claude.com/ja/courses/building-with-the-claude-api/getting-an-api-key,取得済,854,2026-12-02
+c4-25,3,making-a-request,リクエストを送信する,APIでのClaudeへのアクセス,https://academy.claude.com/ja/courses/building-with-the-claude-api/making-a-request,取得済,1823,2026-12-02
+c4-25,4,multi-turn-conversations,マルチターン会話,APIでのClaudeへのアクセス,https://academy.claude.com/ja/courses/building-with-the-claude-api/multi-turn-conversations,取得済,1506,2026-12-02
+c4-25,5,system-prompts,システムプロンプト,APIでのClaudeへのアクセス,https://academy.claude.com/ja/courses/building-with-the-claude-api/system-prompts,取得済,1759,2026-12-02
+c4-25,6,temperature,Temperature,APIでのClaudeへのアクセス,https://academy.claude.com/ja/courses/building-with-the-claude-api/temperature,取得済,2021,2026-12-02
+c4-25,7,response-streaming,レスポンスのストリーミング,APIでのClaudeへのアクセス,https://academy.claude.com/ja/courses/building-with-the-claude-api/response-streaming,取得済,1841,2026-12-02
+c4-25,8,structured-data,構造化データ,APIでのClaudeへのアクセス,https://academy.claude.com/ja/courses/building-with-the-claude-api/structured-data,取得済,2144,2026-12-02
+c4-25,9,prompt-evaluation,プロンプト評価,プロンプト評価,https://academy.claude.com/ja/courses/building-with-the-claude-api/prompt-evaluation,取得済,1399,2026-12-02
+c4-25,10,a-typical-eval-workflow,一般的な評価ワークフロー,プロンプト評価,https://academy.claude.com/ja/courses/building-with-the-claude-api/a-typical-eval-workflow,取得済,1499,2026-12-02
+c4-25,11,generating-test-datasets,テストデータセットの生成,プロンプト評価,https://academy.claude.com/ja/courses/building-with-the-claude-api/generating-test-datasets,取得済,2423,2026-12-02
+c4-25,12,running-the-eval,Evalの実行,プロンプト評価,https://academy.claude.com/ja/courses/building-with-the-claude-api/running-the-eval,取得済,2073,2026-12-02
+c4-25,13,model-based-grading,モデルベースの採点,プロンプト評価,https://academy.claude.com/ja/courses/building-with-the-claude-api/model-based-grading,取得済,2154,2026-12-02
+c4-25,14,code-based-grading,コードベースの採点,プロンプト評価,https://academy.claude.com/ja/courses/building-with-the-claude-api/code-based-grading,取得済,2141,2026-12-02
+c4-25,15,prompt-engineering,プロンプトエンジニアリング,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/building-with-the-claude-api/prompt-engineering,取得済,2482,2026-12-02
+c4-25,16,being-clear-and-direct,明確かつ直接的であること,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/building-with-the-claude-api/being-clear-and-direct,取得済,1075,2026-12-02
+c4-25,17,being-specific,具体的に指示する,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/building-with-the-claude-api/being-specific,取得済,1718,2026-12-02
+c4-25,18,structure-with-xml-tags,XMLタグで構造化する,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/building-with-the-claude-api/structure-with-xml-tags,取得済,1342,2026-12-02
+c4-25,19,providing-examples,例を示す,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/building-with-the-claude-api/providing-examples,取得済,1514,2026-12-02
+c4-25,20,introducing-tool-use,ツール使用の紹介,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/introducing-tool-use,取得済,1316,2026-12-02
+c4-25,21,project-overview,プロジェクト概要,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/project-overview,取得済,1040,2026-12-02
+c4-25,22,tool-functions,ツール関数,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/tool-functions,取得済,1562,2026-12-02
+c4-25,23,tool-schemas,ツールスキーマ,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/tool-schemas,取得済,1861,2026-12-02
+c4-25,24,handling-message-blocks,メッセージブロックの処理,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/handling-message-blocks,取得済,1659,2026-12-02
+c4-25,25,sending-tool-results,ツール結果を送信する,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/sending-tool-results,取得済,1616,2026-12-02
+c4-25,26,multi-turn-conversations-with-tools,Multi-turn conversations with tools,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/multi-turn-conversations-with-tools,取得済,2165,2026-12-02
+c4-25,27,implementing-multiple-turns,複数ターンの実装,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/implementing-multiple-turns,取得済,2226,2026-12-02
+c4-25,28,using-multiple-tools,複数のツールを使う,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/using-multiple-tools,取得済,1674,2026-12-02
+c4-25,29,fine-grained-tool-calling,細粒度ツール呼び出し,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/fine-grained-tool-calling,取得済,2228,2026-12-02
+c4-25,30,the-text-edit-tool,テキスト編集ツール,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/the-text-edit-tool,取得済,1850,2026-12-02
+c4-25,31,the-web-search-tool,ウェブ検索ツール,Claudeでのツール使用,https://academy.claude.com/ja/courses/building-with-the-claude-api/the-web-search-tool,取得済,1671,2026-12-02
+c4-25,32,introducing-retrieval-augmented-generation,Retrieval Augmented Generationの紹介,RAGとエージェント型検索,https://academy.claude.com/ja/courses/building-with-the-claude-api/introducing-retrieval-augmented-generation,取得済,1508,2026-12-02
+c4-25,33,text-chunking-strategies,テキストチャンキング戦略,RAGとエージェント型検索,https://academy.claude.com/ja/courses/building-with-the-claude-api/text-chunking-strategies,取得済,2709,2026-12-02
+c4-25,34,text-embeddings,テキスト埋め込み,RAGとエージェント型検索,https://academy.claude.com/ja/courses/building-with-the-claude-api/text-embeddings,取得済,1434,2026-12-02
+c4-25,35,the-full-rag-flow,RAGの全体的な流れ,RAGとエージェント型検索,https://academy.claude.com/ja/courses/building-with-the-claude-api/the-full-rag-flow,取得済,2186,2026-12-02
+c4-25,36,implementing-the-rag-flow,RAGフローの実装,RAGとエージェント型検索,https://academy.claude.com/ja/courses/building-with-the-claude-api/implementing-the-rag-flow,取得済,1976,2026-12-02
+c4-25,37,bm25-lexical-search,BM25字句検索,RAGとエージェント型検索,https://academy.claude.com/ja/courses/building-with-the-claude-api/bm25-lexical-search,取得済,1984,2026-12-02
+c4-25,38,a-multi-index-rag-pipeline,マルチインデックスRAGパイプライン,RAGとエージェント型検索,https://academy.claude.com/ja/courses/building-with-the-claude-api/a-multi-index-rag-pipeline,取得済,2404,2026-12-02
+c4-25,39,extended-thinking,拡張思考,Claudeの機能,https://academy.claude.com/ja/courses/building-with-the-claude-api/extended-thinking,取得済,1741,2026-12-02
+c4-25,40,image-support,画像サポート,Claudeの機能,https://academy.claude.com/ja/courses/building-with-the-claude-api/image-support,取得済,3668,2026-12-02
+c4-25,41,pdf-support,PDFサポート,Claudeの機能,https://academy.claude.com/ja/courses/building-with-the-claude-api/pdf-support,取得済,1296,2026-12-02
+c4-25,42,citations,引用,Claudeの機能,https://academy.claude.com/ja/courses/building-with-the-claude-api/citations,取得済,2071,2026-12-02
+c4-25,43,prompt-caching,プロンプトキャッシュ,Claudeの機能,https://academy.claude.com/ja/courses/building-with-the-claude-api/prompt-caching,取得済,1361,2026-12-02
+c4-25,44,rules-of-prompt-caching,プロンプトキャッシュのルール,Claudeの機能,https://academy.claude.com/ja/courses/building-with-the-claude-api/rules-of-prompt-caching,取得済,2048,2026-12-02
+c4-25,45,prompt-caching-in-action,プロンプトキャッシュの実践,Claudeの機能,https://academy.claude.com/ja/courses/building-with-the-claude-api/prompt-caching-in-action,取得済,1985,2026-12-02
+c4-25,46,code-execution-and-the-files-api,コード実行とFiles API,Claudeの機能,https://academy.claude.com/ja/courses/building-with-the-claude-api/code-execution-and-the-files-api,取得済,2508,2026-12-02
+c4-25,47,introducing-mcp,MCPの紹介,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/introducing-mcp,取得済,1365,2026-12-02
+c4-25,48,mcp-clients,MCPクライアント,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/mcp-clients,取得済,1547,2026-12-02
+c4-25,49,project-setup,プロジェクトのセットアップ,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/project-setup,取得済,1900,2026-12-02
+c4-25,50,defining-tools-with-mcp,MCPでツールを定義する,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/defining-tools-with-mcp,取得済,2599,2026-12-02
+c4-25,51,the-server-inspector,サーバーインスペクター,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/the-server-inspector,取得済,1298,2026-12-02
+c4-25,52,implementing-a-client,クライアントの実装,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/implementing-a-client,取得済,1911,2026-12-02
+c4-25,53,defining-resources,リソースを定義する,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/defining-resources,取得済,1895,2026-12-02
+c4-25,54,accessing-resources,リソースへのアクセス,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/accessing-resources,取得済,1631,2026-12-02
+c4-25,55,defining-prompts,プロンプトの定義,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/defining-prompts,取得済,1787,2026-12-02
+c4-25,56,prompts-in-the-client,クライアント内のプロンプト,Model Context Protocol,https://academy.claude.com/ja/courses/building-with-the-claude-api/prompts-in-the-client,取得済,1514,2026-12-02
+c4-25,57,anthropic-apps,Anthropicのアプリ：Claude Codeとコンピューター操作,Anthropicのアプリ - Claude Codeとコンピューター操作,https://academy.claude.com/ja/courses/building-with-the-claude-api/anthropic-apps,取得済,1078,2026-12-02
+c4-25,58,claude-code-setup,Claude Codeのセットアップ,Anthropicのアプリ - Claude Codeとコンピューター操作,https://academy.claude.com/ja/courses/building-with-the-claude-api/claude-code-setup,取得済,955,2026-12-02
+c4-25,59,claude-code-in-action,Claude Codeの実践,Anthropicのアプリ - Claude Codeとコンピューター操作,https://academy.claude.com/ja/courses/building-with-the-claude-api/claude-code-in-action,取得済,2557,2026-12-02
+c4-25,60,enhancements-with-mcp-servers,Claude CodeへのMCPサーバーの追加,Anthropicのアプリ - Claude Codeとコンピューター操作,https://academy.claude.com/ja/courses/building-with-the-claude-api/enhancements-with-mcp-servers,取得済,1468,2026-12-02
+c4-25,61,agents-and-workflows,エージェントとワークフロー,エージェントとワークフロー,https://academy.claude.com/ja/courses/building-with-the-claude-api/agents-and-workflows,取得済,1392,2026-12-02
+c4-25,62,parallelization-workflows,並列化ワークフロー,エージェントとワークフロー,https://academy.claude.com/ja/courses/building-with-the-claude-api/parallelization-workflows,取得済,1641,2026-12-02
+c4-25,63,chaining-workflows,ワークフローの連鎖,エージェントとワークフロー,https://academy.claude.com/ja/courses/building-with-the-claude-api/chaining-workflows,取得済,1778,2026-12-02
+c4-25,64,routing-workflows,ルーティングワークフロー,エージェントとワークフロー,https://academy.claude.com/ja/courses/building-with-the-claude-api/routing-workflows,取得済,1868,2026-12-02
+c4-25,65,agents-and-tools,エージェントとツール,エージェントとワークフロー,https://academy.claude.com/ja/courses/building-with-the-claude-api/agents-and-tools,取得済,1772,2026-12-02
+c4-25,66,environment-inspection,環境の検査,エージェントとワークフロー,https://academy.claude.com/ja/courses/building-with-the-claude-api/environment-inspection,取得済,1469,2026-12-02
+c4-25,67,workflows-vs-agents,ワークフローとエージェントの比較,エージェントとワークフロー,https://academy.claude.com/ja/courses/building-with-the-claude-api/workflows-vs-agents,取得済,1323,2026-12-02
+c4-26,1,creating-tools-that-claude-picks,Claudeが選ぶツールを作成する,信頼性の高い呼び出し,https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/creating-tools-that-claude-picks,取得済,3576,2026-12-02
+c4-26,2,strict-tool-use,厳格なツール使用：自分自身の呼び出しを拒否するのをやめる,信頼性の高い呼び出し,https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/strict-tool-use,取得済,4180,2026-12-02
+c4-26,3,parallel-tool-calling,並列ツール呼び出し：レイテンシを削減する,並列処理とストリーミングによるツール呼び出し,https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/parallel-tool-calling,取得済,2986,2026-12-02
+c4-26,4,streaming-tool-calls,ツール呼び出しのストリーミング: 固まったスピナーとはもうお別れ,並列処理とストリーミングによるツール呼び出し,https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/streaming-tool-calls,取得済,2475,2026-12-02
+c4-26,5,code-execution,コード実行：Claudeが自ら書いたコードを実行する,Anthropic が提供するツール,https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/code-execution,取得済,1966,2026-12-02
+c4-26,6,web-search,ウェブ検索: 信頼できるサイトからの回答,Anthropic が提供するツール,https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/web-search,取得済,2315,2026-12-02
+c4-26,7,computer-use,コンピューター操作: APIなしでデスクトップソフトウェアを自動化する,Anthropic が提供するツール,https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/computer-use,取得済,3383,2026-12-02
+c4-26,8,cut-the-cost-of-tool-heavy-workflows,ツール多用型ワークフローのコストを削減する,ツール使用が多いリクエストのコスト,https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/cut-the-cost-of-tool-heavy-workflows,取得済,4978,2026-12-02
+c4-26,9,next-steps,自分のツールの修正を始めましょう,クイズと次のステップ,https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/next-steps,取得済,905,2026-12-02
+c4-27,1,when-to-use-what-model,どのモデルをいつ使うか,公開前,https://academy.claude.com/ja/courses/introduction-to-evals/when-to-use-what-model,取得済,4674,2026-12-02
+c4-27,2,build-a-minimum-viable-eval,実用最小限の評価（eval）を構築する,公開前,https://academy.claude.com/ja/courses/introduction-to-evals/build-a-minimum-viable-eval,取得済,5615,2026-12-02
+c4-27,3,iterate-the-prompt-before-you-upgrade-the-model,モデルをアップグレードする前にプロンプトを反復改善する,公開前,https://academy.claude.com/ja/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model,取得済,4746,2026-12-02
+c4-27,4,evals-in-production,本番環境でのEval：CI、バッチ処理、ドリフト,公開後,https://academy.claude.com/ja/courses/introduction-to-evals/evals-in-production,取得済,4657,2026-12-02
+c4-28,1,overview-of-claude-models,Claudeモデルの概要,コース紹介,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/overview-of-claude-models,取得済,1493,2026-12-02
+c4-28,2,accessing-the-api,APIへのアクセス,APIの操作,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/accessing-the-api,取得済,601,2026-12-02
+c4-28,3,making-a-request,リクエストを送信する,APIの操作,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/making-a-request,取得済,2089,2026-12-02
+c4-28,4,multi-turn-conversations,マルチターン会話,APIの操作,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/multi-turn-conversations,取得済,1981,2026-12-02
+c4-28,5,system-prompts,システムプロンプト,APIの操作,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/system-prompts,取得済,2291,2026-12-02
+c4-28,6,temperature,Temperature,APIの操作,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/temperature,取得済,1825,2026-12-02
+c4-28,7,streaming,ストリーミング,APIの操作,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/streaming,取得済,1508,2026-12-02
+c4-28,8,controlling-model-output,モデルの出力を制御する,APIの操作,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/controlling-model-output,取得済,1988,2026-12-02
+c4-28,9,structured-data,構造化データ,APIの操作,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/structured-data,取得済,1753,2026-12-02
+c4-28,10,prompt-evaluation,プロンプト評価,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/prompt-evaluation,取得済,1361,2026-12-02
+c4-28,11,a-typical-eval-workflow,典型的な評価ワークフロー,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/a-typical-eval-workflow,取得済,1604,2026-12-02
+c4-28,12,generating-test-datasets,テストデータセットの生成,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/generating-test-datasets,取得済,1615,2026-12-02
+c4-28,13,running-the-eval,評価の実行,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/running-the-eval,取得済,2071,2026-12-02
+c4-28,14,model-based-grading,モデルベースの採点,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/model-based-grading,取得済,2169,2026-12-02
+c4-28,15,code-based-grading,コードベースの採点,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/code-based-grading,取得済,1998,2026-12-02
+c4-28,16,prompt-engineering,プロンプトエンジニアリング,プロンプトエンジニアリング,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/prompt-engineering,取得済,2054,2026-12-02
+c4-28,17,being-clear-and-direct,明確で直接的であること,プロンプトエンジニアリング,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/being-clear-and-direct,取得済,1028,2026-12-02
+c4-28,18,being-specific,具体的であること,プロンプトエンジニアリング,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/being-specific,取得済,1851,2026-12-02
+c4-28,19,structure-with-xml-tags,XMLタグで構造化する,プロンプトエンジニアリング,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/structure-with-xml-tags,取得済,1589,2026-12-02
+c4-28,20,providing-examples,例を提供する,プロンプトエンジニアリング,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/providing-examples,取得済,1547,2026-12-02
+c4-28,21,introducing-tool-use,ツール使用の紹介,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/introducing-tool-use,取得済,1084,2026-12-02
+c4-28,22,tool-functions,ツール関数,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/tool-functions,取得済,1785,2026-12-02
+c4-28,23,json-schema-for-tools,ツール用のJSONスキーマ,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/json-schema-for-tools,取得済,1335,2026-12-02
+c4-28,24,handling-tool-use-responses,ツール使用レスポンスの処理,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/handling-tool-use-responses,取得済,2119,2026-12-02
+c4-28,25,running-tool-functions,ツール関数を実行する,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/running-tool-functions,取得済,2563,2026-12-02
+c4-28,26,sending-tool-results,ツール結果の送信,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/sending-tool-results,取得済,1353,2026-12-02
+c4-28,27,multi-turn-conversations-with-tools,ツールを使ったマルチターン会話,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/multi-turn-conversations-with-tools,取得済,1736,2026-12-02
+c4-28,28,adding-multiple-tools,複数のツールの追加,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/adding-multiple-tools,取得済,1446,2026-12-02
+c4-28,29,batch-tool-use,バッチツール使用,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/batch-tool-use,取得済,1864,2026-12-02
+c4-28,30,structured-data-with-tools,ツールを使った構造化データ,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/structured-data-with-tools,取得済,2305,2026-12-02
+c4-28,31,flexible-tool-extraction,柔軟なツール抽出,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/flexible-tool-extraction,取得済,1340,2026-12-02
+c4-28,32,the-text-editor-tool,テキストエディタツール,ツール使用,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/the-text-editor-tool,取得済,2061,2026-12-02
+c4-28,33,introducing-retrieval-augmented-generation,Retrieval Augmented Generation(検索拡張生成)の紹介,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/introducing-retrieval-augmented-generation,取得済,1627,2026-12-02
+c4-28,34,text-chunking-strategies,テキストチャンキング戦略,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/text-chunking-strategies,取得済,2632,2026-12-02
+c4-28,35,text-embeddings,テキスト埋め込み,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/text-embeddings,取得済,1643,2026-12-02
+c4-28,36,the-full-rag-flow,RAGの全体フロー,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/the-full-rag-flow,取得済,2194,2026-12-02
+c4-28,37,implementing-the-rag-flow,RAGフローを実装する,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/implementing-the-rag-flow,取得済,1788,2026-12-02
+c4-28,38,bm25-lexical-search,BM25 レキシカル検索,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/bm25-lexical-search,取得済,1710,2026-12-02
+c4-28,39,a-multi-search-rag-pipeline,マルチサーチRAGパイプライン,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/a-multi-search-rag-pipeline,取得済,2051,2026-12-02
+c4-28,40,reranking-results,結果のリランキング,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/reranking-results,取得済,2077,2026-12-02
+c4-28,41,contextual-retrieval,コンテキスト取得,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/contextual-retrieval,取得済,2566,2026-12-02
+c4-28,42,extended-thinking,拡張思考,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/extended-thinking,取得済,4149,2026-12-02
+c4-28,43,image-support,画像サポート,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/image-support,取得済,2067,2026-12-02
+c4-28,44,pdf-support,PDFサポート,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/pdf-support,取得済,1265,2026-12-02
+c4-28,45,citations,引用,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/citations,取得済,1373,2026-12-02
+c4-28,46,prompt-caching,プロンプトキャッシュ,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/prompt-caching,取得済,1435,2026-12-02
+c4-28,47,rules-of-prompt-caching,プロンプトキャッシュのルール,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/rules-of-prompt-caching,取得済,1769,2026-12-02
+c4-28,48,introducing-mcp,MCPの紹介,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/introducing-mcp,取得済,1309,2026-12-02
+c4-28,49,mcp-clients,MCPクライアント,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/mcp-clients,取得済,1606,2026-12-02
+c4-28,50,project-setup,プロジェクトのセットアップ,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/project-setup,取得済,911,2026-12-02
+c4-28,51,defining-tools-with-mcp,MCPでツールを定義する,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/defining-tools-with-mcp,取得済,3094,2026-12-02
+c4-28,52,the-server-inspector,サーバーインスペクター,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/the-server-inspector,取得済,1415,2026-12-02
+c4-28,53,implementing-a-client,クライアントの実装,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/implementing-a-client,取得済,1750,2026-12-02
+c4-28,54,defining-resources,リソースを定義する,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/defining-resources,取得済,1646,2026-12-02
+c4-28,55,accessing-resources,リソースへのアクセス,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/accessing-resources,取得済,1332,2026-12-02
+c4-28,56,defining-prompts,プロンプトを定義する,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/defining-prompts,取得済,1955,2026-12-02
+c4-28,57,prompts-in-the-client,クライアント内のプロンプト,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/prompts-in-the-client,取得済,1281,2026-12-02
+c4-28,58,mcp-review,MCPレビュー,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/mcp-review,取得済,1281,2026-12-02
+c4-28,59,claude-code-in-action,実践 Claude Code,エージェント,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/claude-code-in-action,取得済,1640,2026-12-02
+c4-28,60,enhancements-with-mcp-servers,Claude CodeへのMCPサーバーの追加,エージェント,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/enhancements-with-mcp-servers,取得済,1384,2026-12-02
+c4-28,61,parallelizing-claude-code,Claude Codeの並列化,エージェント,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/parallelizing-claude-code,取得済,1734,2026-12-02
+c4-28,62,automated-debugging,自動デバッグ,エージェント,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/automated-debugging,取得済,1664,2026-12-02
+c4-28,63,computer-use,コンピューター操作,エージェント,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/computer-use,取得済,1844,2026-12-02
+c4-28,64,how-computer-use-works,Computer Useの仕組み,エージェント,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/how-computer-use-works,取得済,1790,2026-12-02
+c4-28,65,qualities-of-agents,エージェントの特性,エージェント,https://academy.claude.com/ja/courses/claude-with-amazon-bedrock/qualities-of-agents,取得済,1769,2026-12-02
+c4-29,1,accessing-the-api,APIへのアクセス,APIでClaudeにアクセスする,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/accessing-the-api,取得済,2109,2026-12-02
+c4-29,2,vertex-ai-setup,Vertex AI セットアップ,APIでClaudeにアクセスする,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/vertex-ai-setup,取得済,842,2026-12-02
+c4-29,3,making-a-request,リクエストを送る,APIでClaudeにアクセスする,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/making-a-request,取得済,1658,2026-12-02
+c4-29,4,multi-turn-conversations,マルチターン会話,APIでClaudeにアクセスする,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations,取得済,1639,2026-12-02
+c4-29,5,system-prompts,システムプロンプト,APIでClaudeにアクセスする,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/system-prompts,取得済,1738,2026-12-02
+c4-29,6,temperature,Temperature,APIでClaudeにアクセスする,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/temperature,取得済,1824,2026-12-02
+c4-29,7,response-streaming,レスポンスストリーミング,APIでClaudeにアクセスする,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/response-streaming,取得済,2048,2026-12-02
+c4-29,8,controlling-model-output,モデル出力の制御,APIでClaudeにアクセスする,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/controlling-model-output,取得済,1956,2026-12-02
+c4-29,9,structured-data,構造化データ,APIでClaudeにアクセスする,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/structured-data,取得済,1521,2026-12-02
+c4-29,10,prompt-evaluation,プロンプト評価,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/prompt-evaluation,取得済,1494,2026-12-02
+c4-29,11,a-typical-eval-workflow,典型的な評価ワークフロー,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/a-typical-eval-workflow,取得済,1650,2026-12-02
+c4-29,12,generating-test-datasets,テストデータセットの生成,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/generating-test-datasets,取得済,1893,2026-12-02
+c4-29,13,running-the-eval,評価の実行,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/running-the-eval,取得済,2102,2026-12-02
+c4-29,14,model-based-grading,モデルベースの採点,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/model-based-grading,取得済,2304,2026-12-02
+c4-29,15,code-based-grading,コードベースの採点,プロンプト評価,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/code-based-grading,取得済,2147,2026-12-02
+c4-29,16,prompt-engineering,プロンプトエンジニアリング,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/prompt-engineering,取得済,1917,2026-12-02
+c4-29,17,being-clear-and-direct,明確かつ直接的に伝える,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/being-clear-and-direct,取得済,1061,2026-12-02
+c4-29,18,being-specific,具体的に伝える,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/being-specific,取得済,1737,2026-12-02
+c4-29,19,structure-with-xml-tags,XMLタグで構造化する,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/structure-with-xml-tags,取得済,1533,2026-12-02
+c4-29,20,providing-examples,例の提示,プロンプトエンジニアリングの手法,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/providing-examples,取得済,1617,2026-12-02
+c4-29,21,introducing-tool-use,ツール使用の紹介,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/introducing-tool-use,取得済,1243,2026-12-02
+c4-29,22,project-overview,プロジェクト概要,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/project-overview,取得済,1060,2026-12-02
+c4-29,23,tool-functions,ツール関数,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/tool-functions,取得済,1702,2026-12-02
+c4-29,24,tool-schemas,ツールスキーマ,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/tool-schemas,取得済,1637,2026-12-02
+c4-29,25,handling-message-blocks,メッセージブロックの処理,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/handling-message-blocks,取得済,1626,2026-12-02
+c4-29,26,sending-tool-results,ツール結果の送信,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/sending-tool-results,取得済,1492,2026-12-02
+c4-29,27,multi-turn-conversations-with-tools,ツールを使ったマルチターン会話,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations-with-tools,取得済,2191,2026-12-02
+c4-29,28,implementing-multiple-turns,複数ターンの実装,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/implementing-multiple-turns,取得済,2265,2026-12-02
+c4-29,29,using-multiple-tools,複数のツールを使用する,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/using-multiple-tools,取得済,1743,2026-12-02
+c4-29,30,the-batch-tool,バッチツール,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/the-batch-tool,取得済,2168,2026-12-02
+c4-29,31,tools-for-structured-data,構造化データのためのツール,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/tools-for-structured-data,取得済,1520,2026-12-02
+c4-29,32,the-text-edit-tool,テキスト編集ツール,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/the-text-edit-tool,取得済,1810,2026-12-02
+c4-29,33,the-web-search-tool,ウェブ検索ツール,Claudeでのツール使用,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/the-web-search-tool,取得済,1370,2026-12-02
+c4-29,34,introducing-retrieval-augmented-generation,Retrieval Augmented Generationの紹介,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/introducing-retrieval-augmented-generation,取得済,1374,2026-12-02
+c4-29,35,text-chunking-strategies,テキストのチャンク分割戦略,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/text-chunking-strategies,取得済,2847,2026-12-02
+c4-29,36,text-embeddings,テキスト埋め込み,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/text-embeddings,取得済,1531,2026-12-02
+c4-29,37,the-full-rag-flow,RAGの完全なフロー,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/the-full-rag-flow,取得済,2281,2026-12-02
+c4-29,38,implementing-the-rag-flow,RAGフローの実装,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/implementing-the-rag-flow,取得済,2048,2026-12-02
+c4-29,39,bm25-lexical-search,BM25 レキシカル検索,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/bm25-lexical-search,取得済,1647,2026-12-02
+c4-29,40,a-multi-index-rag-pipeline,マルチインデックスRAGパイプライン,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/a-multi-index-rag-pipeline,取得済,2201,2026-12-02
+c4-29,41,reranking-results,結果のリランキング,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/reranking-results,取得済,2107,2026-12-02
+c4-29,42,contextual-retrieval,コンテキストリトリーバル,検索拡張生成,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/contextual-retrieval,取得済,2253,2026-12-02
+c4-29,43,extended-thinking,拡張思考,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/extended-thinking,取得済,1879,2026-12-02
+c4-29,44,image-support,画像サポート,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/image-support,取得済,3949,2026-12-02
+c4-29,45,citations,引用,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/citations,取得済,1910,2026-12-02
+c4-29,46,prompt-caching,プロンプトキャッシュ,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/prompt-caching,取得済,1358,2026-12-02
+c4-29,47,rules-of-prompt-caching,プロンプトキャッシュのルール,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/rules-of-prompt-caching,取得済,2044,2026-12-02
+c4-29,48,prompt-caching-in-action,プロンプトキャッシュの実践,Claudeの機能,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/prompt-caching-in-action,取得済,2044,2026-12-02
+c4-29,49,introducing-mcp,MCPの紹介,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/introducing-mcp,取得済,1535,2026-12-02
+c4-29,50,mcp-clients,MCPクライアント,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/mcp-clients,取得済,1549,2026-12-02
+c4-29,51,project-setup,プロジェクトのセットアップ,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/project-setup,取得済,1226,2026-12-02
+c4-29,52,defining-tools-with-mcp,MCPでツールを定義する,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/defining-tools-with-mcp,取得済,2279,2026-12-02
+c4-29,53,the-server-inspector,サーバーインスペクター,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/the-server-inspector,取得済,1294,2026-12-02
+c4-29,54,implementing-a-client,クライアントの実装,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/implementing-a-client,取得済,1732,2026-12-02
+c4-29,55,defining-resources,リソースを定義する,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/defining-resources,取得済,1766,2026-12-02
+c4-29,56,accessing-resources,リソースへのアクセス,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/accessing-resources,取得済,1296,2026-12-02
+c4-29,57,defining-prompts,プロンプトを定義する,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/defining-prompts,取得済,1840,2026-12-02
+c4-29,58,prompts-in-the-client,クライアントにおけるプロンプト,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/prompts-in-the-client,取得済,1350,2026-12-02
+c4-29,59,mcp-review,MCPのレビュー,Model Context Protocol,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/mcp-review,取得済,1451,2026-12-02
+c4-29,60,agents-and-workflows,エージェントとワークフロー,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/agents-and-workflows,取得済,1411,2026-12-02
+c4-29,61,parallelization-workflows,並列化ワークフロー,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/parallelization-workflows,取得済,1675,2026-12-02
+c4-29,62,chaining-workflows,ワークフローのチェーン化,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/chaining-workflows,取得済,1719,2026-12-02
+c4-29,63,routing-workflows,ルーティングワークフロー,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/routing-workflows,取得済,1432,2026-12-02
+c4-29,64,agents-and-tools,エージェントとツール,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/agents-and-tools,取得済,2003,2026-12-02
+c4-29,65,environment-inspection,環境検査,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/environment-inspection,取得済,1283,2026-12-02
+c4-29,66,workflows-vs-agents,ワークフロー対エージェント,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/workflows-vs-agents,取得済,1093,2026-12-02
