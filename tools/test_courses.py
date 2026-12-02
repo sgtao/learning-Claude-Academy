@@ -33,9 +33,9 @@ class IdForm(unittest.TestCase):
     def test_common_id_regex(self):
         import re
         rx = re.compile(common.ID_RE)
-        for ok in ["| c2-09 |", "| 1-1 |", "| 3-01-02 |", "| 9-add-072 |"]:
+        for ok in ["| c2-09 |", "| c2-09-01 |", "| 1-1 |", "| 3-01-02 |", "| 9-add-072 |"]:
             self.assertIsNotNone(rx.match(ok), ok)
-        for bad in ["| c2_09 |", "| c2-9 |", "| c-09 |"]:
+        for bad in ["| c2_09 |", "| c2-9 |", "| c-09 |", "| c2-09-1 |", "| c2-09-001 |"]:
             self.assertIsNone(rx.match(bad), bad)
 
 
