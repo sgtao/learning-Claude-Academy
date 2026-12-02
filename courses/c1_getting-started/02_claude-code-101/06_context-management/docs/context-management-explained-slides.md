@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # コンテキスト管理
 subtitle: Claude Code 101 のレッスン 6。限りのある作業メモリを使いこなす（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## コンテキストは作業メモリ

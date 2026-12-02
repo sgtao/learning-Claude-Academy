@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # Claude Codeとは？
 subtitle: Claude Code 101 のレッスン 1。エージェント型コーディングツールの全体像（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## Claude Code は何をするツールか

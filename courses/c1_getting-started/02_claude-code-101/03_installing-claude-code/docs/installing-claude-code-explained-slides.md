@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # Claude Codeのインストール
 subtitle: Claude Code 101 のレッスン 3。自分に合う入口を選んで、使い始める（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## 使うための前提

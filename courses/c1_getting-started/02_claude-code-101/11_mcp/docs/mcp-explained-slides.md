@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # MCP
 subtitle: Claude Code 101 のレッスン 11。外部のツールやデータソースにつなぐ（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## MCP とは何か

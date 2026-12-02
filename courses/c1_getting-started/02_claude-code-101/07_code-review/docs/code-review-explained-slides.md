@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # コードレビュー
 subtitle: Claude Code 101 のレッスン 7。変更を保持する前に二度確認する（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## なぜ二度確認するのか

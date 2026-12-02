@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # サブエージェント
 subtitle: Claude Code 101 のレッスン 9。重い調査を任せて、メインのコンテキストを守る（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## なぜサブエージェントか

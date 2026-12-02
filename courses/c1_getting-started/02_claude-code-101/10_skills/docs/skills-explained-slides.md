@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # Skills
 subtitle: Claude Code 101 のレッスン 10。同じ説明を繰り返さないための仕組み（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## Skill とは何か

@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # CLAUDE.mdファイル
 subtitle: Claude Code 101 のレッスン 8。プロジェクトの永続的な記憶（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## CLAUDE.md がないと何が起こるか

@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # 初めてのプロンプト
 subtitle: Claude Code 101 のレッスン 4。監督の度合いとプランモード（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: table -->
 ## 3 つのモードで監督の度合いを選ぶ

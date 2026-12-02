@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # Claude Codeの仕組み
 subtitle: Claude Code 101 のレッスン 2。ループで動く、チャットとは違うツール（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## エージェンティックループ

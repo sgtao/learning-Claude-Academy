@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # 探索 → 計画 → コーディング → コミット
 subtitle: Claude Code 101 のレッスン 5。コースから 1 つだけ持ち帰るワークフロー（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## なぜこの順に進めるのか

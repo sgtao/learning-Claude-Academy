@@ -48,7 +48,7 @@ point: 所見がほしければコードレビュー、CI で作業をさせた�
 |---|---|
 | Claude サブスクリプションでサインイン | claude_code_oauth_token |
 | シークレットを保存しない | Workload Identity 連携 |
-| Bedrock・Vertex・Foundry で実行 | use_bedrock・use_vertex・use_foundry |
+| Bedrock・Google Cloud・Foundry で実行 | use_bedrock・use_vertex・use_foundry |
 | アプリ以外として動作 | github_token |
 | 別のフレーズを待ち受ける | trigger_phrase |
 

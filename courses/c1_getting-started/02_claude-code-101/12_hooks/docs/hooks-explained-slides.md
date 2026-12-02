@@ -6,7 +6,7 @@ purpose: self-study
 <!-- slide: title -->
 # フック
 subtitle: Claude Code 101 のレッスン 12。毎回必ず実行させたいことを、決定論的に動かす（取得日 2026-12-02）
-badges: [レッスン, 製品を学ぶ]
+badges: [レッスン, 旅を始める]
 ---
 <!-- slide: points -->
 ## フックは決定論的に、必ず実行される
