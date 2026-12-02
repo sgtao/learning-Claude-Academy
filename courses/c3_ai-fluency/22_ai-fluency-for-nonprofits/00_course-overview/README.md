@@ -11,15 +11,15 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 非営利団体向けAI Fluencyへようこそ（welcome-to-ai-fluency-for-nonprofits）](./01_source.md#l01-非営利団体向けai-fluencyへようこそwelcome-to-ai-fluency-for-nonprofits)
-- 2 : [L02 4Dフレームワーク（the-4d-framework）](./01_source.md#l02-4dフレームワークthe-4d-framework)
-- 3 : [L03 AIを使ったリサーチ（researching-with-ai）](./01_source.md#l03-aiを使ったリサーチresearching-with-ai)
-- 4 : [L04 AIを使った文章作成（writing-with-ai）](./01_source.md#l04-aiを使った文章作成writing-with-ai)
-- 5 : [L05 プライバシーとデータの理解（understanding-privacy-and-data）](./01_source.md#l05-プライバシーとデータの理解understanding-privacy-and-data)
-- 6 : [L06 AIによるデータ分析（data-analysis-with-ai）](./01_source.md#l06-aiによるデータ分析data-analysis-with-ai)
-- 7 : [L07 ワークフロー拡張（workflow-augmentation）](./01_source.md#l07-ワークフロー拡張workflow-augmentation)
-- 8 : [L08 統合（integration）](./01_source.md#l08-統合integration)
-- 9 : [L09 次のステップ（next-steps）](./01_source.md#l09-次のステップnext-steps)
+- 1 : L01 非営利団体向けAI Fluencyへようこそ（welcome-to-ai-fluency-for-nonprofits）
+- 2 : L02 4Dフレームワーク（the-4d-framework）
+- 3 : L03 AIを使ったリサーチ（researching-with-ai）
+- 4 : L04 AIを使った文章作成（writing-with-ai）
+- 5 : L05 プライバシーとデータの理解（understanding-privacy-and-data）
+- 6 : L06 AIによるデータ分析（data-analysis-with-ai）
+- 7 : L07 ワークフロー拡張（workflow-augmentation）
+- 8 : L08 統合（integration）
+- 9 : L09 次のステップ（next-steps）
 
 -----
 [toTop](#totoppage)
@@ -58,7 +58,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

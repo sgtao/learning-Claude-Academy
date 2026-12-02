@@ -11,14 +11,14 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 クリエイティブワークのためのAI活用力へようこそ（welcome-to-ai-fluency-for-creative-work）](./01_source.md#l01-クリエイティブワークのためのai活用力へようこそwelcome-to-ai-fluency-for-creative-work)
-- 2 : [L02 創造的価値のレンズ（the-creative-value-lens）](./01_source.md#l02-創造的価値のレンズthe-creative-value-lens)
-- 3 : [L03 プロダクションレンズ（the-production-lens）](./01_source.md#l03-プロダクションレンズthe-production-lens)
-- 4 : [L04 4Dフレームワーク（the-4d-framework）](./01_source.md#l04-4dフレームワークthe-4d-framework)
-- 5 : [L05 記述力と評価力（description-and-discernment）](./01_source.md#l05-記述力と評価力description-and-discernment)
-- 6 : [L06 委任力と倫理的責任（delegation-and-diligence）](./01_source.md#l06-委任力と倫理的責任delegation-and-diligence)
-- 7 : [L07 委任力の結果としてのAIの役割（ai-roles-as-delegation-outcomes）](./01_source.md#l07-委任力の結果としてのaiの役割ai-roles-as-delegation-outcomes)
-- 8 : [L08 すべてを統合する（putting-it-all-together）](./01_source.md#l08-すべてを統合するputting-it-all-together)
+- 1 : L01 クリエイティブワークのためのAI活用力へようこそ（welcome-to-ai-fluency-for-creative-work）
+- 2 : L02 創造的価値のレンズ（the-creative-value-lens）
+- 3 : L03 プロダクションレンズ（the-production-lens）
+- 4 : L04 4Dフレームワーク（the-4d-framework）
+- 5 : L05 記述力と評価力（description-and-discernment）
+- 6 : L06 委任力と倫理的責任（delegation-and-diligence）
+- 7 : L07 委任力の結果としてのAIの役割（ai-roles-as-delegation-outcomes）
+- 8 : L08 すべてを統合する（putting-it-all-together）
 
 -----
 [toTop](#totoppage)
@@ -58,7 +58,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

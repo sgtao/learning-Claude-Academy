@@ -11,13 +11,13 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 ウェルカムとAI Fluencyの教え方へのアプローチ（welcome-approaches-to-teaching-ai-fluency）](./01_source.md#l01-ウェルカムとai-fluencyの教え方へのアプローチwelcome-approaches-to-teaching-ai-fluency)
-- 2 : [L02 デリゲーション・ディリジェンスループ（the-delegation-diligence-loop）](./01_source.md#l02-デリゲーションディリジェンスループthe-delegation-diligence-loop)
-- 3 : [L03 記述-洞察ループ（the-description-discernment-loop）](./01_source.md#l03-記述-洞察ループthe-description-discernment-loop)
-- 4 : [L04 4Dをどのように評価するか？（how-do-we-assess-the-4ds）](./01_source.md#l04-4dをどのように評価するかhow-do-we-assess-the-4ds)
-- 5 : [L05 AI Fluencyのための課題設計（designing-assignments-for-ai-fluency）](./01_source.md#l05-ai-fluencyのための課題設計designing-assignments-for-ai-fluency)
-- 6 : [L06 AIの影響とあなたの専門分野（ai-s-impact-and-your-discipline）](./01_source.md#l06-aiの影響とあなたの専門分野ai-s-impact-and-your-discipline)
-- 7 : [L07 専門分野の知見をAI活用力に応用する（applying-discipline-expertise-to-ai-fluency）](./01_source.md#l07-専門分野の知見をai活用力に応用するapplying-discipline-expertise-to-ai-fluency)
+- 1 : L01 ウェルカムとAI Fluencyの教え方へのアプローチ（welcome-approaches-to-teaching-ai-fluency）
+- 2 : L02 デリゲーション・ディリジェンスループ（the-delegation-diligence-loop）
+- 3 : L03 記述-洞察ループ（the-description-discernment-loop）
+- 4 : L04 4Dをどのように評価するか？（how-do-we-assess-the-4ds）
+- 5 : L05 AI Fluencyのための課題設計（designing-assignments-for-ai-fluency）
+- 6 : L06 AIの影響とあなたの専門分野（ai-s-impact-and-your-discipline）
+- 7 : L07 専門分野の知見をAI活用力に応用する（applying-discipline-expertise-to-ai-fluency）
 
 -----
 [toTop](#totoppage)
@@ -54,7 +54,7 @@ AI 活用力を教える教育者（指導者）のために、フレームワ�
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

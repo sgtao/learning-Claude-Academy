@@ -11,11 +11,11 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 学生のためのAI活用力へようこそ（welcome-to-ai-fluency-for-students）](./01_source.md#l01-学生のためのai活用力へようこそwelcome-to-ai-fluency-for-students)
-- 2 : [L02 AI活用力フレームワーク（ai-fluency-framework）](./01_source.md#l02-ai活用力フレームワークai-fluency-framework)
-- 3 : [L03 学習パートナーとしてのAI（ai-as-a-learning-partner）](./01_source.md#l03-学習パートナーとしてのaiai-as-a-learning-partner)
-- 4 : [L04 キャリアプランニングにおけるAI（ai-in-career-planning）](./01_source.md#l04-キャリアプランニングにおけるaiai-in-career-planning)
-- 5 : [L05 ループの中の人間であること（being-the-human-in-the-loop）](./01_source.md#l05-ループの中の人間であることbeing-the-human-in-the-loop)
+- 1 : L01 学生のためのAI活用力へようこそ（welcome-to-ai-fluency-for-students）
+- 2 : L02 AI活用力フレームワーク（ai-fluency-framework）
+- 3 : L03 学習パートナーとしてのAI（ai-as-a-learning-partner）
+- 4 : L04 キャリアプランニングにおけるAI（ai-in-career-planning）
+- 5 : L05 ループの中の人間であること（being-the-human-in-the-loop）
 
 -----
 [toTop](#totoppage)
@@ -50,7 +50,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

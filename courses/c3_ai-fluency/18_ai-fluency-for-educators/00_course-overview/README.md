@@ -11,10 +11,10 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 教育者向けAI活用力入門（introduction-to-ai-fluency-for-educators）](./01_source.md#l01-教育者向けai活用力入門introduction-to-ai-fluency-for-educators)
-- 2 : [L02 AI活用力フレームワークレビュー（ai-fluency-framework-review）](./01_source.md#l02-ai活用力フレームワークレビューai-fluency-framework-review)
-- 3 : [L03 AI活用力をコース設計と学習成果に適用する（applying-ai-fluency-to-course-design-and-learning-outcomes）](./01_source.md#l03-ai活用力をコース設計と学習成果に適用するapplying-ai-fluency-to-course-design-and-learning-outcomes)
-- 4 : [L04 AI活用力を学習教材と課題に適用する（applying-ai-fluency-to-learning-materials-and-assignments）](./01_source.md#l04-ai活用力を学習教材と課題に適用するapplying-ai-fluency-to-learning-materials-and-assignments)
+- 1 : L01 教育者向けAI活用力入門（introduction-to-ai-fluency-for-educators）
+- 2 : L02 AI活用力フレームワークレビュー（ai-fluency-framework-review）
+- 3 : L03 AI活用力をコース設計と学習成果に適用する（applying-ai-fluency-to-course-design-and-learning-outcomes）
+- 4 : L04 AI活用力を学習教材と課題に適用する（applying-ai-fluency-to-learning-materials-and-assignments）
 
 -----
 [toTop](#totoppage)
@@ -50,7 +50,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

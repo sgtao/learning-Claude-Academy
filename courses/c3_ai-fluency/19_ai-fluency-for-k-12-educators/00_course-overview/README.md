@@ -11,16 +11,16 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 このコースの制作について（how-this-course-was-made）](./01_source.md#l01-このコースの制作についてhow-this-course-was-made)
-- 2 : [L02 教育者のためのAI Fluencyへようこそ（welcome-to-ai-fluency-for-k-12-educators）](./01_source.md#l02-教育者のためのai-fluencyへようこそwelcome-to-ai-fluency-for-k-12-educators)
-- 3 : [L03 4Dフレームワーク（the-4d-framework）](./01_source.md#l03-4dフレームワークthe-4d-framework)
-- 4 : [L04 探索しよう！（explore）](./01_source.md#l04-探索しようexplore)
-- 5 : [L05 AIの能力と限界（ai-capabilities-and-limitations）](./01_source.md#l05-aiの能力と限界ai-capabilities-and-limitations)
-- 6 : [L06 質の高いAI出力を作成する（creating-high-quality-ai-outputs-in-your-teaching-practice）](./01_source.md#l06-質の高いai出力を作成するcreating-high-quality-ai-outputs-in-your-teaching-practice)
-- 7 : [L07 倫理と責任あるAI利用（ethics-responsible-use）](./01_source.md#l07-倫理と責任あるai利用ethics-responsible-use)
-- 8 : [L08 AIの憲法、教育法、そしてあなた（ai-s-constitution-pedagogy-and-you）](./01_source.md#l08-aiの憲法教育法そしてあなたai-s-constitution-pedagogy-and-you)
-- 9 : [L09 すべてをまとめる（tying-it-all-together）](./01_source.md#l09-すべてをまとめるtying-it-all-together)
-- 10 : [L10 締めくくりと発展（closure-and-enrichment）](./01_source.md#l10-締めくくりと発展closure-and-enrichment)
+- 1 : L01 このコースの制作について（how-this-course-was-made）
+- 2 : L02 教育者のためのAI Fluencyへようこそ（welcome-to-ai-fluency-for-k-12-educators）
+- 3 : L03 4Dフレームワーク（the-4d-framework）
+- 4 : L04 探索しよう！（explore）
+- 5 : L05 AIの能力と限界（ai-capabilities-and-limitations）
+- 6 : L06 質の高いAI出力を作成する（creating-high-quality-ai-outputs-in-your-teaching-practice）
+- 7 : L07 倫理と責任あるAI利用（ethics-responsible-use）
+- 8 : L08 AIの憲法、教育法、そしてあなた（ai-s-constitution-pedagogy-and-you）
+- 9 : L09 すべてをまとめる（tying-it-all-together）
+- 10 : L10 締めくくりと発展（closure-and-enrichment）
 
 -----
 [toTop](#totoppage)
@@ -60,7 +60,7 @@ K-12（幼稚園から高校まで）の教育者向けに、AI 活用力を教�
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

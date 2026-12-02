@@ -11,10 +11,10 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 どのモデルをいつ使うか（when-to-use-what-model）](./01_source.md#l01-どのモデルをいつ使うかwhen-to-use-what-model)
-- 2 : [L02 実用最小限の評価（eval）を構築する（build-a-minimum-viable-eval）](./01_source.md#l02-実用最小限の評価evalを構築するbuild-a-minimum-viable-eval)
-- 3 : [L03 モデルをアップグレードする前にプロンプトを反復改善する（iterate-the-prompt-before-you-upgrade-the-model）](./01_source.md#l03-モデルをアップグレードする前にプロンプトを反復改善するiterate-the-prompt-before-you-upgrade-the-model)
-- 4 : [L04 本番環境でのEval：CI、バッチ処理、ドリフト（evals-in-production）](./01_source.md#l04-本番環境でのevalciバッチ処理ドリフトevals-in-production)
+- 1 : L01 どのモデルをいつ使うか（when-to-use-what-model）
+- 2 : L02 実用最小限の評価（eval）を構築する（build-a-minimum-viable-eval）
+- 3 : L03 モデルをアップグレードする前にプロンプトを反復改善する（iterate-the-prompt-before-you-upgrade-the-model）
+- 4 : L04 本番環境でのEval：CI、バッチ処理、ドリフト（evals-in-production）
 
 -----
 [toTop](#totoppage)
@@ -35,7 +35,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

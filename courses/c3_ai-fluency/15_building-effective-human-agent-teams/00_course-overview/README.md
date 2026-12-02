@@ -11,11 +11,11 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 マルチプレイヤーAIが重要な理由（why-multiplayer-ai-matters）](./01_source.md#l01-マルチプレイヤーaiが重要な理由why-multiplayer-ai-matters)
-- 2 : [L02 マルチプレイヤーエージェントは従来のAIツールとどう違うのか?（how-multiplayer-agents-differ）](./01_source.md#l02-マルチプレイヤーエージェントは従来のaiツールとどう違うのかhow-multiplayer-agents-differ)
-- 3 : [L03 優れたヒューマン・エージェントチームとはどのようなものか（what-a-strong-team-looks-like）](./01_source.md#l03-優れたヒューマンエージェントチームとはどのようなものかwhat-a-strong-team-looks-like)
-- 4 : [L04 組織のチェックリスト（organizational-checklist）](./01_source.md#l04-組織のチェックリストorganizational-checklist)
-- 5 : [L05 始めるための実践的な方法（practical-ways-to-get-started）](./01_source.md#l05-始めるための実践的な方法practical-ways-to-get-started)
+- 1 : L01 マルチプレイヤーAIが重要な理由（why-multiplayer-ai-matters）
+- 2 : L02 マルチプレイヤーエージェントは従来のAIツールとどう違うのか?（how-multiplayer-agents-differ）
+- 3 : L03 優れたヒューマン・エージェントチームとはどのようなものか（what-a-strong-team-looks-like）
+- 4 : L04 組織のチェックリスト（organizational-checklist）
+- 5 : L05 始めるための実践的な方法（practical-ways-to-get-started）
 
 -----
 [toTop](#totoppage)
@@ -36,7 +36,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

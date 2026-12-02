@@ -11,10 +11,10 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 はじめに：学習者からトレーナーへ（introduction-from-learner-to-trainer）](./01_source.md#l01-はじめに学習者からトレーナーへintroduction-from-learner-to-trainer)
-- 2 : [L02 キットの使い方（how-to-use-the-kit）](./01_source.md#l02-キットの使い方how-to-use-the-kit)
-- 3 : [L03 デッキとファシリテーターガイド（deck-and-facilitator-guide）](./01_source.md#l03-デッキとファシリテーターガイドdeck-and-facilitator-guide)
-- 4 : [L04 学習者用ワークブック（learner-workbook）](./01_source.md#l04-学習者用ワークブックlearner-workbook)
+- 1 : L01 はじめに：学習者からトレーナーへ（introduction-from-learner-to-trainer）
+- 2 : L02 キットの使い方（how-to-use-the-kit）
+- 3 : L03 デッキとファシリテーターガイド（deck-and-facilitator-guide）
+- 4 : L04 学習者用ワークブック（learner-workbook）
 
 -----
 [toTop](#totoppage)
@@ -48,7 +48,7 @@ pK–12 の教育者に AI 活用力を教える人（トレーナー）のた�
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

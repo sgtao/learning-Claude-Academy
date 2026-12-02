@@ -11,14 +11,14 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 中小企業のためのAI活用力（ai-fluency-for-small-businesses）](./01_source.md#l01-中小企業のためのai活用力ai-fluency-for-small-businesses)
-- 2 : [L02 4Dフレームワーク（the-4d-framework）](./01_source.md#l02-4dフレームワークthe-4d-framework)
-- 3 : [L03 AIの能力と限界（ai-capabilities-and-limits）](./01_source.md#l03-aiの能力と限界ai-capabilities-and-limits)
-- 4 : [L04 AIによる改善（researching-with-ai）](./01_source.md#l04-aiによる改善researching-with-ai)
-- 5 : [L05 透明なAI利用（using-data-with-ai）](./01_source.md#l05-透明なai利用using-data-with-ai)
-- 6 : [L06 すべてを統合する（tying-it-all-together）](./01_source.md#l06-すべてを統合するtying-it-all-together)
-- 7 : [L07 ヒューマン・イン・ザ・ループ（human-in-the-loop）](./01_source.md#l07-ヒューマンインザループhuman-in-the-loop)
-- 8 : [L08 まとめと今後の展望（closure-and-looking-forward）](./01_source.md#l08-まとめと今後の展望closure-and-looking-forward)
+- 1 : L01 中小企業のためのAI活用力（ai-fluency-for-small-businesses）
+- 2 : L02 4Dフレームワーク（the-4d-framework）
+- 3 : L03 AIの能力と限界（ai-capabilities-and-limits）
+- 4 : L04 AIによる改善（researching-with-ai）
+- 5 : L05 透明なAI利用（using-data-with-ai）
+- 6 : L06 すべてを統合する（tying-it-all-together）
+- 7 : L07 ヒューマン・イン・ザ・ループ（human-in-the-loop）
+- 8 : L08 まとめと今後の展望（closure-and-looking-forward）
 
 -----
 [toTop](#totoppage)
@@ -56,7 +56,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

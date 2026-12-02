@@ -11,15 +11,15 @@
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : [L01 ビルダーのためのAI活用力へようこそ（ai-fluency-for-builders）](./01_source.md#l01-ビルダーのためのai活用力へようこそai-fluency-for-builders)
-- 2 : [L02 4Dフレームワーク（the-4d-framework）](./01_source.md#l02-4dフレームワークthe-4d-framework)
-- 3 : [L03 AIの能力と限界（ai-capabilities-and-limitations）](./01_source.md#l03-aiの能力と限界ai-capabilities-and-limitations)
-- 4 : [L04 委任力とビルダーのツールキット（delegation-the-builder-s-toolkit）](./01_source.md#l04-委任力とビルダーのツールキットdelegation-the-builder-s-toolkit)
-- 5 : [L05 記述力と優れたものづくり（description-building-great-things）](./01_source.md#l05-記述力と優れたものづくりdescription-building-great-things)
-- 6 : [L06 コードのための評価力（discernment-for-code）](./01_source.md#l06-コードのための評価力discernment-for-code)
-- 7 : [L07 ユーザー体験のための評価力（discernment-for-user-experience）](./01_source.md#l07-ユーザー体験のための評価力discernment-for-user-experience)
-- 8 : [L08 自分が作ったものに責任を持つ（stand-behind-what-you-build）](./01_source.md#l08-自分が作ったものに責任を持つstand-behind-what-you-build)
-- 9 : [L09 まとめと今後の展望（closure-looking-forward）](./01_source.md#l09-まとめと今後の展望closure-looking-forward)
+- 1 : L01 ビルダーのためのAI活用力へようこそ（ai-fluency-for-builders）
+- 2 : L02 4Dフレームワーク（the-4d-framework）
+- 3 : L03 AIの能力と限界（ai-capabilities-and-limitations）
+- 4 : L04 委任力とビルダーのツールキット（delegation-the-builder-s-toolkit）
+- 5 : L05 記述力と優れたものづくり（description-building-great-things）
+- 6 : L06 コードのための評価力（discernment-for-code）
+- 7 : L07 ユーザー体験のための評価力（discernment-for-user-experience）
+- 8 : L08 自分が作ったものに責任を持つ（stand-behind-what-you-build）
+- 9 : L09 まとめと今後の展望（closure-looking-forward）
 
 -----
 [toTop](#totoppage)
@@ -58,7 +58,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- 01_source.md：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)
