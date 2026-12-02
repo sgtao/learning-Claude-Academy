@@ -122,6 +122,15 @@
 |---|---|---|---|---|---|---|
 | c2-09 | [サブエージェント入門](courses/c2_products/09_introduction-to-subagents/00_course-overview/README.md) | 45 | 学習・ビジネス | 完了 |  | コース単位。レッスン 4 件を取得・連結し、解説メモ 5 本・スライド 8 枚を作成（レッスンは lessons.csv で管理） |
 | c2-06 | [実践Claude Code](courses/c2_products/06_claude-code-in-action/00_course-overview/README.md) | 60 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 29402 字）。解説メモ・スライドは未作成 |
+| c2-06-01 | [長時間セッションを操縦する（実践Claude Code のレッスン 1）](courses/c2_products/06_claude-code-in-action/01_steering-long-sessions/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c2-06-02 | [Claudeが実際に従うCLAUDE.mdの書き方（実践Claude Code のレッスン 2）](courses/c2_products/06_claude-code-in-action/02_a-claude-md-that-follows/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c2-06-03 | [検証スキル（実践Claude Code のレッスン 3）](courses/c2_products/06_claude-code-in-action/03_verification-skills/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c2-06-04 | [権限モード（実践Claude Code のレッスン 4）](courses/c2_products/06_claude-code-in-action/04_permission-modes/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c2-06-05 | [フック（実践Claude Code のレッスン 5）](courses/c2_products/06_claude-code-in-action/05_hooks/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c2-06-06 | [スケジュールタスクとヘッドレス（実践Claude Code のレッスン 6）](courses/c2_products/06_claude-code-in-action/06_routines-and-headless/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c2-06-07 | [GitHub Actionsとコードレビュー（実践Claude Code のレッスン 7）](courses/c2_products/06_claude-code-in-action/07_github-actions-and-code-review/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c2-06-08 | [信頼する：無人実行の検証（実践Claude Code のレッスン 8）](courses/c2_products/06_claude-code-in-action/08_trust-it-verifying-unsupervised-runs/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c2-06-09 | [プラグイン（実践Claude Code のレッスン 9）](courses/c2_products/06_claude-code-in-action/09_plugins/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
 | c2-07 | [Model Context Protocol入門](courses/c2_products/07_introduction-to-model-context-protocol/00_course-overview/README.md) | 60 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 17058 字）。解説メモ・スライドは未作成 |
 | c2-08 | [Model Context Protocol: 高度なトピック](courses/c2_products/08_model-context-protocol-advanced-topics/00_course-overview/README.md) | 90 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 2449 字）。解説メモ・スライドは未作成 |
 | c2-10 | [Agent Skills入門](courses/c2_products/10_introduction-to-agent-skills/00_course-overview/README.md) | 60 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 19014 字）。解説メモ・スライドは未作成 |
@@ -134,6 +143,17 @@
 |---|---|---|---|---|---|---|
 | c1-02 | [Claude Code 101](courses/c1_getting-started/02_claude-code-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 21880 字）。解説メモ・スライドは未作成 |
 | c1-02-01 | [Claude Codeとは？（Claude Code 101 のレッスン 1）](courses/c1_getting-started/02_claude-code-101/01_what-is-claude-code/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-02 | [Claude Codeの仕組み（Claude Code 101 のレッスン 2）](courses/c1_getting-started/02_claude-code-101/02_how-claude-code-works/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-03 | [Claude Codeのインストール（Claude Code 101 のレッスン 3）](courses/c1_getting-started/02_claude-code-101/03_installing-claude-code/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-04 | [初めてのプロンプト（Claude Code 101 のレッスン 4）](courses/c1_getting-started/02_claude-code-101/04_your-first-prompt/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-05 | [探索 → 計画 → コーディング → コミットのワークフロー（Claude Code 101 のレッスン 5）](courses/c1_getting-started/02_claude-code-101/05_the-explore-plan-code-commit-workflow/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-06 | [コンテキスト管理（Claude Code 101 のレッスン 6）](courses/c1_getting-started/02_claude-code-101/06_context-management/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-07 | [コードレビュー（Claude Code 101 のレッスン 7）](courses/c1_getting-started/02_claude-code-101/07_code-review/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-08 | [CLAUDE.mdファイル（Claude Code 101 のレッスン 8）](courses/c1_getting-started/02_claude-code-101/08_the-claude-md-file/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-09 | [サブエージェント（Claude Code 101 のレッスン 9）](courses/c1_getting-started/02_claude-code-101/09_subagents/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-10 | [Skills（Claude Code 101 のレッスン 10）](courses/c1_getting-started/02_claude-code-101/10_skills/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-11 | [MCP（Claude Code 101 のレッスン 11）](courses/c1_getting-started/02_claude-code-101/11_mcp/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
+| c1-02-12 | [フック（Claude Code 101 のレッスン 12）](courses/c1_getting-started/02_claude-code-101/12_hooks/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
 | c1-04 | [Claude Tag入門](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/README.md) | 150 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 27220 字）。解説メモ・スライドは未作成 |
 | c1-05 | [Claude Platform 101](courses/c1_getting-started/05_claude-platform-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 40436 字）。解説メモ・スライドは未作成 |
 
