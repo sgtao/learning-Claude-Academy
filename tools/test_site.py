@@ -30,7 +30,10 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("dead link", self.r.stdout + self.r.stderr)
 
     def test_every_ledger_page_has_a_cover_page(self):
+        # 未着手の行はまだページではない（表紙を作らない）ので、対象にしない
         for r in self.rows:
+            if r["status"] == "未着手":
+                continue
             self.assertTrue((self.out / r["page_dir"] / "README.html").is_file(), r["id"])
 
     def test_slides_are_copied_for_every_page_that_has_them(self):

@@ -46,6 +46,7 @@ export function stepDirOf(pageDir) {
 export function buildSidebar(rows = readLedger()) {
   const steps = {}
   for (const r of rows) {
+    if (r.status === '未着手') continue          // まだページではない（表紙も原本も無い）
     const stepDir = stepDirOf(r.page_dir)
     ;(steps[r.step] ??= { dir: stepDir, groups: {} }).groups[r.group] ??= []
     steps[r.step].groups[r.group].push(r)

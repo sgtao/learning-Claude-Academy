@@ -58,3 +58,9 @@ build/
 # ---- VitePress ----
 .vitepress/cache/
 .vitepress/dist/
+
+# ---- v0-0-2（2026-12-02 決定）: コースのレッスン原本は公開せず、参照 URL で扱う ----
+# 原本は手元に残すが git では追跡しない。必要なら tools/course_intake.py で URL から取り直す（lessons.csv の url 列）
+courses/**/00_lessons/
+courses/**/00_originals/
+courses/**/01_source.md

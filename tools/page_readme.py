@@ -36,6 +36,9 @@ def nav(page):
 
 
 def head(r, page):
+    # 索引へのリンクは、ページの深さに合わせる（step/まとまり/ページ は 3 段、courses/分野/コース/ページ は 4 段）
+    depth = len(Path(page).resolve().relative_to(ROOT.resolve()).parts)
+    up = "../" * depth
     orig = sorted((page / "00_originals").glob("*.md"))
     got = ""
     if orig:
@@ -43,11 +46,21 @@ def head(r, page):
         got = m.group(1)[:10] if m else ""
     mins = f"{r['minutes']} 分（学習メモの値。本文に分数が無いことがある）" if r["minutes"] else "本文に書かれていない"
     return (f"# {r['id']} {r['title']}\n- 元ページ: {r['url']}（取得: {got or '未取得'}）\n"
-            f"- 所要: {mins}　内容の種類: {r['kind']}　状態: {r['status']}（現在の状態は[台帳](../../../00_index.md)が正）\n")
+            f"- 所要: {mins}　内容の種類: {r['kind']}　状態: {r['status']}（現在の状態は[台帳]({up}00_index.md)が正）\n")
 
 
 def original_link(page):
-    """原本（00_originals/*.md）へのリンク。フォルダ（./00_originals/）を指すと、VitePress のサイトで切れる。"""
+    """原本（00_originals/*.md）へのリンク。フォルダ（./00_originals/）を指すと、VitePress のサイトで切れる。
+    v0-0-2（2026-12-02 決定）：コースの原本は公開せず、参照 URL（台帳の URL）を指す。"""
+    page = Path(page)
+    rel = page.resolve().relative_to(ROOT.resolve()).as_posix() if page.is_absolute() else page.as_posix()
+    if rel.startswith("courses/"):
+        import csv
+        with open(ROOT / "ledger.csv", encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f):
+                if row["page_dir"] == rel:
+                    return f"[コースのページ（原本は公開していない）]({row['url']})"
+        return "（原本は公開していない）"
     o = sorted((Path(page) / "00_originals").glob("*.md"))
     return f"[00_originals/{o[0].name}](./00_originals/{o[0].name})" if o else "00_originals/"
 

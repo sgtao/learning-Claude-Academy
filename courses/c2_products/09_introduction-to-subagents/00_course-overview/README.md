@@ -13,10 +13,10 @@
 ## セクション
 入力の見出しによる区切りです。
 
-- 1 : [L01 サブエージェントとは?（what-are-subagents）](./01_source.md#l01-サブエージェントとはwhat-are-subagents)
-- 2 : [L02 サブエージェントを作成する（creating-a-subagent）](./01_source.md#l02-サブエージェントを作成するcreating-a-subagent)
-- 3 : [L03 効果的なサブエージェントの設計（designing-effective-subagents）](./01_source.md#l03-効果的なサブエージェントの設計designing-effective-subagents)
-- 4 : [L04 サブエージェントを効果的に使う（using-subagents-effectively）](./01_source.md#l04-サブエージェントを効果的に使うusing-subagents-effectively)
+- 1 : [L01 サブエージェントとは?（what-are-subagents）](https://academy.claude.com/ja/courses/introduction-to-subagents/what-are-subagents)
+- 2 : [L02 サブエージェントを作成する（creating-a-subagent）](https://academy.claude.com/ja/courses/introduction-to-subagents/creating-a-subagent)
+- 3 : [L03 効果的なサブエージェントの設計（designing-effective-subagents）](https://academy.claude.com/ja/courses/introduction-to-subagents/designing-effective-subagents)
+- 4 : [L04 サブエージェントを効果的に使う（using-subagents-effectively）](https://academy.claude.com/ja/courses/introduction-to-subagents/using-subagents-effectively)
 
 -----
 [toTop](#totoppage)
@@ -37,7 +37,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [01_source.md](./01_source.md)：入力 Markdown の複製（本文は変更していません）
+- レッスン原本は公開していない。参照先：[コースのページ](https://academy.claude.com/ja/courses/introduction-to-subagents)（レッスンごとのリンクは上の一覧）
 
 -----
 [toTop](#totoppage)

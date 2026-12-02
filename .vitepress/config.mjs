@@ -87,8 +87,8 @@ export default defineConfig({
   // 読む人向けのものだけを出す。作業ログ（.work/）は表紙からのリンクを外したので、サイトには出ない（ドット始まりのフォルダは読まれない）。
   // 中間ファイル・中断した作業・取得の記録・依存・スライドの原稿（MD。スライドは HTML で出す）は出さない
   srcExclude: ['catalog/**', '**/.work/intermediate/**', '**/.work/aborted/**', 'node_modules/**', '**/docs/*-explained-slides.md',
-    // v0-0-2：レッスンの原本（コースごとの 1 本ずつ）は、既定でサイトから外す（PLAN.md 2 節。公開の範囲は M1 の後に決める）
-    '**/00_lessons/**'],
+    // v0-0-2（2026-12-02 決定）：コースのレッスン原本は公開せず、参照 URL で扱う（台帳の URL・lessons.csv）
+    '**/00_lessons/**', 'courses/**/00_originals/**', 'courses/**/01_source.md'],
 
   // - スライドの HTML は、ビルドの最後（buildEnd）に写すので、ビルド中はリンク先が無い
   // - 01_sources/ は、このリポジトリの外（親のリポジトリ）を指すリンク
