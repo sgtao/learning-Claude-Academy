@@ -106,5 +106,29 @@ class MemoScan(unittest.TestCase):
         self.assertTrue(any(r.startswith("courses/") for r in rels), "courses/ のページが走査されない")
 
 
+class CatalogDiff(unittest.TestCase):
+    """course_catalog.diff の検査（ネットワークを使わない）。わざと変えた一覧で、差分が出ること。"""
+    def setUp(self):
+        from course_catalog import diff
+        self.diff = diff
+        self.prev = {"courses": [{"slug": "a", "lessons": [
+            {"slug": "x", "kind": "lesson", "section": "s"}, {"slug": "y", "kind": "lesson", "section": "s"}]},
+            {"slug": "gone", "lessons": []}]}
+
+    def test_no_change_no_diff(self):
+        d = self.diff(self.prev, self.prev)
+        self.assertEqual((d["courses_added"], d["courses_removed"], d["changed"]), ([], [], []))
+
+    def test_added_removed_detected(self):
+        new = {"courses": [{"slug": "a", "lessons": [
+            {"slug": "x", "kind": "lesson", "section": "s"}, {"slug": "z", "kind": "lesson", "section": "s"}]},
+            {"slug": "fresh", "lessons": []}]}
+        d = self.diff(self.prev, new)
+        self.assertEqual(d["courses_added"], ["fresh"])
+        self.assertEqual(d["courses_removed"], ["gone"])
+        ch = d["changed"][0]
+        self.assertEqual((ch["slug"], ch["added"], ch["removed"]), ("a", ["z"], ["y"]))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
