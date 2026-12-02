@@ -182,7 +182,7 @@ def main():
     (ov / "00_lessons").mkdir(parents=True, exist_ok=True)
     (ov / "00_originals").mkdir(parents=True, exist_ok=True)
     lessons = [l for l in course["lessons"] if is_lesson_kind(l)]
-    t0 = time.time(); got = []; rows_keep = [r for r in read_lessons_csv() if r["course_id"] != meta["id"]]
+    t0 = time.time(); got = []; failed = []; consec = 0; rows_keep = [r for r in read_lessons_csv() if r["course_id"] != meta["id"]]
     for i, l in enumerate(lessons, 1):
         dest = ov / "00_lessons" / f"{i:02d}_{l['slug']}.md"
         url = f"{course['url']}/{l['slug']}"
@@ -194,10 +194,16 @@ def main():
             time.sleep(1)                                 # 1 秒の待ち（取得の間隔）
         secs = time.time() - ts
         if err:
-            rows_keep += [{"course_id": meta["id"], "no": str(i), "slug": l["slug"], "title": l["title"],
-                           "section": l["section"], "url": url, "status": "失敗", "chars": "", "fetched_on": today()}]
-            write_lessons_csv(rows_keep + got_rows(meta, got))
-            print(f"[stop] {i:02d} {l['slug']}: {err}（{secs:.1f} 秒）"); sys.exit(1)
+            # 失敗は記録して次へ進む。3 件続けて失敗したら、取得がブロックされたとみて止まる（PLAN の止まる条件）
+            failed.append({"course_id": meta["id"], "no": str(i), "slug": l["slug"], "title": l["title"],
+                           "section": l["section"], "url": url, "status": "失敗", "chars": "", "fetched_on": today()})
+            print(f"[fail] {i:02d} {l['slug']}: {err}（{secs:.1f} 秒）")
+            consec += 1
+            if consec >= 3:
+                write_lessons_csv(rows_keep + got_rows(meta, got) + failed)
+                print("[stop] 3 件続けて失敗：取得がブロックされた可能性。止まる（lessons.csv に失敗を記録）"); sys.exit(1)
+            continue
+        consec = 0
         chars = body_text_chars(dest)
         got.append({"no": i, "slug": l["slug"], "title": l["title"], "section": l["section"], "url": url,
                     "chars": chars, "body": body_of(dest), "secs": round(secs, 1), "dest": dest,
@@ -205,7 +211,7 @@ def main():
         print(f"{i:02d} {l['slug']}: {chars} 字 {secs:.1f} 秒")
     text = build_concat(slug, got, course.get("title", ""), course.get("url", ""))
     (ov / "00_originals" / f"{slug}.md").write_text(text, encoding="utf-8")
-    write_lessons_csv(rows_keep + got_rows(meta, got))
+    write_lessons_csv(rows_keep + got_rows(meta, got) + failed)
     errs = check_original_headings(text, len(got))
     print(f"ID {meta['id']}：レッスン {len(got)} 件。連結 → {(ov / '00_originals' / (slug + '.md')).relative_to(ROOT)}")
     print(f"取得の合計 {time.time() - t0:.1f} 秒（今回取らなかった件は保存分を使った）")
