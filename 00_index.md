@@ -134,7 +134,7 @@
 |---|---|---|---|---|---|---|
 | c1-02 | [Claude Code 101](courses/c1_getting-started/02_claude-code-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 21880 字）。解説メモ・スライドは未作成 |
 | c1-04 | [Claude Tag入門](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/README.md) | 150 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 27220 字）。解説メモ・スライドは未作成 |
-| c1-05 | [Claude Platform 101](courses/c1_getting-started/05_claude-platform-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 40436 字）。解説メモ・スライドは未作成 |
+| c1-05 | [Claude Platform 101](courses/c1_getting-started/05_claude-platform-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 40436 字）。解説メモ・スライドは未作成 |
 
 ## 分野 c3_ai-fluency：AI に精通する（`courses/c3_ai-fluency/`）
 
