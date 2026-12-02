@@ -70,6 +70,18 @@ def scan(root=ROOT):
                 pages.append({"step": sd.name, "group": gd.name, "name": pd.name, "rel": rel, "path": pd,
                               "memo": has_memo(pd), "id": row.get("id", ""), "status": row.get("status", ""),
                               "ledger_title": row.get("title", "")})
+    # v0-0-2：courses/<分野 c1_〜c4_>/<NN_コース>/<ページ>/（分野が step の役）
+    cdir = root / "courses"
+    for bd in (_dirs(cdir) if cdir.is_dir() else []):
+        if not re.match(r"^c\d_", bd.name):
+            continue
+        for gd in _dirs(bd):
+            for pd in _dirs(gd):
+                rel = f"courses/{bd.name}/{gd.name}/{pd.name}"
+                row = ledger.get(rel, {})
+                pages.append({"step": bd.name, "group": gd.name, "name": pd.name, "rel": rel, "path": pd,
+                              "memo": has_memo(pd), "id": row.get("id", ""), "status": row.get("status", ""),
+                              "ledger_title": row.get("title", "")})
     return pages
 
 
@@ -191,6 +203,8 @@ def _normalize_page_query(q):
     parts = [x for x in q.split("/") if x]
     if len(parts) >= 3 and STEP_RE.match(parts[0]):
         return "/".join(parts[:3])          # README.md や 01_source.md まで書いてあっても、ページに戻す
+    if len(parts) >= 4 and parts[0] == "courses":
+        return "/".join(parts[:4])          # courses/<分野>/<コース>/<ページ>
     return q.rstrip("/")
 
 

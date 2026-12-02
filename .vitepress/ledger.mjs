@@ -32,13 +32,21 @@ export function readLedger() {
 const STEP_LABEL = {
   '0': 'ステップ 0：入口', '1': 'ステップ 1：基礎（Claude 101）', '2': 'ステップ 2：道具を整える',
   '3': 'ステップ 3：職種で習熟', '4': 'ステップ 4：発展', '9': 'ステップ 9：追加',
+  'c1_getting-started': 'コース：旅を始める', 'c2_products': 'コース：製品を学ぶ',
+  'c3_ai-fluency': 'コース：AI に精通する', 'c4_api': 'コース：API で構築する',
+}
+
+/** ページの置き場所の最初の段（ステップ・分野のフォルダ）。courses/ の下は 2 段（courses/<分野>）。 */
+export function stepDirOf(pageDir) {
+  const parts = pageDir.split('/')
+  return parts[0] === 'courses' ? parts.slice(0, 2).join('/') : parts[0]
 }
 
 /** ステップごとのサイドバー。/<step フォルダ>/ 以下のページで、そのステップのまとまりとページを出す。 */
 export function buildSidebar(rows = readLedger()) {
   const steps = {}
   for (const r of rows) {
-    const stepDir = r.page_dir.split('/')[0]
+    const stepDir = stepDirOf(r.page_dir)
     ;(steps[r.step] ??= { dir: stepDir, groups: {} }).groups[r.group] ??= []
     steps[r.step].groups[r.group].push(r)
   }
@@ -62,7 +70,7 @@ export function buildSidebar(rows = readLedger()) {
 
 export function buildNav(rows = readLedger()) {
   const dirs = {}
-  for (const r of rows) dirs[r.step] ??= r.page_dir.split('/')[0]
+  for (const r of rows) dirs[r.step] ??= stepDirOf(r.page_dir)
   return [
     { text: '地図', link: '/README' },
     { text: '索引', link: '/00_index' },

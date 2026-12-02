@@ -15,7 +15,14 @@ STEPS = {
     "3": ("step3_roles", "職種で習熟"),
     "4": ("step4_advanced", "発展"),
     "9": ("step9_added", "追加（台帳の対象外で、URL を渡して作ったもの）"),
+    # v0-0-2：Academy 全コース（分野の 4 つ。フォルダは courses/ の下の 2 段目）
+    "c1_getting-started": ("courses/c1_getting-started", "旅を始める"),
+    "c2_products": ("courses/c2_products", "製品を学ぶ"),
+    "c3_ai-fluency": ("courses/c3_ai-fluency", "AI に精通する"),
+    "c4_api": ("courses/c4_api", "API で構築する"),
 }
+# ページの ID の形：1-1・3-01-02・9-add-072（step0〜9）と、c2-09（コースの ID。分野の番号 c1〜c4）
+ID_RE = r"^\| (?:\d+(?:-[^ |]+)*|c\d-\d\d) \|"
 
 
 # ---- ページのフォルダの形（新構造）----

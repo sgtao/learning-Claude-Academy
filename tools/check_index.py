@@ -12,7 +12,7 @@
 import re, sys, subprocess
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT, COLS, STATUSES, INDEX, STEPS, read_ledger
+from common import ROOT, COLS, STATUSES, INDEX, STEPS, ID_RE, read_ledger
 
 REQ = ["id", "step", "group", "page_dir", "slug", "title", "kind", "fetch", "url", "status"]
 
@@ -60,7 +60,7 @@ def main():
         fails.append("00_index.md が無い")
     else:
         t = INDEX.read_text(encoding="utf-8")
-        n = len(re.findall(r"^\| \d+-[^ |]+ \|", t, re.M))  # ページ行（ID は 1-1・3-01-02・9-add-072 の形）
+        n = len(re.findall(ID_RE, t, re.M))  # ページ行（ID は 1-1・3-01-02・9-add-072・c2-09 の形）
         if n != len(rows):
             fails.append(f"索引の行数 {n} が台帳の行数 {len(rows)} と違う")
         r = subprocess.run([sys.executable, str(Path(__file__).with_name("build_index.py")), "--check"], capture_output=True, text=True)

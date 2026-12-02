@@ -1,0 +1,5 @@
+course_id,no,slug,title,section,url,status,chars,fetched_on
+c2-09,1,what-are-subagents,サブエージェントとは?,レッスン,https://academy.claude.com/ja/courses/introduction-to-subagents/what-are-subagents,取得済,1657,2026-12-02
+c2-09,2,creating-a-subagent,サブエージェントを作成する,レッスン,https://academy.claude.com/ja/courses/introduction-to-subagents/creating-a-subagent,取得済,3283,2026-12-02
+c2-09,3,designing-effective-subagents,効果的なサブエージェントの設計,レッスン,https://academy.claude.com/ja/courses/introduction-to-subagents/designing-effective-subagents,取得済,2896,2026-12-02
+c2-09,4,using-subagents-effectively,サブエージェントを効果的に使う,レッスン,https://academy.claude.com/ja/courses/introduction-to-subagents/using-subagents-effectively,取得済,2676,2026-12-02

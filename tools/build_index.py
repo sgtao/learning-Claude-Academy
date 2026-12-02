@@ -37,6 +37,11 @@ def table(rows, base):
 NOTE = "> このファイルは `tools/build_index.py` が `ledger.csv` から作る。手で直さない（直すなら `ledger.csv`）。"
 
 
+# v0-0-2：コースの分野（c1_〜c4_）は「分野」、従来のステップは「ステップ」と書く
+def label(s):
+    return "分野" if s.startswith("c") else "ステップ"
+
+
 def step_sections(rows):
     by = OrderedDict()
     for r in rows:
@@ -58,7 +63,7 @@ def index_text(rows):
           "```", ""]
     for s, rs in step_sections(rows).items():
         name, jp = STEPS[s]
-        L += [f"## ステップ {s}：{jp}（`{name}/`）", "", table(rs, ROOT), ""]
+        L += [f"## {label(s)} {s}：{jp}（`{name}/`）", "", table(rs, ROOT), ""]
     L += ["## note", "", NOTE, "", ""]
     return "\n".join(L)
 
@@ -69,15 +74,15 @@ def update_index(old, rows):
     lines = old.split("\n")
     for s, rs in step_sections(rows).items():
         name, jp = STEPS[s]
-        head = f"## ステップ {s}："
+        head = f"## {label(s)} {s}："
         tbl = table(rs, ROOT).split("\n")
         at = next((i for i, l in enumerate(lines) if l.startswith(head)), None)
         if at is None:
-            ends = [i for i, l in enumerate(lines) if l.startswith("## ステップ ")]
+            ends = [i for i, l in enumerate(lines) if l.startswith("## ステップ ") or l.startswith("## 分野 ")]
             pos = len(lines)
             if ends:                                       # 最後のステップの節の終わり（次の「## 」の手前）
                 pos = next((i for i in range(ends[-1] + 1, len(lines)) if lines[i].startswith("## ")), len(lines))
-            sec = [f"## ステップ {s}：{jp}（`{name}/`）", ""] + tbl + [""]
+            sec = [f"## {label(s)} {s}：{jp}（`{name}/`）", ""] + tbl + [""]
             lines[pos:pos] = sec
             continue
         i = at + 1
@@ -141,7 +146,7 @@ def main():
     for s, rs in steps.items():
         d = ROOT / STEPS[s][0]
         if any((ROOT / r["page_dir"]).exists() for r in rs):
-            apply(d / "README.md", "step", f"ステップ {s}：{STEPS[s][1]}", rs, check, bad)
+            apply(d / "README.md", "step", f"{label(s)} {s}：{STEPS[s][1]}", rs, check, bad)
     for (s, g), rs in groups.items():
         d = ROOT / STEPS[s][0] / g
         if any((ROOT / r["page_dir"]).exists() for r in rs):

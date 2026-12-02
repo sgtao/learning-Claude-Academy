@@ -37,12 +37,18 @@ function rewriteLinks(md) {
 /** ステップ・まとまり・ページの 3 段にある、スライドの HTML（docs/*-explained-slides.html）を探す。 */
 function slideHtmls() {
   const out = []
+  // ステップ（step*）と、コースの分野（courses/c*_*）の下で、ページの docs/ を見る
+  const tops = []
   for (const s of readdirSync(ROOT, { withFileTypes: true })) {
-    if (!s.isDirectory() || !/^step\d+_/.test(s.name)) continue
-    for (const g of readdirSync(join(ROOT, s.name), { withFileTypes: true })) {
+    if (!s.isDirectory()) continue
+    if (/^step\d+_/.test(s.name)) tops.push(s.name)
+    else if (s.name === 'courses') for (const c of readdirSync(join(ROOT, 'courses'), { withFileTypes: true })) if (c.isDirectory() && /^c\d_/.test(c.name)) tops.push(`courses/${c.name}`)
+  }
+  for (const top of tops) {
+    for (const g of readdirSync(join(ROOT, top), { withFileTypes: true })) {
       if (!g.isDirectory()) continue
-      for (const p of readdirSync(join(ROOT, s.name, g.name), { withFileTypes: true })) {
-        const d = join(ROOT, s.name, g.name, p.name, 'docs')
+      for (const p of readdirSync(join(ROOT, top, g.name), { withFileTypes: true })) {
+        const d = join(ROOT, top, g.name, p.name, 'docs')
         if (!p.isDirectory() || !existsSync(d)) continue
         for (const f of readdirSync(d)) if (f.endsWith('-explained-slides.html')) out.push(join(d, f))
       }
@@ -59,7 +65,7 @@ const slideDevServer = {
   configureServer(server) {
     server.middlewares.use((req, res, next) => {
       const path = decodeURIComponent((req.url || '').split('?')[0])
-      if (!/^\/step\d+_[^/]+\/[^/]+\/[^/]+\/docs\/[^/]+-explained-slides\.html$/.test(path)) return next()
+      if (!/^\/(step\d+_[^/]+|courses\/c\d_[^/]+)\/[^/]+\/[^/]+\/docs\/[^/]+-explained-slides\.html$/.test(path)) return next()
       const file = resolve(ROOT, '.' + path)
       if (!file.startsWith(ROOT + sep) || !existsSync(file) || !statSync(file).isFile()) return next()
       res.setHeader('Content-Type', 'text/html; charset=utf-8')
@@ -80,7 +86,9 @@ export default defineConfig({
 
   // 読む人向けのものだけを出す。作業ログ（.work/）は表紙からのリンクを外したので、サイトには出ない（ドット始まりのフォルダは読まれない）。
   // 中間ファイル・中断した作業・取得の記録・依存・スライドの原稿（MD。スライドは HTML で出す）は出さない
-  srcExclude: ['catalog/**', '**/.work/intermediate/**', '**/.work/aborted/**', 'node_modules/**', '**/docs/*-explained-slides.md'],
+  srcExclude: ['catalog/**', '**/.work/intermediate/**', '**/.work/aborted/**', 'node_modules/**', '**/docs/*-explained-slides.md',
+    // v0-0-2：レッスンの原本（コースごとの 1 本ずつ）は、既定でサイトから外す（PLAN.md 2 節。公開の範囲は M1 の後に決める）
+    '**/00_lessons/**'],
 
   // - スライドの HTML は、ビルドの最後（buildEnd）に写すので、ビルド中はリンク先が無い
   // - 01_sources/ は、このリポジトリの外（親のリポジトリ）を指すリンク

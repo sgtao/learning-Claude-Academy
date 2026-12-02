@@ -116,6 +116,12 @@
 | 9-add-072 | [creating-your-first-skill](step9_added/01_added/01_creating-your-first-skill/README.md) | － | 技術・ハウツー | 薄いページ |  | 本文 138 字（ナビとフッターを除く。動画のみ）。薄いページのため、解説は作らない |
 | 9-add-073 | [configuration-and-multi-file-skills](step9_added/01_added/03_configuration-and-multi-file-skills/README.md) | － | 技術・ハウツー | 完了 |  | 本文 380 字（ナビを除く。訂正の注記を含む）。動画が中心。【本文が短い】 |
 
+## 分野 c2_products：製品を学ぶ（`courses/c2_products/`）
+
+| ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
+|---|---|---|---|---|---|---|
+| c2-09 | [サブエージェント入門](courses/c2_products/09_introduction-to-subagents/00_course-overview/README.md) | 45 | 学習・ビジネス | 完了 |  | コース単位。レッスン 4 件を取得・連結し、解説メモ 5 本・スライド 8 枚を作成（レッスンは lessons.csv で管理） |
+
 ## note
 
 > このファイルは `tools/build_index.py` が `ledger.csv` から作る。手で直さない（直すなら `ledger.csv`）。
