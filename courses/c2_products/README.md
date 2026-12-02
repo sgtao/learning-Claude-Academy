@@ -14,5 +14,5 @@
 | c2-08 | [Model Context Protocol: 高度なトピック](08_model-context-protocol-advanced-topics/00_course-overview/README.md) | 90 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 2449 字）。解説メモ・スライドは未作成 |
 | c2-10 | [Agent Skills入門](10_introduction-to-agent-skills/00_course-overview/README.md) | 60 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 19014 字）。解説メモ・スライドは未作成 |
 | c2-11 | [AIネイティブSDLCプレイブック](11_ai-native-sdlc-playbook/00_course-overview/README.md) | 90 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 55363 字）。解説メモ・スライドは未作成 |
-| c2-12 | [Claude Enterpriseを自信を持って導入する：ロールアウトを形作る5つの決定](12_deploying-claude-enterprise-with-confidence/00_course-overview/README.md) | 150 | 学習・ビジネス | 作成中 |  | レッスン原本を取得・連結（本文 61698 字）。解説メモ・スライドは未作成 |
+| c2-12 | [Claude Enterpriseを自信を持って導入する：ロールアウトを形作る5つの決定](12_deploying-claude-enterprise-with-confidence/00_course-overview/README.md) | 150 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 61698 字）。解説メモ・スライドは未作成 |
 <!-- ledger:end -->
