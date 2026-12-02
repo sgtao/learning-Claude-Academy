@@ -15,21 +15,25 @@ Claude Platform は、Claude を使ってプログラムから構築するため
 
 #### モジュールの一覧と、各モジュールで学ぶこと
 
-このコースは 1 つのモジュール（区切りの名前は「レッスン」だけ）で、13 レッスンからなります。
+このコースは、Academy の区切りで 5 つのモジュールに分かれ、13 レッスンからなります（クイズ・バッジは数えません）。
 
-- モジュール 1：レッスン（13 レッスン）
+- モジュール 1：Claude Platformとは？（3 レッスン）
   - L01 Claude Platformとは？：三つの層（プリミティブ・インフラ・コントロール）
   - L02 はじめてのAPI呼び出し：messages.create、system、content のブロック
   - L03 適切なモデルを選ぶ：Fable・Opus・Sonnet・Haiku と、評価による選び方
+- モジュール 2：エージェントに教える（3 レッスン）
   - L04 エージェントループの仕組み：stop_reason による繰り返し
   - L05 ツール使用とは?：ツールの定義、ツールランナー
   - L06 思考とは何か？：拡張思考と effort
+- モジュール 3：エージェントを拡張する（4 レッスン）
   - L07 組み込みツール：ウェブ検索、コード実行、サーバーツールとクライアントツール
   - L08 Skills：SKILL.md、コンテナへの接続
   - L09 MCP：ツール・Skills・MCP の使い分けと、mcp_toolset
   - L10 コンテキスト管理：ジャストインタイム、圧縮、キャッシング、メモリ
+- モジュール 4：Managed Agents（2 レッスン）
   - L11 Managed Agentsとは?：エージェント、セッション、環境、イベント、ルーブリック
   - L12 最初の Managed Agent を構築する：Agent・Environment・Session・Events
+- モジュール 5：Claude Codeで構築する（1 レッスン）
   - L13 Claude Codeで構築する：Claude Code と Claude API のスキル
 
 ### 3. セクション別の解説

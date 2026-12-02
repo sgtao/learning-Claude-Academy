@@ -95,7 +95,7 @@ AWS の Amazon Bedrock 上で Claude を使って、アプリケーションを�
 | L04 マルチターン会話 | 共通 | 基準 L04（multi-turn-conversations） | 履歴を毎回すべて送る点は同じ。このコースは、Bedrock と Claude がメッセージを保存しない、と説明 |
 | L05 システムプロンプト | 共通 | 基準 L05（system-prompts） | `system` を、text キーを持つ辞書のリストで渡し、会話途中の system ロールのメッセージは Bedrock で使えない。基準は文字列を渡す |
 | L06 Temperature | 共通 | 基準 L06（temperature） | Temperature の考え方（0 から 1）は同じ。このコースは、既定が 1.0 であることと、`chat` 関数の推論設定に渡す書き方を示す |
-| L07 ストリーミング | 差分 | なし | `converse_stream` と、`contentBlockDelta` などのイベントの順序。基準は `stream=True` と `client.messages.stream()`。slug が異なるため差分と数えるが、基準 L07 のレスポンスのストリーミングと主題は近い |
+| L07 ストリーミング | 差分（主題は共通。slug は別） | なし | `converse_stream` と、`contentBlockDelta` などのイベントの順序。基準は `stream=True` と `client.messages.stream()`。slug が異なるため差分と数えるが、基準 L07 のレスポンスのストリーミングと主題は近い |
 | L08 モデルの出力を制御する | 差分 | なし | プリフィルと停止シーケンスを、独立したレッスンで先に扱う。基準は、構造化データのレッスンの中で、この 2 つを組み合わせて使う |
 | L09 構造化データ | 共通 | 基準 L08（structured-data） | プリフィルと停止シーケンスで JSON を取る流れは同じ。例は AWS EventBridge のルール |
 | L10 プロンプト評価 | 共通 | 基準 L09（prompt-evaluation） | プロンプトエンジニアリングと評価の違い、3 つの選択肢。基準と同じ構成 |
@@ -111,23 +111,23 @@ AWS の Amazon Bedrock 上で Claude を使って、アプリケーションを�
 | L20 例を提供する | 共通 | 基準 L19（providing-examples） | one-shot と multi-shot、皮肉のツイートの例は同じ |
 | L21 ツール使用の紹介 | 共通 | 基準 L20（introducing-tool-use） | ツール使用の 4 段階と、天気の例は同じ。実装の順序が概念上の順序と違う、という説明もある |
 | L22 ツール関数 | 共通 | 基準 L22（tool-functions） | リマインダーの 3 つのツールの動機と、`get_current_datetime` を扱う。ノートブックは利用できない |
-| L23 ツール用のJSONスキーマ | 差分 | なし | JSON Schema の作り方（サンプル辞書、変換ツール、`$schema` の削除）と、Bedrock の `toolSpec` と `inputSchema`。基準 L23 のツールスキーマと主題は近いが、slug が異なる |
-| L24 ツール使用レスポンスの処理 | 差分 | なし | `toolChoice`（auto、any、特定のツール）、ToolUse パート（`toolUseId`、`name`、`input`）、`stopReason`。基準 L24 のメッセージブロックの処理と主題は近いが、slug が異なる |
+| L23 ツール用のJSONスキーマ | 差分（主題は共通。slug は別） | なし | JSON Schema の作り方（サンプル辞書、変換ツール、`$schema` の削除）と、Bedrock の `toolSpec` と `inputSchema`。基準 L23 のツールスキーマと主題は近いが、slug が異なる |
+| L24 ツール使用レスポンスの処理 | 差分（主題は共通。slug は別） | なし | `toolChoice`（auto、any、特定のツール）、ToolUse パート（`toolUseId`、`name`、`input`）、`stopReason`。基準 L24 のメッセージブロックの処理と主題は近いが、slug が異なる |
 | L25 ツール関数を実行する | 差分 | なし | `run_tools` と `run_tool`、toolResult の `status`、try-catch でのエラー処理 |
 | L26 ツール結果の送信 | 共通 | 基準 L25（sending-tool-results） | ツール結果を全履歴とスキーマとともに返す点は同じ。結果は toolResult（`toolUseId`、`status`）で、基準は `tool_result`（`tool_use_id`、`is_error`） |
 | L27 ツールを使ったマルチターン会話 | 共通 | 基準 L26（multi-turn-conversations-with-tools） | 停止理由で分岐する会話ループは同じ。ツールが不要な質問で、空のメッセージが入る問題を説明 |
-| L28 複数のツールの追加 | 差分 | なし | 残り 2 つのツールの追加（スキーマと `run_tool` の分岐）。基準 L28 の複数のツールを使うと主題は近いが、slug が異なる |
+| L28 複数のツールの追加 | 差分（主題は共通。slug は別） | なし | 残り 2 つのツールの追加（スキーマと `run_tool` の分岐）。基準 L28 の複数のツールを使うと主題は近いが、slug が異なる |
 | L29 バッチツール使用 | 差分 | なし | 複数のツール呼び出しをまとめる、バッチツール（`batch_tool`、`run_batch`） |
 | L30 ツールを使った構造化データ | 差分 | なし | ツールと `toolChoice` による、構造化データの抽出（5 手順）。ノートブックは利用できない |
 | L31 柔軟なツール抽出 | 差分 | なし | 任意のオブジェクトを受ける汎用の `to_json` ツール。専用のスキーマと使い分ける |
-| L32 テキストエディタツール | 差分 | なし | テキストエディタツールの 4 コマンドと、`text_editor_20250728`。基準 L30 のテキスト編集ツールと主題は近いが、slug が異なる |
+| L32 テキストエディタツール | 差分（主題は共通。slug は別） | なし | テキストエディタツールの 4 コマンドと、`text_editor_20250728`。基準 L30 のテキスト編集ツールと主題は近いが、slug が異なる |
 | L33 Retrieval Augmented Generation(検索拡張生成)の紹介 | 共通 | 基準 L32（introducing-retrieval-augmented-generation） | RAG の動機と、全文を入れる方法の限界は同じ。ノートブックは利用できない |
 | L34 テキストチャンキング戦略 | 共通 | 基準 L33（text-chunking-strategies） | チャンク化の 3 方式は同じ。このコースは、`chunk_by_char`、`chunk_by_sentence`、`chunk_by_section` を示す |
 | L35 テキスト埋め込み | 共通 | 基準 L34（text-embeddings） | 埋め込みは、Bedrock の `amazon.titan-embed-text-v2:0`（次元 1024）。基準は VoyageAI の利用を勧める |
 | L36 RAGの全体フロー | 共通 | 基準 L35（the-full-rag-flow） | RAG 全体の流れと、例の数値（0.983 と 0.398）は基準と同じ。本文の 0.398 は、計算し直すと約 0.434 になる（解説メモの「ツール使用と RAG」の注意点を参照） |
 | L37 RAGフローを実装する | 共通 | 基準 L36（implementing-the-rag-flow） | 実装の流れと、距離の例（0.71 と 0.72）は同じ |
 | L38 BM25 レキシカル検索 | 共通 | 基準 L37（bm25-lexical-search） | BM25 とセマンティック検索を並行する話は同じ |
-| L39 マルチサーチRAGパイプライン | 差分 | なし | `Retriever` と RRF の例（0.833、0.75、0.583）の数値は、基準 L38 のマルチインデックスと同じ。slug が異なるため差分と数える |
+| L39 マルチサーチRAGパイプライン | 差分（主題は共通。slug は別） | なし | `Retriever` と RRF の例（0.833、0.75、0.583）の数値は、基準 L38 のマルチインデックスと同じ。slug が異なるため差分と数える |
 | L40 結果のリランキング | 差分 | なし | マージ後の結果を、Claude が ID で並べ替えるリランキング |
 | L41 コンテキスト取得 | 差分 | なし | チャンクに文脈を足す、コンテキスト取得 |
 | L42 拡張思考 | 共通 | 基準 L39（extended-thinking） | 適応的思考（`effort`、`display`）と、Bedrock の `additionalModelRequestFields`。Haiku 4.5 は手動バジェット。基準は `thinking` に type と `budget_tokens` |
@@ -155,7 +155,7 @@ AWS の Amazon Bedrock 上で Claude を使って、アプリケーションを�
 | L64 Computer Useの仕組み | 差分 | なし | コンピューター操作が通常のツール使用と同じ仕組みであること、Docker と AWS プロファイルを使うリファレンス実装 |
 | L65 エージェントの特性 | 差分 | なし | 「まず観察し、それから行動する」パターンと、成功するエージェントの 4 つの特性 |
 
-「共通」は、基準 c4-25 に同じ slug のレッスンがあるものだけ（45 件）。「差分」は、同じ slug が無いもの（20 件）。差分のうち、L07・L23・L24・L28・L32・L39 は、基準の別の slug のレッスンと主題が近いが、slug の照合に従い差分と数えた。
+「共通」は、基準 c4-25 に同じ slug のレッスンがあるものだけ（45 件）。「差分」は、同じ slug が無いもの（20 件）。差分のうち、L07・L23・L24・L28・L32・L39 は、基準の別の slug のレッスンと主題が近いが、slug の照合に従い差分と数えた。区分の列には、この 6 件に「（主題は共通。slug は別）」を付けた。
 
 基準にあって、このコースに同じ slug が無いレッスン（22 件）：L02 APIキーを取得する、L07 レスポンスのストリーミング、L21 プロジェクト概要、L23 ツールスキーマ、L24 メッセージブロックの処理、L27 複数ターンの実装、L28 複数のツールを使う、L29 細粒度ツール呼び出し、L30 テキスト編集ツール、L31 ウェブ検索ツール、L38 マルチインデックスRAGパイプライン、L45 プロンプトキャッシュの実践、L46 コード実行とFiles API、L57 Anthropicのアプリ：Claude Codeとコンピューター操作、L58 Claude Codeのセットアップ、L61 エージェントとワークフロー、L62 並列化ワークフロー、L63 ワークフローの連鎖、L64 ルーティングワークフロー、L65 エージェントとツール、L66 環境の検査、L67 ワークフローとエージェントの比較。
 
@@ -175,7 +175,7 @@ AWS の Amazon Bedrock 上で Claude を使って、アプリケーションを�
 -----
 [toTop](#totoppage)
 ## 本文
-- 01_source.md：入力 Markdown の複製（本文は変更していません）
+- [原本（公開していない）](https://academy.claude.com/ja/courses/claude-with-amazon-bedrock)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

@@ -383,3 +383,30 @@ c4-29,63,routing-workflows,ルーティングワークフロー,エージェン�
 c4-29,64,agents-and-tools,エージェントとツール,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/agents-and-tools,取得済,2003,2026-12-02
 c4-29,65,environment-inspection,環境検査,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/environment-inspection,取得済,1283,2026-12-02
 c4-29,66,workflows-vs-agents,ワークフロー対エージェント,エージェントとワークフロー,https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai/workflows-vs-agents,取得済,1093,2026-12-02
+c3-13,1,introduction-to-ai-fluency,AI活用力入門,AI活用力入門,https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency,取得済,1209,2026-12-02
+c3-13,2,why-do-we-need-ai-fluency,なぜAI活用力が必要なのか？,AI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/why-do-we-need-ai-fluency,取得済,327,2026-12-02
+c3-13,3,the-4d-framework,4D フレームワーク,AI活用力フレームワーク,https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/the-4d-framework,取得済,2062,2026-12-02
+c3-13,4,generative-ai-fundamentals,生成 AI の基礎,詳細解説1：生成 AI とは何か？（第1部）,https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/generative-ai-fundamentals,薄い,262,2026-12-02
+c3-13,5,capabilities-limitations,生成 AI の能力と限界,詳細解説1：生成 AI とは何か？（第1部）,https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/capabilities-limitations,取得済,980,2026-12-02
+c3-13,6,a-closer-look-at-delegation,委任力 (Delegation) を詳しく見る,委任力 (Delegation),https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation,取得済,1442,2026-12-02
+c3-13,7,project-planning-and-delegation,プロジェクト計画と委任力,委任力 (Delegation),https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/project-planning-and-delegation,取得済,1508,2026-12-02
+c3-13,8,a-closer-look-at-description,記述力 (Description) を詳しく見る,記述力 (Description),https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/a-closer-look-at-description,取得済,1261,2026-12-02
+c3-13,9,effective-prompting-techniques,効果的なプロンプティング技法,詳細解説2：効果的なプロンプト技法,https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/effective-prompting-techniques,取得済,1221,2026-12-02
+c3-13,10,a-closer-look-at-discernment,評価力 (Discernment) を詳しく見る,評価力 (Discernment),https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment,取得済,2090,2026-12-02
+c3-13,11,the-description-discernment-loop,記述・評価のループ,記述・評価のループ,https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/the-description-discernment-loop,取得済,1511,2026-12-02
+c3-13,12,a-closer-look-at-diligence,倫理的責任 (Diligence) を詳しく見る,倫理的責任 (Diligence),https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence,取得済,2242,2026-12-02
+c3-13,13,conclusion,まとめ,まとめとバッジ,https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/conclusion,取得済,1759,2026-12-02
+c3-13,14,additional-activities,追加アクティビティ,まとめとバッジ,https://academy.claude.com/ja/courses/ai-fluency-framework-foundations/additional-activities,取得済,3140,2026-12-02
+c3-14,1,intro-to-ai-capabilities-and-limitations,AIの能力と限界の概要,はじめに,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations,取得済,1116,2026-12-02
+c3-14,2,what-we-mean-by-ai,AIが意味すること,はじめに,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/what-we-mean-by-ai,取得済,1254,2026-12-02
+c3-14,3,how-ai-gets-its-character,AIが個性を獲得する仕組み,はじめに,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/how-ai-gets-its-character,取得済,1480,2026-12-02
+c3-14,4,next-token-prediction,次トークン予測,次トークン予測,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/next-token-prediction,取得済,1525,2026-12-02
+c3-14,5,try-it-out,試してみよう：次トークン予測,次トークン予測,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/try-it-out,薄い,214,2026-12-02
+c3-14,6,knowledge,知識,知識,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/knowledge,取得済,1828,2026-12-02
+c3-14,7,try-it-out-31vzkl2dgi907,試してみる：知識,知識,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/try-it-out-31vzkl2dgi907,薄い,197,2026-12-02
+c3-14,8,working-memory,ワーキングメモリ,作業記憶,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/working-memory,取得済,1826,2026-12-02
+c3-14,9,try-it-out-q7hdjm9twcbt,実際に試してみる：ワーキングメモリ,作業記憶,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/try-it-out-q7hdjm9twcbt,取得済,1465,2026-12-02
+c3-14,10,steerability,ステアラビリティ,操縦性,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/steerability,取得済,1781,2026-12-02
+c3-14,11,try-it-out-y02xgkpa6wa7,試してみよう：ステアラビリティ,操縦性,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/try-it-out-y02xgkpa6wa7,薄い,228,2026-12-02
+c3-14,12,when-properties-collide,特性が衝突するとき,すべてをまとめて、次のステップへ,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/when-properties-collide,取得済,1342,2026-12-02
+c3-14,13,next-steps,次のステップ,すべてをまとめて、次のステップへ,https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/next-steps,取得済,865,2026-12-02
