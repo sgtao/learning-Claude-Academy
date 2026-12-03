@@ -36,10 +36,10 @@ const STEP_LABEL = {
   'c3_ai-fluency': 'コース：AI に精通する', 'c4_api': 'コース：API で構築する',
 }
 
-/** ページの置き場所の最初の段（ステップ・分野のフォルダ）。courses/ の下は 2 段（courses/<分野>）。 */
+/** ページの置き場所の最初の段（ステップ・分野のフォルダ）。steps/ と courses/ の下は 2 段（steps/s<N>_<名前>、courses/<分野>）。 */
 export function stepDirOf(pageDir) {
   const parts = pageDir.split('/')
-  return parts[0] === 'courses' ? parts.slice(0, 2).join('/') : parts[0]
+  return (parts[0] === 'courses' || parts[0] === 'steps') ? parts.slice(0, 2).join('/') : parts[0]
 }
 
 /** ステップごとのサイドバー。/<step フォルダ>/ 以下のページで、そのステップのまとまりとページを出す。 */

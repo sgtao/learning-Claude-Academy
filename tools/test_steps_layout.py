@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""ステップのフォルダの配置の検査（v0-0-2 追補 R-1。標準ライブラリのみ）。
+
+決めていること（PLAN 10 節・PLAYBOOK「v0-0-2 追補」）:
+  - ステップは steps/s<N>_<名前>/ の下にある（0 入口・1 基礎・2 道具・3 職種・4 発展・9 追加）。
+    旧い step<N>_<名前>/ が 03_outputs/ の直下に残っていてはいけない。
+  - 台帳（ledger.csv）の page_dir は、すべて実在するフォルダを指す。
+  - ページ数は、台帳の数で数える（フォルダの数では数えない。node_modules などを含むため）。steps 73・courses 72。
+
+使い方:  python3 tools/test_steps_layout.py
+"""
+import csv, re, tempfile, unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LEDGER = ROOT / "ledger.csv"
+STEP_DIRS = ["s0_intro", "s1_basics", "s2_tools", "s3_roles", "s4_advanced", "s9_added"]
+OLD_STEP_RE = re.compile(r"^step\d+_")
+
+
+def read_rows(path=LEDGER):
+    with open(path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def layout_problems(root, rows):
+    """配置の不具合を文字列のリストで返す。空なら合格。root の下だけを見る（テストは一時フォルダでも使う）。"""
+    root = Path(root)
+    bad = []
+    for name in STEP_DIRS:
+        if not (root / "steps" / name).is_dir():
+            bad.append(f"steps/{name}/ が無い")
+    for p in root.iterdir() if root.is_dir() else []:
+        if p.is_dir() and OLD_STEP_RE.match(p.name):
+            bad.append(f"旧い場所に残っている: {p.name}/")
+    for r in rows:
+        d = r.get("page_dir", "")
+        if not d.startswith("steps/") and not d.startswith("courses/"):
+            bad.append(f"{r.get('id')}: page_dir が steps/ の下でない: {d}")
+        if not (root / d).is_dir():
+            bad.append(f"{r.get('id')}: page_dir のフォルダが無い: {d}")
+    return bad
+
+
+def count_pages(rows, prefix):
+    return sum(1 for r in rows if r.get("page_dir", "").startswith(prefix))
+
+
+class StepsLayoutTests(unittest.TestCase):
+    rows = read_rows()
+
+    def test_real_layout_has_no_problem(self):
+        self.assertEqual(layout_problems(ROOT, self.rows), [])
+
+    def test_step_pages_are_73_and_course_pages_72(self):
+        # 台帳の数（ステップ 73・コース 72）。フォルダの数ではない
+        self.assertEqual(count_pages(self.rows, "steps/"), 73)
+        self.assertEqual(count_pages(self.rows, "courses/"), 72)
+        self.assertEqual(len(self.rows), 145)
+
+    def test_old_path_in_ledger_fails(self):
+        """わざと旧い page_dir（step1_basics/…）を入れて、不合格になることを確かめる（空振りの検査にしないため）。"""
+        rows = [dict(r) for r in self.rows]
+        for r in rows:
+            if r["page_dir"].startswith("steps/s1_basics/"):
+                r["page_dir"] = r["page_dir"].replace("steps/s1_basics/", "step1_basics/", 1)
+                break
+        self.assertTrue(layout_problems(ROOT, rows), "旧い page_dir を見逃した")
+
+    def test_old_root_folder_fails(self):
+        """旧い step1_basics/ が 03_outputs/ の直下にあると不合格になる（一時フォルダで確かめる）。"""
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            for name in STEP_DIRS:
+                (root / "steps" / name).mkdir(parents=True)
+            (root / "step1_basics").mkdir()
+            problems = layout_problems(root, [])
+            self.assertTrue(any("旧い場所に残っている: step1_basics/" in p for p in problems), problems)
+
+    def test_missing_step_folder_fails(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            for name in STEP_DIRS[1:]:
+                (root / "steps" / name).mkdir(parents=True)
+            problems = layout_problems(root, [])
+            self.assertTrue(any("s0_intro" in p for p in problems), problems)
+
+
+if __name__ == "__main__":
+    unittest.main()

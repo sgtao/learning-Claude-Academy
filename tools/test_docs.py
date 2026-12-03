@@ -56,9 +56,13 @@ NAV_HEAD = re.compile(r"\A###### \[toTopPage\]\(([^)]*)\)\n###### \[toREADME\]\(
 
 def expected_nav(rel):
     parts = rel.parts
-    if len(parts) == 5 and parts[3] == ".work" and parts[4] == "working-log.md":
+    # v0-0-2 追補（R1）：ステップは steps/s<N>_<名前>/ の下。ステップ・まとまり・ページの 3 段。
+    if len(parts) == 6 and parts[0] == "steps" and parts[4] == ".work" and parts[5] == "working-log.md":
         return ("../../README.md", "../README.md")
-    if parts[0].startswith("step") and len(parts) in (2, 3, 4):     # step / まとまり / ページ（と、その中のファイル）
+    if parts[0] == "steps" and len(parts) in (3, 4, 5):     # ステップ / まとまり / ページ
+        if len(parts) == 3:
+            # R1 の間は steps/README.md がまだ無いので、ステップの戻り先は地図（ルートの README）。R3 で ../README.md に戻す。
+            return ("../../README.md", "./README.md")
         return ("../README.md", "./README.md")
     # v0-0-2：courses/<分野>/<NN_コース>/00_course-overview/（と、その中のファイル）。作業ログは .work/ の中
     if parts[0] == "courses" and len(parts) >= 3:

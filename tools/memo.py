@@ -2,7 +2,7 @@
 """解説メモを引くための参照ツール（読むだけ。何も書き換えない）。標準ライブラリのみ。Python 3.9 以上。
 
 構造は、いつも「ステップ／まとまり／ページ」の 3 段:
-  step1_basics/01_academy-courses-claude-101/07_working-with-skills/
+  steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/
 
 使い方（リポジトリのトップ 03_outputs/ から）:
   python3 tools/memo.py groups [STEP]            ステップごとの「まとまり」の一覧（STEP を省くと全ステップ）
@@ -13,10 +13,10 @@
                                                  （09 か 12 が無いページは README と 01_source を表示）
 
 指定のしかた:
-  STEP   1 / step1 / step1_basics / basics
+  STEP   1 / s1 / step1 / s1_basics / basics
   GROUP  01 / 01_academy-courses-claude-101 / claude-101（STEP の中、または STEP を省いて全体から探す）
   PAGE   台帳の ID（1-7）/ ページのフォルダ名（07_working-with-skills）/ slug（working-with-skills）/
-         step1_basics/01_academy-courses-claude-101/07_working-with-skills / 題名や名前の一部（1 件に決まるとき）
+         steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills / 題名や名前の一部（1 件に決まるとき）
          複数に当たるときは候補を出して終了コード 2 で止まる。
 
 表示の題名は「<ステップ名>_<まとまり名>_<解説メモの題名>」。
@@ -30,7 +30,7 @@ import common
 from common import has_memo, MEMO_FILES
 
 ROOT = common.ROOT
-STEP_RE = re.compile(r"^step\d+_")
+STEP_RE = re.compile(r"^s\d+_")                  # v0-0-2 追補（R1）：ステップは steps/s<N>_<名前>/
 SKIP = {"tools", "catalog", "__pycache__"}
 MEMO_REL = ".work/intermediate/09_input-memo.md"
 PROMPT_NAME = "12_LLM_prompts_as_guide.md"
@@ -60,12 +60,13 @@ def scan(root=ROOT):
     root = Path(root)
     ledger = _read_ledger(root)
     pages = []
-    for sd in _dirs(root):
+    steps_dir = root / "steps"
+    for sd in (_dirs(steps_dir) if steps_dir.is_dir() else []):
         if not STEP_RE.match(sd.name):
             continue
         for gd in _dirs(sd):
             for pd in _dirs(gd):
-                rel = f"{sd.name}/{gd.name}/{pd.name}"
+                rel = f"steps/{sd.name}/{gd.name}/{pd.name}"
                 row = ledger.get(rel, {})
                 pages.append({"step": sd.name, "group": gd.name, "name": pd.name, "rel": rel, "path": pd,
                               "memo": has_memo(pd), "id": row.get("id", ""), "status": row.get("status", ""),
@@ -177,8 +178,9 @@ def _pick(tiers, label, q, show):
 def resolve_step(pages, q):
     names = sorted({p["step"] for p in pages})
     ql = q.strip().lower()
+    num = re.fullmatch(r"(?:step|s)?(\d+)", ql)           # 1 / s1 / step1 は、ステップの番号
     tiers = [
-        [n for n in names if n.lower() == ql or n.split("_")[0].lower() == ql or (ql.isdigit() and n.startswith(f"step{int(ql)}_"))],
+        [n for n in names if n.lower() == ql or n.split("_")[0].lower() == ql or (num and n.startswith(f"s{int(num.group(1))}_"))],
         [n for n in names if ql in n.lower()],
     ]
     return _pick(tiers, "step", q, lambda x: x)
@@ -201,6 +203,8 @@ def _normalize_page_query(q):
         q = q[2:]
     q = q.replace("03_outputs/", "", 1) if q.startswith("03_outputs/") else q
     parts = [x for x in q.split("/") if x]
+    if len(parts) >= 4 and parts[0] == "steps" and STEP_RE.match(parts[1]):
+        return "/".join(parts[:4])          # steps/s<N>_<名前>/<まとまり>/<ページ>（README.md まで書いてあっても、ページに戻す）
     if len(parts) >= 3 and STEP_RE.match(parts[0]):
         return "/".join(parts[:3])          # README.md や 01_source.md まで書いてあっても、ページに戻す
     if len(parts) >= 4 and parts[0] == "courses":

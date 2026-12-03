@@ -337,7 +337,7 @@ class CoverTests(unittest.TestCase):
 class CheckerViewTests(unittest.TestCase):
     """check_docs には写しを渡す。冒頭リンクと「解説資料」の節の違いは許し、ほかの不具合は見逃さない。"""
 
-    PAGE = "step1_basics/01_academy-courses-claude-101/07_working-with-skills"
+    PAGE = "steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills"
 
     @classmethod
     def setUpClass(cls):

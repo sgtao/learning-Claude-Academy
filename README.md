@@ -9,8 +9,8 @@ Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy�
 | 知りたいこと | 開くもの |
 |---|---|
 | 全ページの一覧と、作成の状態 | [00_index.md](./00_index.md)（台帳から作る索引） |
-| 学ぶ順番（5 つのステップ） | 下の「フォルダの見方」と、各 `step*/README.md` |
-| あるページの解説 | `step*/<まとまり>/<ページ>/README.md`（そこから解説メモ・スライドへ） |
+| 学ぶ順番（5 つのステップ） | 下の「フォルダの見方」と、各 `steps/s*/README.md` |
+| あるページの解説 | `steps/s*/<まとまり>/<ページ>/README.md`（そこから解説メモ・スライドへ） |
 | ページの状態を直す・学習済みにする | [ledger.csv](./ledger.csv)（正本）と [tools/README.md](./tools/README.md) |
 
 ## フォルダの見方
@@ -23,17 +23,18 @@ Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy�
 ├── tools/                 台帳・索引・検査・参照のスクリプト（tools/README.md）
 ├── .work/                 構造を移したときのスクリプト（migrate-page-structure.sh。一度きり）
 ├── .vitepress/            ブラウザで読むための VitePress の設定（config.mjs）。index.md・package.json・.github/workflows/pages.yml とあわせて使う
-├── step0_intro/           ステップ 0：入口
-├── step1_basics/          ステップ 1：基礎（Claude 101 の 15 ページ）
-├── step2_tools/           ステップ 2：道具を整える
-├── step3_roles/           ステップ 3：職種で習熟（11 役割。未着手のためフォルダは作成時に増える）
-└── step4_advanced/        ステップ 4：発展（未着手のため、作成時に増える）
+└── steps/                 ステップ（学ぶ順。ステップごとに s<N>_<名前>/）
+    ├── s0_intro/          ステップ 0：入口
+    ├── s1_basics/         ステップ 1：基礎（Claude 101 の 15 ページ）
+    ├── s2_tools/          ステップ 2：道具を整える
+    ├── s3_roles/          ステップ 3：職種で習熟（11 役割。未着手のためフォルダは作成時に増える）
+    └── s4_advanced/       ステップ 4：発展（未着手のため、作成時に増える）
 ```
 
 ステップの中は、いつも同じ 3 段になっている。
 
 ```
-step1_basics/                          ← ステップ
+steps/s1_basics/                          ← ステップ
 └── 01_academy-courses-claude-101/     ← まとまり（関連するページ。README に一覧）
     └── 07_working-with-skills/        ← ページ（1 ページ分）
         ├── README.md                  表紙（タイトル、概要、AI の総括、各資料へのリンク、解説資料＝スライド HTML・原稿 MD へのリンク、最下段に状態 1 行と確認していないことの要約）

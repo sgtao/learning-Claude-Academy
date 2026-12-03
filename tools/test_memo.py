@@ -30,7 +30,7 @@ def memo_files(page, readme, tag="", intermediate=True):
 
 def make_tree(root):
     """見本の木（新構造）。alpha=完全／beta=09_input-memo が無い／gamma=解説メモが無い／.work=無視される。"""
-    g = root / "step1_basics" / "01_grpA"
+    g = root / "steps" / "s1_basics" / "01_grpA"
     # alpha: すべてそろっている
     memo_files(g / "07_alpha",
                "###### [toTopPage](./README.md)\n# 資料：アルファ題\n- `title`: アルファ題\n- `url`: https://example.com/alpha\n"
@@ -45,21 +45,21 @@ def make_tree(root):
     w(c / "00_originals/gamma.md", "---\ntitle: ガンマ題\nsource_url: \"https://example.com/gamma\"\nretrieved_at: 2026-11-24\n---\nORIGINAL-GAMMA\n")
     w(c / "00_originals/gamma.raw.txt", "RAW-GAMMA")
     # 別ステップに同じ slug（曖昧さの検査用）
-    memo_files(root / "step2_tools" / "01_grpB" / "01_alpha", "# 資料：別のアルファ\n- `title`: 別のアルファ\n\n-----\n", tag="ALPHA2")
+    memo_files(root / "steps" / "s2_tools" / "01_grpB" / "01_alpha", "# 資料：別のアルファ\n- `title`: 別のアルファ\n\n-----\n", tag="ALPHA2")
     # フロントマターが無いページ（重複ページなど）
-    w(root / "step2_tools/01_grpB/02_nofm/README.md", "# 2-2 plain page\nPAGE-README-NOFM")
+    w(root / "steps/s2_tools/01_grpB/02_nofm/README.md", "# 2-2 plain page\nPAGE-README-NOFM")
     # 無視される場所
-    w(root / "step9_added/01_added/01_x/.work/aborted/x_explained/README.md", "HIDDEN")
-    w(root / "step9_added/01_added/01_x/README.md", "PAGE-README-X")
-    w(root / "step9_added/01_added/.work/tmp/README.md", "HIDDEN2")           # まとまりの階層の隠しフォルダ
-    w(root / "step9_added/.cache/g/p/README.md", "HIDDEN3")                   # ステップの階層の隠しフォルダ
+    w(root / "steps/s9_added/01_added/01_x/.work/aborted/x_explained/README.md", "HIDDEN")
+    w(root / "steps/s9_added/01_added/01_x/README.md", "PAGE-README-X")
+    w(root / "steps/s9_added/01_added/.work/tmp/README.md", "HIDDEN2")           # まとまりの階層の隠しフォルダ
+    w(root / "steps/s9_added/.cache/g/p/README.md", "HIDDEN3")                   # ステップの階層の隠しフォルダ
     # ledger（ID と状態）
     w(root / "ledger.csv",
       "id,step,group,page_dir,slug,title,minutes,kind,fetch,url,status,memo,slides,learned_on,note\n"
-      "1-7,1,01_grpA,step1_basics/01_grpA/07_alpha,alpha,アルファ(台帳),15,k,A,u,完了,,,,\n"
-      "1-8,1,01_grpA,step1_basics/01_grpA/08_beta,beta,ベータ(台帳),15,k,A,u,完了,,,,\n"
-      "1-9,1,01_grpA,step1_basics/01_grpA/09_gamma,gamma,ガンマ(台帳),15,k,A,u,薄いページ,,,,\n"
-      "2-1,2,01_grpB,step2_tools/01_grpB/01_alpha,alpha,アルファ2(台帳),15,k,A,u,完了,,,,\n")
+      "1-7,1,01_grpA,steps/s1_basics/01_grpA/07_alpha,alpha,アルファ(台帳),15,k,A,u,完了,,,,\n"
+      "1-8,1,01_grpA,steps/s1_basics/01_grpA/08_beta,beta,ベータ(台帳),15,k,A,u,完了,,,,\n"
+      "1-9,1,01_grpA,steps/s1_basics/01_grpA/09_gamma,gamma,ガンマ(台帳),15,k,A,u,薄いページ,,,,\n"
+      "2-1,2,01_grpB,steps/s2_tools/01_grpB/01_alpha,alpha,アルファ2(台帳),15,k,A,u,完了,,,,\n")
 
 
 def run(root, *argv):
@@ -83,13 +83,13 @@ class FixtureTests(unittest.TestCase):
     def test_groups_all_steps(self):
         code, out, _ = run(self.root, "groups")
         self.assertEqual(code, 0)
-        for s in ("step1_basics", "step2_tools", "step9_added", "01_grpA", "01_grpB", "01_added"):
+        for s in ("s1_basics", "s2_tools", "s9_added", "01_grpA", "01_grpB", "01_added"):
             self.assertIn(s, out)
 
     def test_groups_shows_names_only(self):
         code, out, _ = run(self.root, "groups")
         self.assertEqual(out.split("\n")[:-1],
-                         ["step1_basics", "  01_grpA", "step2_tools", "  01_grpB", "step9_added", "  01_added"])
+                         ["s1_basics", "  01_grpA", "s2_tools", "  01_grpB", "s9_added", "  01_added"])
 
     def test_groups_one_step_only(self):
         code, out, _ = run(self.root, "groups", "1")
@@ -113,7 +113,7 @@ class FixtureTests(unittest.TestCase):
     def test_pages_all(self):
         code, out, _ = run(self.root, "pages", "-a")
         self.assertEqual(code, 0)
-        for s in ("# step1_basics / 01_grpA (3 pages)", "# step2_tools / 01_grpB", "# step9_added / 01_added",
+        for s in ("# s1_basics / 01_grpA (3 pages)", "# s2_tools / 01_grpB", "# s9_added / 01_added",
                   "07_alpha", "09_gamma", "01_alpha", "02_nofm", "01_x"):
             self.assertIn(s, out)
         self.assertNotIn("aborted", out)
@@ -126,7 +126,7 @@ class FixtureTests(unittest.TestCase):
         code, out, _ = run(self.root, "pages", "-a", "1")
         self.assertEqual(code, 0)
         self.assertIn("07_alpha", out)
-        self.assertNotIn("step2_tools", out)
+        self.assertNotIn("s2_tools", out)
 
     def test_pages_all_long_option_and_bad_args(self):
         self.assertEqual(run(self.root, "pages", "--all")[0], 0)
@@ -155,7 +155,7 @@ class FixtureTests(unittest.TestCase):
     def test_info_prints_frontmatter_and_title(self):
         code, out, _ = run(self.root, "info", "1-7")
         self.assertEqual(code, 0)
-        self.assertIn("step1_basics_01_grpA_アルファ題", out)
+        self.assertIn("s1_basics_01_grpA_アルファ題", out)
         self.assertIn("title: アルファ題", out)
         self.assertIn("url: https://example.com/alpha", out)
         self.assertIn("retrieved_at: 2026-11-15", out)
@@ -164,7 +164,7 @@ class FixtureTests(unittest.TestCase):
     def test_info_falls_back_to_originals_yaml_frontmatter(self):
         code, out, _ = run(self.root, "info", "1-9")
         self.assertEqual(code, 0)
-        self.assertIn("step1_basics_01_grpA_ガンマ題", out)
+        self.assertIn("s1_basics_01_grpA_ガンマ題", out)
         self.assertIn("source_url: https://example.com/gamma", out)
         self.assertNotIn("ORIGINAL-GAMMA", out)
 
@@ -179,7 +179,7 @@ class FixtureTests(unittest.TestCase):
         code, out, _ = run(self.root, "info", "1-7", "--json")
         self.assertEqual(code, 0)
         d = json.loads(out)
-        self.assertEqual(d["title"], "step1_basics_01_grpA_アルファ題")
+        self.assertEqual(d["title"], "s1_basics_01_grpA_アルファ題")
         self.assertEqual(d["frontmatter"]["url"], "https://example.com/alpha")
         self.assertEqual(d["id"], "1-7")
 
@@ -187,7 +187,7 @@ class FixtureTests(unittest.TestCase):
     def test_show_full_set(self):
         code, out, _ = run(self.root, "show", "1-7")
         self.assertEqual(code, 0)
-        self.assertTrue(out.startswith("# step1_basics_01_grpA_アルファ題"))
+        self.assertTrue(out.startswith("# s1_basics_01_grpA_アルファ題"))
         for s in ("EXPLAINED-README-ALPHA", "INPUTMEMO-ALPHA", "PROMPT-ALPHA"):
             self.assertIn(s, out)
         self.assertNotIn("SOURCE-ALPHA", out)              # 01_source は出さない
@@ -197,7 +197,7 @@ class FixtureTests(unittest.TestCase):
     def test_show_falls_back_when_out_missing(self):
         code, out, _ = run(self.root, "show", "1-8")
         self.assertEqual(code, 0)
-        self.assertTrue(out.startswith("# step1_basics_01_grpA_ベータ題"))
+        self.assertTrue(out.startswith("# s1_basics_01_grpA_ベータ題"))
         self.assertIn("EXPLAINED-README-BETA", out)
         self.assertIn("SOURCE-BETA", out)
         self.assertNotIn("PROMPT-BETA", out)               # 12 があっても、out が無ければ代替の形
@@ -219,7 +219,7 @@ class FixtureTests(unittest.TestCase):
 
     # --- ページの指定のしかた
     def test_resolve_by_id_dir_name_slug_and_path(self):
-        for q in ("1-7", "07_alpha", "step1_basics/01_grpA/07_alpha", "step1_basics/01_grpA/07_alpha/README.md",
+        for q in ("1-7", "07_alpha", "steps/s1_basics/01_grpA/07_alpha", "steps/s1_basics/01_grpA/07_alpha/README.md",
                   "08_beta"):
             code, out, err = run(self.root, "info", q)
             self.assertEqual(code, 0, (q, err))
@@ -233,8 +233,8 @@ class FixtureTests(unittest.TestCase):
         code, out, err = run(self.root, "show", "alpha")
         self.assertEqual(code, 2)
         self.assertEqual(out, "")
-        self.assertIn("step1_basics/01_grpA/07_alpha", err)
-        self.assertIn("step2_tools/01_grpB/01_alpha", err)
+        self.assertIn("steps/s1_basics/01_grpA/07_alpha", err)
+        self.assertIn("steps/s2_tools/01_grpB/01_alpha", err)
 
     def test_unknown_page_fails(self):
         code, out, err = run(self.root, "show", "9-99")

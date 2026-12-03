@@ -9,19 +9,19 @@ COLS = ["id", "step", "group", "page_dir", "slug", "title", "minutes", "kind", "
         "status", "memo", "slides", "learned_on", "note"]
 STATUSES = ["未着手", "取得済", "作成中", "完了", "薄いページ", "重複", "失敗", "要確認"]
 STEPS = {
-    "0": ("step0_intro", "入口"),
-    "1": ("step1_basics", "基礎（Claude 101）"),
-    "2": ("step2_tools", "道具を整える"),
-    "3": ("step3_roles", "職種で習熟"),
-    "4": ("step4_advanced", "発展"),
-    "9": ("step9_added", "追加（台帳の対象外で、URL を渡して作ったもの）"),
+    "0": ("steps/s0_intro", "入口"),
+    "1": ("steps/s1_basics", "基礎（Claude 101）"),
+    "2": ("steps/s2_tools", "道具を整える"),
+    "3": ("steps/s3_roles", "職種で習熟"),
+    "4": ("steps/s4_advanced", "発展"),
+    "9": ("steps/s9_added", "追加（台帳の対象外で、URL を渡して作ったもの）"),
     # v0-0-2：Academy 全コース（分野の 4 つ。フォルダは courses/ の下の 2 段目）
     "c1_getting-started": ("courses/c1_getting-started", "旅を始める"),
     "c2_products": ("courses/c2_products", "製品を学ぶ"),
     "c3_ai-fluency": ("courses/c3_ai-fluency", "AI に精通する"),
     "c4_api": ("courses/c4_api", "API で構築する"),
 }
-# ページの ID の形：1-1・3-01-02・9-add-072（step0〜9）と、c2-09（コースの ID。分野の番号 c1〜c4）・c2-09-01（フェーズ B のレッスンの ID）
+# ページの ID の形：1-1・3-01-02・9-add-072（ステップ 0〜9。置き場所は steps/s<N>_<名前>/）と、c2-09（コースの ID。分野の番号 c1〜c4）・c2-09-01（フェーズ B のレッスンの ID）
 ID_RE = r"^\| (?:\d+(?:-[^ |]+)*|c\d-\d\d(?:-\d\d)?) \|"
 
 

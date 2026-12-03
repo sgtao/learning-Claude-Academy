@@ -54,7 +54,7 @@ class SiteTests(unittest.TestCase):
         html = (self.out / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="/learning-Claude-Academy/', html)
 
-    PAGE = "step1_basics/01_academy-courses-claude-101/07_working-with-skills"
+    PAGE = "steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills"
 
     def test_slide_html_link_bypasses_the_router_and_manuscript_link_goes_to_github(self):
         """VitePress のルーターは .html へのリンクを自分のページとして処理し、同名の原稿 MD を出してしまう。
@@ -74,7 +74,7 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("状態と関連資料", html)
 
     def test_sidebar_lists_every_page(self):
-        sample = (self.out / "step3_roles/10_engineering/02_design-doc/README.html").read_text(encoding="utf-8")
+        sample = (self.out / "steps/s3_roles/10_engineering/02_design-doc/README.html").read_text(encoding="utf-8")
         for r in self.rows:
             if r["step"] == "3" and r["group"] == "10_engineering":
                 self.assertIn(f"/{r['page_dir']}/README", sample, r["id"])
@@ -84,7 +84,7 @@ class SiteTests(unittest.TestCase):
 class DevServerTests(unittest.TestCase):
     """dev サーバーでも、スライドの URL（.html）は、原稿 MD ではなくスライドの HTML を返す。"""
 
-    PAGE = "step1_basics/01_academy-courses-claude-101/07_working-with-skills"
+    PAGE = "steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills"
 
     def test_dev_server_serves_slide_html_not_the_manuscript(self):
         import socket, time, urllib.request

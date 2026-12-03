@@ -60,7 +60,7 @@ class IndexTests(unittest.TestCase):
 
     def test_new_page_adds_a_row_and_a_missing_step_section_is_added(self):
         rows = [dict(r) for r in self.rows]
-        extra = dict(rows[-1]); extra["id"] = "9-add-999"; extra["title"] = "追加ページ"; extra["page_dir"] = "step9_added/01_added/x"
+        extra = dict(rows[-1]); extra["id"] = "9-add-999"; extra["title"] = "追加ページ"; extra["page_dir"] = "steps/s9_added/01_added/x"
         new = b.update_index(self.text, rows + [extra])
         self.assertIn("| 9-add-999 |", new)
         self.assertEqual(new.count("| 9-add-999 |"), 1)

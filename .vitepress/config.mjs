@@ -17,7 +17,7 @@ const repo = process.env.GITHUB_REPOSITORY || 'sgtao/learning-Claude-Academy'
 const blob = `https://github.com/${repo}/blob/main`
 function rewriteLinks(md) {
   md.core.ruler.push('rewrite-non-page-links', state => {
-    const rel = state.env.relativePath // 例: step1_basics/.../README.md
+    const rel = state.env.relativePath // 例: steps/s1_basics/.../README.md
     if (!rel) return
     for (const t of state.tokens) {
       for (const c of t.children || []) {
@@ -37,12 +37,13 @@ function rewriteLinks(md) {
 /** ステップ・まとまり・ページの 3 段にある、スライドの HTML（docs/*-explained-slides.html）を探す。 */
 function slideHtmls() {
   const out = []
-  // ステップ（step*）と、コースの分野（courses/c*_*）の下で、ページの docs/ を見る
+  // ステップ（steps/s*）と、コースの分野（courses/c*_*）の下で、ページの docs/ を見る
   const tops = []
   for (const s of readdirSync(ROOT, { withFileTypes: true })) {
     if (!s.isDirectory()) continue
-    if (/^step\d+_/.test(s.name)) tops.push(s.name)
-    else if (s.name === 'courses') for (const c of readdirSync(join(ROOT, 'courses'), { withFileTypes: true })) if (c.isDirectory() && /^c\d_/.test(c.name)) tops.push(`courses/${c.name}`)
+    if (s.name === 'steps') {
+      for (const c of readdirSync(join(ROOT, 'steps'), { withFileTypes: true })) if (c.isDirectory() && /^s\d+_/.test(c.name)) tops.push(`steps/${c.name}`)
+    } else if (s.name === 'courses') for (const c of readdirSync(join(ROOT, 'courses'), { withFileTypes: true })) if (c.isDirectory() && /^c\d_/.test(c.name)) tops.push(`courses/${c.name}`)
   }
   for (const top of tops) {
     for (const g of readdirSync(join(ROOT, top), { withFileTypes: true })) {
@@ -65,7 +66,7 @@ const slideDevServer = {
   configureServer(server) {
     server.middlewares.use((req, res, next) => {
       const path = decodeURIComponent((req.url || '').split('?')[0])
-      if (!/^\/(step\d+_[^/]+|courses\/c\d_[^/]+)\/[^/]+\/[^/]+\/docs\/[^/]+-explained-slides\.html$/.test(path)) return next()
+      if (!/^\/(steps\/s\d+_[^/]+|courses\/c\d_[^/]+)\/[^/]+\/[^/]+\/docs\/[^/]+-explained-slides\.html$/.test(path)) return next()
       const file = resolve(ROOT, '.' + path)
       if (!file.startsWith(ROOT + sep) || !existsSync(file) || !statSync(file).isFile()) return next()
       res.setHeader('Content-Type', 'text/html; charset=utf-8')
