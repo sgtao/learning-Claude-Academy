@@ -35,7 +35,7 @@
 
 解説メモの検査（`check_docs.py`）は、ced-skills の `ced-craft-explanation-docs` のものを使う（`page_status.py` が最新の版を探し、ページのフォルダを `--out-dir <ページ>/.work/intermediate` つきで検査する）。
 check_docs は、冒頭を `./README.md` と決め打ちし、フォルダの外を指すリンクを不合格にする。このリポジトリは冒頭を `../README.md` にしているので、`page_status.py` は、ページのフォルダの複製の上で「冒頭リンクと表紙の『解説資料』の節」だけを check_docs の期待する形に戻して検査する（ほかの項目は本物のまま）。check_docs を手で直接かけると C-5 などで不合格になるので、`python3 tools/page_status.py <ページ>` を使う。
-新しいページは、scaffold.py が作る表紙の「## 本文」の行（`[01_source.md](./01_source.md)：入力 Markdown の複製…`）と、toTop の区切りが無い 01_source.md から始まる。`page_readme.py <ID>` が、その行を原本へのリンクだけ（`[原本（Claude Academy）](URL)`。URL は台帳の url）にし、01_source.md の本文に toTop の区切りを置く（assemble.py は README.md と 01_source.md を書き換えない）。冒頭や節が元に戻ったときも `page_readme.py <ID>` で直す。
+新しいページは、scaffold.py が作る表紙の「## 本文」の行（01_source.md へのリンクに「：入力 Markdown の複製…」が付いた形）と、toTop の区切りが無い 01_source.md から始まる。`page_readme.py <ID>` が、その行を原本へのリンクだけ（文言は「原本（Claude Academy）」か「原本（claude.ai）」、URL は台帳の url）にし、01_source.md の本文に toTop の区切りを置く（assemble.py は README.md と 01_source.md を書き換えない）。冒頭や節が元に戻ったときも `page_readme.py <ID>` で直す。
 
 ## URL を 1 つ追加する流れ
 ```bash
