@@ -6,10 +6,11 @@
     旧い step<N>_<名前>/ が 03_outputs/ の直下に残っていてはいけない。
   - 台帳（ledger.csv）の page_dir は、すべて実在するフォルダを指す。
   - ページ数は、台帳の数で数える（フォルダの数では数えない。node_modules などを含むため）。steps 73・courses 72。
+  - （R-2）作業ログ（.work/working-log.md）は、追跡中も手元にも 0 本。.work/intermediate/ は対象外。
 
 使い方:  python3 tools/test_steps_layout.py
 """
-import csv, re, tempfile, unittest
+import csv, re, subprocess, tempfile, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,6 +43,19 @@ def layout_problems(root, rows):
     return bad
 
 
+def working_logs(root):
+    """ステップ・コースのページの working-log.md（R-2 で無くす）。"""
+    root = Path(root)
+    return sorted(root.glob("steps/*/*/*/.work/working-log.md")) + sorted(root.glob("courses/*/*/*/.work/working-log.md"))
+
+
+def tracked_working_logs(root):
+    out = subprocess.run(["git", "-C", str(root), "ls-files"], capture_output=True, text=True)
+    if out.returncode != 0:
+        return None                                   # git が無い・リポジトリでない（テストはそのとき飛ばす）
+    return [f for f in out.stdout.split("\n") if f.endswith("/.work/working-log.md") or f == ".work/working-log.md"]
+
+
 def count_pages(rows, prefix):
     return sum(1 for r in rows if r.get("page_dir", "").startswith(prefix))
 
@@ -57,6 +71,21 @@ class StepsLayoutTests(unittest.TestCase):
         self.assertEqual(count_pages(self.rows, "steps/"), 73)
         self.assertEqual(count_pages(self.rows, "courses/"), 72)
         self.assertEqual(len(self.rows), 145)
+
+    def test_no_working_log_is_left(self):
+        """R-2：作業ログが 0 本（手元にも追跡中にも）。削除（git rm）の後に通る。"""
+        self.assertEqual([str(p.relative_to(ROOT)) for p in working_logs(ROOT)], [])
+        tracked = tracked_working_logs(ROOT)
+        if tracked is not None:
+            self.assertEqual(tracked, [], "追跡中の working-log.md がある")
+
+    def test_a_working_log_is_found_when_present(self):
+        """わざと作業ログを 1 本置いて、見つかることを確かめる（空振りの検査にしないため）。"""
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "steps/s1_basics/01_g/07_alpha/.work"
+            p.mkdir(parents=True)
+            (p / "working-log.md").write_text("# log", encoding="utf-8")
+            self.assertEqual(len(working_logs(td)), 1)
 
     def test_old_path_in_ledger_fails(self):
         """わざと旧い page_dir（step1_basics/…）を入れて、不合格になることを確かめる（空振りの検査にしないため）。"""

@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""ページの README.md と、作業ログ（.work/working-log.md）を作る・更新する。
+"""ページの README.md（表紙）を作る・更新する。作業ログ（working-log.md）は作らない（v0-0-2 追補 R2 で廃止）。
 
 ページのフォルダの形（解説メモがあるページ）:
   README.md        表紙（解説メモの入口。ced-craft-explanation-docs が作る）。冒頭のリンクを直し、末尾に
                    「解説資料」（スライドの HTML と原稿 MD へのリンク）を足す（このスクリプト）。「状態と関連資料」は置かない（作業ログを見る）
   解説メモ 5 本    冒頭は toTopPage＝../README.md（1 つ上のまとまりの README）、toREADME＝./README.md（README 自身も自分を指す）
-  .work/working-log.md   状態・検査の結果・確認していないこと・作業の経緯（検査の結果の節は、このスクリプトが更新する）
+  検査の結果     表紙には書かない。このスクリプトは実行したときに画面へ出す（台帳の状態が正）
 解説メモが無いページ（薄いページ・失敗・重複・取得済み）は、README.md をこのスクリプトの render が作る（ページ README）。
 
 使い方:
-  python3 tools/page_readme.py <ID>            解説メモがあるページ：作業ログの検査の結果と、表紙末尾の状態を更新する
+  python3 tools/page_readme.py <ID>            解説メモがあるページ：表紙末尾の「解説資料」を更新し、検査の結果を画面に出す
                                                解説メモが無いページ：README が無いときだけ作る（作り直すなら --force）
   python3 tools/page_readme.py --all           台帳の、解説メモがあるページすべて
 何度実行しても同じ結果になる（印のコメントの間だけを書き換える。手で書いた部分は触らない）。
@@ -18,12 +18,11 @@
 import os, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import (ROOT, read_ledger, today, has_memo, working_log, slide_mds, slide_htmls, MEMO_FILES, LOG_NAME,
+from common import (ROOT, read_ledger, today, has_memo, slide_mds, slide_htmls, MEMO_FILES,
                     NAV_RE, NAV_NEW, SLIDES_START, SLIDES_END, SEP_LINES, SLIDES_BLOCK_RE)
 from page_status import page_status
 
 STATUS_START, STATUS_END = "<!-- page-status:start -->", "<!-- page-status:end -->"
-CHECKS_START, CHECKS_END = "<!-- checks:start -->", "<!-- checks:end -->"
 SEP = "-----\n[toTop](#totoppage)"
 DEFAULT_UNVERIFIED = ["原本のリンク先の中身、画像・動画", "手順を実際に自分のアカウントで操作した結果",
                       "読み合わせは作成者（AI）が行ったもの（第三者の確認ではない）"]
@@ -84,15 +83,7 @@ def render(r, page, state="pending", reason=""):
     return t + "\n-----\n[toTop](#totoppage)\n"
 
 
-# ------------------------------------------------------------ 作業ログ
-
-def _replace_between(text, start, end, block):
-    """start〜end の印の間（印を含む）を block に置き換える。印が無ければ None。"""
-    i, j = text.find(start), text.find(end)
-    if i < 0 or j < i:
-        return None
-    return text[:i] + block + text[j + len(end):]
-
+# ------------------------------------------------------------ 検査の結果（画面に出すだけ）
 
 def marks_count(page):
     cnt = {"補足": 0, "推測": 0}
@@ -105,38 +96,16 @@ def marks_count(page):
     return cnt, conf
 
 
-def checks_block(st, cnt, conf):
-    return (f"{CHECKS_START}\n## 検査の結果（`tools/page_readme.py` が更新する。最新）\n"
-            f"- 確認日: {today()}\n"
-            f"- 解説メモ: `check_docs.py`（`--out-dir .work/intermediate`）で {st.get('memo') or '未実施'}\n"
-            f"- スライド: {st.get('slides') or '未実施'}\n"
-            f"- 数字の照合: 出典の無い数字 {len(st.get('numbers_missing') or [])} 件\n"
-            f"- リンク切れ: {st.get('links_broken')} 件\n"
-            f"- 印の件数: 解説メモの【補足】{cnt['補足']}・【推測】{cnt['推測']}、スライドの（要確認: {conf}\n"
-            f"{CHECKS_END}")
-
-
-def update_log(r, page, st):
-    """作業ログの「検査の結果」を更新する。ログが無ければ作る。手で書いた部分は触らない。"""
-    log = working_log(page)
-    cnt, conf = marks_count(page)
-    block = checks_block(st, cnt, conf)
-    if not log.exists():
-        log.parent.mkdir(parents=True, exist_ok=True)
-        text = (f"# 作業ログ：{r['id']} {r['title']}\n\n"
-                f"状態・検査の結果・確認していないこと・作業の経緯を書く。表紙（[../README.md](../README.md)）には要約だけを置く。\n\n"
-                f"{block}\n\n## 確認していないこと\n" + "".join(f"- {x}\n" for x in DEFAULT_UNVERIFIED) +
-                f"\n## 作業の経緯\n- {today()} 作成（`tools/page_readme.py`）\n")
-    else:
-        text = log.read_text(encoding="utf-8")
-        new = _replace_between(text, CHECKS_START, CHECKS_END, block)
-        if new is None:                               # 印が無いログ（移行したもの）：最初の「## 」の前に入れる
-            m = re.search(r"^## ", text, re.M)
-            at = m.start() if m else len(text)
-            new = text[:at] + block + "\n\n" + text[at:]
-        text = new
-    log.write_text(text, encoding="utf-8")
-    return text
+def checks_summary(st, cnt, conf):
+    """検査の結果の要約（画面に出す）。ファイルには書かない。"""
+    return "\n".join([
+        f"- 確認日: {today()}",
+        f"- 解説メモ: {st.get('memo') or '未実施'}",
+        f"- スライド: {st.get('slides') or '未実施'}",
+        f"- 数字の照合: 出典の無い数字 {len(st.get('numbers_missing') or [])} 件",
+        f"- リンク切れ: {st.get('links_broken')} 件",
+        f"- 印の件数: 解説メモの【補足】{cnt['補足']}・【推測】{cnt['推測']}、スライドの（要確認: {conf}",
+    ])
 
 
 def normalize_nav(page):
@@ -184,10 +153,10 @@ def apply_cover_sections(text, slides):
 
 
 def update_cover(r, page):
-    """解説メモがあるページ：作業ログと、表紙（README.md）の末尾の「解説資料」の節を更新する。"""
+    """解説メモがあるページ：表紙（README.md）の末尾の「解説資料」の節と、5 本の冒頭リンクを更新する。
+    作業ログは作らない。検査の結果は返すだけ（表示は main が行う）。"""
     page = Path(page)
     st = page_status(page)
-    log_text = update_log(r, page, st)
     normalize_nav(page)                                # 5 本の冒頭リンク
     f = page / "README.md"
     new = apply_cover_sections(f.read_text(encoding="utf-8"), slides_block(page))
@@ -206,15 +175,17 @@ def main():
             page = ROOT / r["page_dir"]
             if page.is_dir() and has_memo(page):
                 update_cover(r, page); n += 1
-        print(f"{n} ページの作業ログと表紙の状態を更新しました")
+        print(f"{n} ページの表紙（解説資料の節と冒頭リンク）を更新しました")
         return
     hit = [x for x in rows if x["id"] == a[0]]
     if not hit:
         print("その ID は台帳にありません"); sys.exit(2)
     r = hit[0]; page = ROOT / r["page_dir"]
     if has_memo(page):
-        update_cover(r, page)
-        print(f"{page / 'README.md'} の状態と {working_log(page)} を更新しました")
+        st = update_cover(r, page)
+        cnt, conf = marks_count(page)
+        print(f"{page / 'README.md'} の「解説資料」を更新しました。検査の結果（ファイルには書かない）:")
+        print(checks_summary(st, cnt, conf))
         return
     if (page / "README.md").exists() and "--force" not in a:
         print("解説メモが無いページ。README.md が既にあります（作り直すなら --force）"); sys.exit(0)

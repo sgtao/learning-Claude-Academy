@@ -80,7 +80,7 @@ steps/s<N>_<名前>/                  ステップ（0 入口 ／ 1 基礎 ／ 2
         ├── 11_question_and_answer.md    FAQ
         ├── 12_LLM_prompts_as_guide.md   LLM 用プロンプト
         ├── docs/                        スライド（MD・HTML）
-        └── .work/                       作業用（git で追跡するのは working-log.md だけ）
+        └── .work/                       中間ファイル（git では追跡しない）
 ```
 
 ### コースのフォルダ構成

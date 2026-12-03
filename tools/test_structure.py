@@ -208,9 +208,6 @@ class CoverTests(unittest.TestCase):
     def cover(self):
         return (self.page / "README.md").read_text(encoding="utf-8")
 
-    def log(self):
-        return (self.page / ".work/working-log.md").read_text(encoding="utf-8")
-
     def test_cover_has_no_status_section(self):
         """「状態と関連資料」は表紙に置かない（作業ログを見る）。残りの本文は変えない。"""
         page_readme.update_cover(self.row, self.page)
@@ -303,30 +300,22 @@ class CoverTests(unittest.TestCase):
 
     def test_idempotent(self):
         page_readme.update_cover(self.row, self.page)
-        a, b = self.cover(), self.log()
+        a = self.cover()
         page_readme.update_cover(self.row, self.page)
-        self.assertEqual((self.cover(), self.log()), (a, b))
+        self.assertEqual(self.cover(), a)
         self.assertEqual(self.cover().count("page-status"), 0)
-        self.assertEqual(self.log().count("checks:start"), 1)
 
-    def test_log_created_with_checks_and_manual_text_survives_update(self):
+    def test_update_writes_no_working_log(self):
+        """v0-0-2 追補 R2：作業ログは作らない（検査の結果は表紙にも作業ログにも書かない）。"""
         page_readme.update_cover(self.row, self.page)
-        self.assertIn("12 PASS", self.log())
-        self.assertIn("【補足】1・【推測】1", self.log())
-        w(self.page / ".work/working-log.md", self.log() + "\n- 手書きの経緯: 2 回目の読み合わせで直した\n")
-        page_readme.page_status = lambda p: {**self.FAKE, "memo": "11 PASS／1 FAIL"}
-        page_readme.update_cover(self.row, self.page)
-        self.assertIn("手書きの経緯", self.log())
-        self.assertIn("11 PASS／1 FAIL", self.log())
-        self.assertNotIn("12 PASS", self.log())
-        self.assertNotIn("11 PASS", self.cover())                                       # 表紙には状態を書かない（作業ログが正）
+        self.assertFalse((self.page / ".work/working-log.md").exists())
+        self.assertNotIn("12 PASS", self.cover())
 
-    def test_migrated_log_gets_checks_block_before_first_section(self):
-        w(self.page / ".work/working-log.md", "# 1-7 アルファ\n- 元ページ: u\n\n## 成果物\n| x |\n\n## 確認していないこと\n- 動画の中身（字幕なし）\n- 画像\n")
-        page_readme.update_cover(self.row, self.page)
-        t = self.log()
-        self.assertLess(t.index("checks:start"), t.index("## 成果物"))
-        self.assertNotIn("確認していないこと（要約）", self.cover())                       # 表紙には要約を書かない（作業ログが正）
+    def test_checks_summary_is_for_the_screen_and_has_the_results(self):
+        s = page_readme.checks_summary(dict(self.FAKE), {"補足": 1, "推測": 1}, 0)
+        self.assertIn("12 PASS", s)
+        self.assertIn("【補足】1・【推測】1", s)
+        self.assertIn("リンク切れ: 0 件", s)
 
     def test_cover_without_trailing_separator_is_refused(self):
         w(self.page / "README.md", "# 解説メモの表紙ではない\n本文\n")
@@ -407,7 +396,6 @@ class RealToolsTests(unittest.TestCase):
             if r["status"] == "完了":
                 for n in ("README.md", "01_source.md", "02_explanation_memo.md", "11_question_and_answer.md", "12_LLM_prompts_as_guide.md"):
                     self.assertTrue((page / n).is_file(), f"{r['id']}: {n} が無い")
-                self.assertTrue((page / ".work/working-log.md").is_file(), f"{r['id']}: 作業ログが無い")
                 self.assertTrue(list((page / "docs").glob("*-explained-slides.html")), f"{r['id']}: docs/ にスライドが無い")
 
 

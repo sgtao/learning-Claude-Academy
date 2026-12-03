@@ -46,9 +46,7 @@ steps/s1_basics/                          ← ステップ
         ├── docs/
         │   ├── working-with-skills-explained-slides.html   解説スライド
         │   └── working-with-skills-explained-slides.md     スライドの原稿（これを直して HTML を作り直す）
-        └── .work/                     作業用（読む人は開かなくてよい）
-            ├── working-log.md         状態、検査の結果、確認していないこと、作業の経緯（git で追跡する）
-            └── intermediate/          スキルで作成した中間ファイル（git では追跡しない）
+        └── .work/                     中間ファイル（スキルの作業用。git では追跡しない）
 ```
 
 解説メモ 5 本の冒頭リンクは統一：`toTopPage` は 1 つ上（まとまり）の `../README.md`、`toREADME` は同じフォルダの `./README.md`（README 自身も自分を指す）。
@@ -72,7 +70,6 @@ python3 tools/test_site.py
 
 - コマンドは 1 行ずつ貼り付ける（行末の `# …` を付けて実行しない。zsh は `#` 以降を引数にして、`npm run docs:dev # …` だと表示されないことがある）。
 - 出るもの：ステップ・まとまり・ページの README と解説メモ・FAQ・LLM 用プロンプト・原本、スライド（HTML）、`tools/README.md`。出ないもの：`.work/` の中間ファイル、スライドの原稿 MD、`catalog/`。
-- 表紙の「詳細・経緯・検査の記録」（`.work/working-log.md`）のリンクは、GitHub 上のファイルを開く（`.work/` は VitePress のページにならないため）。
 - 表紙の「解説スライド」は新しいタブでスライド（HTML）を開く。「スライド原稿」（`docs/*-slides.md`）は、サイトには出さないので、GitHub 上のファイルを開く（VitePress は `.html` へのリンクを自分のページとして処理し、同名の原稿 MD を出してしまうため、リンクの描画で振り分けている）。
 - ページを足したら、台帳を更新（`tools/ledger.py refresh`）すれば、サイドバーに出る。設定は `.vitepress/config.mjs`。
 
@@ -90,6 +87,6 @@ gh api -X POST repos/<ユーザー名>/<リポジトリ名>/pages -f build_type=
 `未着手`／`取得済`／`作成中`／`完了`（解説メモ 12 PASS・スライド lint 0・数字とリンクの検査が通った）／`薄いページ`（本文が 300 字未満で作らない）／`重複`（同じページが別の場所にある）／`失敗`（取得できない）／`要確認`（検査が通らない）
 
 ## 読むときの注意
-- 各ページの検査の結果・経緯・確認していないことは `.work/working-log.md`（表紙には書かない）。**今の結果は台帳（`ledger.csv`・`00_index.md`）が正**（作業ログの旧 README の記述は、移行前の記録）。
+- 各ページの検査の結果は台帳（`ledger.csv`・`00_index.md`）が正。作業ログ（`.work/working-log.md`）は v0-0-2 追補 R2 で廃止した。経緯は親リポジトリの `02_conversations/` と `DECISIONS.md`。
 - 内容は 2026-11-15〜11-24 に取得した時点のもの。所要時間・プラン条件は、使う前に公式ページで確かめる。
 - 旧リポジトリ（`01_sources/11_ref-effective-Claude-Learning/`）から写したページは、2026-11-24 に今の形（ced-skills 0.0.3）にそろえた。

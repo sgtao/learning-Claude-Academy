@@ -26,10 +26,9 @@ ID_RE = r"^\| (?:\d+(?:-[^ |]+)*|c\d-\d\d(?:-\d\d)?) \|"
 
 
 # ---- ページのフォルダの形（新構造）----
-#   <ページ>/README.md（表紙）・00_originals/・解説メモ 5 本（直下）・docs/（スライド）・.work/（working-log.md と intermediate/）
+#   <ページ>/README.md（表紙）・00_originals/・解説メモ 5 本（直下）・docs/（スライド）・.work/（intermediate/ のみ。作業ログは v0-0-2 追補 R2 で廃止）
 MEMO_FILES = ["README.md", "01_source.md", "02_explanation_memo.md", "11_question_and_answer.md", "12_LLM_prompts_as_guide.md"]
 WORK = ".work"
-LOG_NAME = "working-log.md"
 INTERMEDIATE = ".work/intermediate"
 DOCS = "docs"
 
@@ -80,10 +79,6 @@ def has_memo(page):
 
 def intermediate_dir(page):
     return Path(page) / INTERMEDIATE
-
-
-def working_log(page):
-    return Path(page) / WORK / LOG_NAME
 
 
 def slide_mds(page):

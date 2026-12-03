@@ -9,7 +9,6 @@ import { ROOT, buildNav, buildSidebar } from './ledger.mjs'
 const base = process.env.VITEPRESS_BASE || '/'
 
 // 表紙のリンクのうち、VitePress のページにならないものを、描画のときに書き換える（Markdown のリンクは変えない）。
-//  - 作業ログ（.work/working-log.md）：ドット始まりのフォルダにあり、ページにならない → GitHub 上のファイルを開く
 //  - スライドの原稿（docs/*-explained-slides.md）：サイトには出さない → GitHub 上のファイルを開く
 //  - スライドの HTML（docs/*-explained-slides.html）：VitePress のルーターは、.html へのリンクを自分のページとして処理し、
 //    同名の原稿 MD をページとして出してしまう。target 属性があるリンクにはルーターが介入しないので、新しいタブで HTML を直接開く
@@ -23,7 +22,7 @@ function rewriteLinks(md) {
       for (const c of t.children || []) {
         if (c.type !== 'link_open') continue
         const href = c.attrGet('href') || ''
-        if (/(^|\/)\.work\/working-log\.md$/.test(href) || /-explained-slides\.md$/.test(href)) {
+        if (/-explained-slides\.md$/.test(href)) {
           c.attrSet('href', `${blob}/${posix.normalize(posix.join(posix.dirname(rel), href))}`)
           c.attrSet('target', '_blank'); c.attrSet('rel', 'noopener')
         } else if (/-explained-slides\.html$/.test(href)) {
