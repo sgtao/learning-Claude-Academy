@@ -33,7 +33,7 @@ Claude の Marketing プラグイン、コネクタ、作業フォルダを使�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/campaign-brief)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/campaign-brief)
 
 -----
 [toTop](#totoppage)

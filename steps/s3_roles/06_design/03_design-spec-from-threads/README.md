@@ -32,7 +32,7 @@ Claude Coworkを使い、散らばったデザインの議論（エクスポー�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/design-spec-from-threads)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/design-spec-from-threads)
 
 -----
 [toTop](#totoppage)

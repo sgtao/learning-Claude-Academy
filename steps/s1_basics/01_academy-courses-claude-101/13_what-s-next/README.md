@@ -32,7 +32,7 @@ Claude 101 の修了を祝い、学んだ内容を太字の見出し 7 つ（Cla
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/what-s-next)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/what-s-next)
 
 -----
 [toTop](#totoppage)

@@ -32,7 +32,7 @@ Claude Academy のエンジニアリングの役割ページを、Chrome で読�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（claude.ai）](https://claude.ai/learning/roles/engineering)：入力 Markdown の複製（本文は変更していません）
+- [原本（claude.ai）](https://claude.ai/learning/roles/engineering)
 
 -----
 [toTop](#totoppage)

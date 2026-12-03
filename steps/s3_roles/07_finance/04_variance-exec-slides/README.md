@@ -32,7 +32,7 @@ Cowork を使い、月次の差異分析ワークブックから経営層向け�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/variance-exec-slides)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/variance-exec-slides)
 
 -----
 [toTop](#totoppage)

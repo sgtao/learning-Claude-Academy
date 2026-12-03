@@ -31,7 +31,7 @@ Claude Code で skill を設定する方法と、マルチファイルの skill 
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/tutorials/configuration-and-multi-file-skills)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/tutorials/configuration-and-multi-file-skills)
 
 -----
 [toTop](#totoppage)

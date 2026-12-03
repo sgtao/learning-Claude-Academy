@@ -40,7 +40,7 @@ Claude の学習ページ（claude.ai/learning）の入口を起こした資料�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（claude.ai）](https://claude.ai/learning)：入力 Markdown の複製（本文は変更していません）
+- [原本（claude.ai）](https://claude.ai/learning)
 
 -----
 [toTop](#totoppage)

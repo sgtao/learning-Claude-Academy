@@ -32,7 +32,7 @@ Claudeを使い始める最初の日に知っておくことを紹介するチ�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/tutorials/getting-started-with-claude)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/tutorials/getting-started-with-claude)
 
 -----
 [toTop](#totoppage)

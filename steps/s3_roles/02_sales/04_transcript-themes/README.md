@@ -33,7 +33,7 @@ Salesプラグインの /call-summary を出発点に、通話のトランスク
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/transcript-themes)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/transcript-themes)
 
 -----
 [toTop](#totoppage)

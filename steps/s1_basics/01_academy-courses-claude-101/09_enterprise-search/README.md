@@ -32,7 +32,7 @@ Claude 101 のレッスン 9。Enterprise Search は、サイドバーに「{組
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/enterprise-search)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/enterprise-search)
 
 -----
 [toTop](#totoppage)

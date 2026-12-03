@@ -32,7 +32,7 @@ Claude Cowork でユーザーインタビューの文字起こしを統合し、
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/uxr-synthesis)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/uxr-synthesis)
 
 -----
 [toTop](#totoppage)

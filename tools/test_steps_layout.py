@@ -204,5 +204,47 @@ class SourceLabelTests(unittest.TestCase):
             self.assertEqual(source_label_problems(td, [{"page_dir": "p"}]), [])
 
 
+BODY_SEC_RE = re.compile(r"^## 本文\n- (.*)$", re.M)
+BODY_LINE_OK = re.compile(r"^\[原本（(?:Claude Academy|claude\.ai)）\]\(https://[^)\s]+\)(?:（[^）]*）)?$")
+
+
+def body_line_problems(root, rows):
+    """表紙「## 本文」の行は、原本へのリンクだけ（「：入力 Markdown の複製（本文は変更していません）」は付けない）。
+    リンクの後ろに付けてよいのは、全角の括弧の補足だけ。"""
+    problems = []
+    for r in rows:
+        readme = Path(root) / r["page_dir"] / "README.md"
+        if not readme.exists():
+            continue
+        m = BODY_SEC_RE.search(readme.read_text(encoding="utf-8"))
+        if m and not BODY_LINE_OK.match(m.group(1)):
+            problems.append(f"{r['page_dir']}: 「## 本文」の行がリンクだけでない: {m.group(1)[:60]}")
+    return problems
+
+
+class BodyLineTests(unittest.TestCase):
+    def test_real_pages_body_line_is_only_the_link(self):
+        self.assertEqual(body_line_problems(ROOT, read_rows()), [])
+
+    def test_suffix_fails_and_link_only_passes(self):
+        with tempfile.TemporaryDirectory() as td:
+            d = Path(td) / "p"
+            d.mkdir()
+            link = "[原本（Claude Academy）](https://academy.claude.com/ja/courses/x)"
+            for text, n in ((link + "：入力 Markdown の複製（本文は変更していません）", 1), (link + "：入力 Markdown の複製", 1),
+                            (link, 0), (link + "（レッスンごとのリンクは上の一覧）", 0), ("[01_source.md](./01_source.md)", 1)):
+                (d / "README.md").write_text(f"## 本文\n- {text}\n\n-----\n", encoding="utf-8")
+                self.assertEqual(len(body_line_problems(td, [{"page_dir": "p"}])), n, text)
+
+    def test_checker_view_still_finds_the_link_in_both_forms(self):
+        """check_docs（C-11）は「## 本文」に ./01_source.md へのリンクを求める。検査の写しで、そこだけリンク先を戻す。"""
+        from common import checker_view_text
+        link = "[原本（claude.ai）](https://claude.ai/learning)"
+        for tail in ("", "：入力 Markdown の複製（本文は変更していません）", "（レッスンごとのリンクは上の一覧）"):
+            t = checker_view_text(f"## 本文\n- {link}{tail}\n\n## 解説メモ\n- [原本（claude.ai）](https://claude.ai/x)\n")
+            self.assertIn("## 本文\n- [01_source.md](./01_source.md)", t, tail)
+            self.assertIn("[原本（claude.ai）](https://claude.ai/x)", t)       # 「## 本文」以外のリンクは変えない
+
+
 if __name__ == "__main__":
     unittest.main()

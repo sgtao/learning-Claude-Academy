@@ -33,7 +33,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
 - 同じ題名のチュートリアル（ステップ 9 の 9-add-073。URL は別）が別にあります。
 
 -----

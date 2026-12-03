@@ -47,7 +47,7 @@ pK–12 の教育者に AI 活用力を教える人（トレーナー）のた�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer)
 
 -----
 [toTop](#totoppage)

@@ -31,7 +31,7 @@ AI 活用力（AI Fluency）のフレームワーク（委任力・記述力・�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
 
 -----
 [toTop](#totoppage)

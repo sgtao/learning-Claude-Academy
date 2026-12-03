@@ -47,7 +47,7 @@ AI 技術を学ぶだけでなく、AI との有意義な協働を発展させ�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
 
 -----
 [toTop](#totoppage)

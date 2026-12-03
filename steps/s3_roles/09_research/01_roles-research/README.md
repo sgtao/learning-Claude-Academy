@@ -32,7 +32,7 @@ Claude Academy の「研究」の役割ページを Chrome で読み、テキス
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（claude.ai）](https://claude.ai/learning/roles/research)：入力 Markdown の複製（本文は変更していません）
+- [原本（claude.ai）](https://claude.ai/learning/roles/research)
 
 -----
 [toTop](#totoppage)

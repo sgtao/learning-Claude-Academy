@@ -40,7 +40,7 @@ Claude API でツールを使うエージェントを作る人向けに、ツー
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
 
 -----
 [toTop](#totoppage)

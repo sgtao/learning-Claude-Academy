@@ -32,7 +32,7 @@ Claude 101 のレッスン 1 の本文。Claude は単なるチャットボッ�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/what-is-claude)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/what-is-claude)
 
 -----
 [toTop](#totoppage)

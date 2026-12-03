@@ -32,7 +32,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/create-new-hire-onboarding-guides)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/create-new-hire-onboarding-guides)
 
 -----
 [toTop](#totoppage)

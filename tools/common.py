@@ -42,8 +42,8 @@ SLIDES_START, SLIDES_END = "<!-- slides:start -->", "<!-- slides:end -->"
 SEP_LINES = "-----\n[toTop](#totoppage)\n"
 # 2026-12-02 決定：原本（01_source.md）は公開せず、表紙の「本文」は参照 URL を指す。
 # check_docs の C-11 は「## 本文」に ./01_source.md へのリンクを求めるため、検査の写しだけリンク先を戻す（実物は変えない）
-SOURCE_LINK_RE = re.compile(r"\[原本（(?:Claude Academy|claude\.ai)）\]\([^)]*\)：入力 Markdown の複製")
-SOURCE_LINK_CHECKER = "[01_source.md](./01_source.md)：入力 Markdown の複製"
+SOURCE_LINK_RE = re.compile(r"(?<=## 本文\n- )\[原本（(?:Claude Academy|claude\.ai)）\]\([^)]*\)(?:：入力 Markdown の複製)?")   # 「## 本文」の行のリンクだけ
+SOURCE_LINK_CHECKER = "[01_source.md](./01_source.md)"
 # 解説資料の節。後ろの区切りは、あってもなくてもよい（版によって違うため）
 SLIDES_BLOCK_RE = re.compile(re.escape(SLIDES_START) + r".*?" + re.escape(SLIDES_END) + r"\n(?:\n?" + re.escape(SEP_LINES) + r")?", re.S)
 

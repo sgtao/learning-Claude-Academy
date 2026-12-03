@@ -32,7 +32,7 @@ Claudeのリサーチ機能の解説です。リサーチ機能は、Claudeが�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/research-mode-for-deep-dives)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/research-mode-for-deep-dives)
 
 -----
 [toTop](#totoppage)

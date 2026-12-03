@@ -36,7 +36,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit)
 
 -----
 [toTop](#totoppage)

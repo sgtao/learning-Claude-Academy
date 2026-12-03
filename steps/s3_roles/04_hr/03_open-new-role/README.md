@@ -32,7 +32,7 @@ Claude Coworkで新しい採用ポジションを開くときの進め方を紹�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/open-new-role)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/open-new-role)
 
 -----
 [toTop](#totoppage)
