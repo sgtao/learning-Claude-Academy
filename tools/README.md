@@ -13,12 +13,13 @@
 | `check_links.py [フォルダ]` | Markdown の相対リンク切れ | 毎回の最後 |
 | `page_status.py <ページ>` | 1 ページ分の検査結果（JSON） | 調べたいとき |
 | `add_page.py <URL>` | 日本語版の URL 1 つを、取得・薄い判定・台帳への追加まで行う（止まる条件は 4 通り） | 台帳に無い新しいページを足すとき |
-| `page_readme.py <ID>` / `--all` | 解説メモがあるページ：解説メモ 5 本の冒頭リンクをそろえ（`toTopPage`＝`../README.md`、`toREADME`＝`./README.md`）、表紙の最後に「解説資料」（スライド HTML・原稿 MD へのリンク）を足し（「状態と関連資料」は置かない）。検査の結果は画面に出す（ファイルには書かない。何度でも同じ結果）。解説メモが無いページ：README が無いときだけ作る（`--force` で作り直す） | ページを作ったあと |
-| `source_nav.py` | 各ページの `01_source.md` の複製の本文に、toTop の区切り（`-----`／`[toTop](#totoppage)`）を置く。コードブロックの外の「## 」の見出しの直前と、ファイルの末尾だけ（「###」以下とコードの中には置かない。冒頭は変えない）。引数なしは過不足の確認、`--apply [--backup DIR]` で置く、`--strip` で取り除く。何度動かしても同じ。取り除くと元の本文に戻る | 解説メモ（assemble.py）を作り直したあと |
+| `page_readme.py <ID>` / `--all` | 解説メモがあるページ：「## 本文」の行を原本へのリンクだけにし、01_source.md に toTop の区切りを置き、解説メモ 5 本の冒頭リンクをそろえ（`toTopPage`＝`../README.md`、`toREADME`＝`./README.md`）、表紙の最後に「解説資料」（スライド HTML・原稿 MD へのリンク）を足し（「状態と関連資料」は置かない）。検査の結果は画面に出す（ファイルには書かない。何度でも同じ結果）。解説メモが無いページ：README が無いときだけ作る（`--force` で作り直す） | ページを作ったあと |
+| `source_nav.py` | 各ページの `01_source.md` の複製の本文に、toTop の区切り（`-----`／`[toTop](#totoppage)`）を置く。コードブロックの外の「## 」の見出しの直前と、ファイルの末尾だけ（「###」以下とコードの中には置かない。冒頭は変えない）。引数なしは過不足の確認、`--apply [--backup DIR]` で置く、`--strip` で取り除く。何度動かしても同じ。取り除くと元の本文に戻る | `page_readme.py` が呼ぶ。単独でも使える |
 | `catalog.py [--due]` | 公開のサイトマップを取り、台帳の対象の消えた件数と、対象外の件数を報告（`catalog/` に記録）。`--due` は 30 日経過の判定 | 30 日ごと |
 | `upgrade_explained.py <ページのフォルダ>` | 旧版のスキルで作った解説メモの形を、今の版にそろえる（本文は変えない） | 旧版のページを直すとき |
 | `test_structure.py` | 構造の移行スクリプト（記録として残す）と、表紙の更新の検査（見本の木と実物の木）。作業ログは作らない | 移行スクリプトや `page_readme.py` を直したとき |
 | `test_source_nav.py` | `source_nav.py` の検査。区切りの位置、コードの中に置かないこと、取り除いて元に戻ること、何度でも同じこと、壊した入力で不合格になること。実物 138 本に区切りがそろっていること、check_docs（本文のハッシュ）が 12 PASS のままであること | 検査を直したあと |
+| `test_regen.py` | 新しいページ（scaffold.py の出力の形）を `page_readme.py` が、このリポジトリの形（「## 本文」の行は原本へのリンクだけ、01_source.md に toTop の区切り）にすること。何度でも同じで、すでに直したページは変えないこと | `page_readme.py` を直したあと |
 | `memo.py groups [STEP]` | ステップごとの「まとまり」の名前だけの一覧 | 何があるか見たいとき |
 | `memo.py pages [STEP] GROUP` / `pages -a [STEP]` | まとまりの中のページ（解説メモ）の一覧。`-a` は全ページ（STEP を付けるとそのステップだけ） | 読むページを探すとき |
 | `memo.py info PAGE [--json]` | 表紙 `README.md` のフロントマター（題名・URL・取得日など。無いページは原本の frontmatter） | ページの素性を確かめるとき |
@@ -34,15 +35,13 @@
 
 解説メモの検査（`check_docs.py`）は、ced-skills の `ced-craft-explanation-docs` のものを使う（`page_status.py` が最新の版を探し、ページのフォルダを `--out-dir <ページ>/.work/intermediate` つきで検査する）。
 check_docs は、冒頭を `./README.md` と決め打ちし、フォルダの外を指すリンクを不合格にする。このリポジトリは冒頭を `../README.md` にしているので、`page_status.py` は、ページのフォルダの複製の上で「冒頭リンクと表紙の『解説資料』の節」だけを check_docs の期待する形に戻して検査する（ほかの項目は本物のまま）。check_docs を手で直接かけると C-5 などで不合格になるので、`python3 tools/page_status.py <ページ>` を使う。
-再生成（assemble.py）で冒頭や節が元に戻ったら、`page_readme.py <ID>` で直す。`01_source.md` の toTop の区切りも消えるので、`python3 tools/source_nav.py --apply` で置き直す（check_docs は、検査の写しで区切りを取り除いてから本文のハッシュを照合するため、置いたままで合格する）。
+新しいページは、scaffold.py が作る表紙の「## 本文」の行（`[01_source.md](./01_source.md)：入力 Markdown の複製…`）と、toTop の区切りが無い 01_source.md から始まる。`page_readme.py <ID>` が、その行を原本へのリンクだけ（`[原本（Claude Academy）](URL)`。URL は台帳の url）にし、01_source.md の本文に toTop の区切りを置く（assemble.py は README.md と 01_source.md を書き換えない）。冒頭や節が元に戻ったときも `page_readme.py <ID>` で直す。
 
 ## URL を 1 つ追加する流れ
 ```bash
 python3 tools/add_page.py <URL> --step 9 --group 01_added --kind 技術・ハウツー
 # ここで解説メモとスライドを作る（learning-page スキル。解説メモは直下、スライドは docs/、中間ファイルは .work/intermediate/）
 python3 tools/page_readme.py <ID>
-# 01_source.md に toTop の区切りを置く
-python3 tools/source_nav.py --apply
 python3 tools/ledger.py refresh && python3 tools/build_index.py && python3 tools/check_index.py && python3 tools/check_links.py
 ```
 

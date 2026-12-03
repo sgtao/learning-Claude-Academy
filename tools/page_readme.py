@@ -2,8 +2,10 @@
 """ページの README.md（表紙）を作る・更新する。作業ログ（working-log.md）は作らない（v0-0-2 追補 R2 で廃止）。
 
 ページのフォルダの形（解説メモがあるページ）:
-  README.md        表紙（解説メモの入口。ced-craft-explanation-docs が作る）。冒頭のリンクを直し、末尾に
+  README.md        表紙（解説メモの入口。ced-craft-explanation-docs が作る）。「## 本文」の行を原本へのリンクだけにし
+                   （assemble.py は [01_source.md](./01_source.md)：入力 Markdown の複製… と作る）、冒頭のリンクを直し、末尾に
                    「解説資料」（スライドの HTML と原稿 MD へのリンク）を足す（このスクリプト）。「状態と関連資料」は置かない（作業ログを見る）
+  01_source.md     本文に toTop の区切りを置く（tools/source_nav.py。assemble.py は置かない）
   解説メモ 5 本    冒頭は toTopPage＝../README.md（1 つ上のまとまりの README）、toREADME＝./README.md（README 自身も自分を指す）
   検査の結果     表紙には書かない。このスクリプトは実行したときに画面へ出す（台帳の状態が正）
 解説メモが無いページ（薄いページ・失敗・重複・取得済み）は、README.md をこのスクリプトの render が作る（ページ README）。
@@ -21,6 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (ROOT, read_ledger, today, has_memo, slide_mds, slide_htmls, MEMO_FILES,
                     NAV_RE, NAV_NEW, SLIDES_START, SLIDES_END, SEP_LINES, SLIDES_BLOCK_RE)
 from page_status import page_status
+import source_nav
 
 STATUS_START, STATUS_END = "<!-- page-status:start -->", "<!-- page-status:end -->"
 SEP = "-----\n[toTop](#totoppage)"
@@ -152,6 +155,39 @@ def apply_cover_sections(text, slides):
     return body + "\n"
 
 
+ASSEMBLE_SOURCE_LINE_RE = re.compile(r"(?<=## 本文\n- )\[01_source\.md\]\(\./01_source\.md\)(?:：入力 Markdown の複製（本文は変更していません）)?")
+HOST_LABELS = {"academy.claude.com": "Claude Academy", "claude.ai": "claude.ai"}
+
+
+def source_link(r):
+    """表紙「## 本文」の行のリンク。原本（台帳の url）を指す。リンクの文言は、リンク先のサイトに合わせる。"""
+    host = re.sub(r"^https?://([^/]+).*", r"\1", r["url"])
+    return f"[原本（{HOST_LABELS.get(host, host)}）]({r['url']})"
+
+
+def normalize_source_link(text, r):
+    """assemble.py が作る「## 本文」の行（[01_source.md](./01_source.md)：入力 Markdown の複製…）を、原本へのリンクだけにする。
+    すでにその形なら変えない（手で足した補足も残る）。「## 本文」以外の行は触らない。"""
+    return ASSEMBLE_SOURCE_LINE_RE.sub(lambda m: source_link(r), text, count=1)
+
+
+def apply_source_nav(page):
+    """01_source.md の本文に toTop の区切りを置く（assemble.py は置かない）。置いたら True。印が無いなど置けなければ画面に出す。"""
+    f = Path(page) / "01_source.md"
+    if not f.is_file():
+        return False
+    t = f.read_text(encoding="utf-8")
+    try:
+        new = source_nav.add_nav(t)
+    except ValueError as e:
+        print(f"注意: {f} に toTop の区切りを置けない: {e}")
+        return False
+    if new != t:
+        f.write_text(new, encoding="utf-8")
+        return True
+    return False
+
+
 def update_cover(r, page):
     """解説メモがあるページ：表紙（README.md）の末尾の「解説資料」の節と、5 本の冒頭リンクを更新する。
     作業ログは作らない。検査の結果は返すだけ（表示は main が行う）。"""
@@ -159,8 +195,9 @@ def update_cover(r, page):
     st = page_status(page)
     normalize_nav(page)                                # 5 本の冒頭リンク
     f = page / "README.md"
-    new = apply_cover_sections(f.read_text(encoding="utf-8"), slides_block(page))
+    new = apply_cover_sections(normalize_source_link(f.read_text(encoding="utf-8"), r), slides_block(page))
     f.write_text(new, encoding="utf-8")
+    apply_source_nav(page)                             # 01_source.md の toTop の区切り
     return st
 
 
