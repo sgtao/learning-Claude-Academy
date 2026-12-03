@@ -48,12 +48,16 @@ SOURCE_LINK_CHECKER = "[01_source.md](./01_source.md)：入力 Markdown の複�
 SLIDES_BLOCK_RE = re.compile(re.escape(SLIDES_START) + r".*?" + re.escape(SLIDES_END) + r"\n(?:\n?" + re.escape(SEP_LINES) + r")?", re.S)
 
 
+from source_nav import strip_nav as strip_source_nav   # noqa: E402
+
+
 def checker_view_text(text):
     """check_docs に渡すための写し。冒頭リンクを check_docs が期待する形に戻し、「解説資料」の節（印の間）を外す。
     check_docs（ced-skills）は、冒頭を ./README.md と決め打ちし、フォルダの外を指すリンクを不合格にするため。
     それ以外は 1 字も変えない（ほかの検査項目は、本物のファイルのまま確かめる）。"""
     t = NAV_RE.sub(NAV_CHECKER, text, count=1)
     t = SOURCE_LINK_RE.sub(SOURCE_LINK_CHECKER, t, count=1)
+    t = strip_source_nav(t)                      # 01_source.md の本文の toTop の区切り（本文のハッシュを照合するため取り除く）
     return SLIDES_BLOCK_RE.sub("", t, count=1)
 
 
