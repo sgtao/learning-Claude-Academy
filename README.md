@@ -34,7 +34,7 @@ learning-Claude-Academy/
 │   └── s9_added/          ステップ 9：追加（台帳の対象外で、URL を渡して作ったもの）
 ├── courses/               コース（Academy の 29 コース。分野ごとに c<N>_<名前>/ の下に、コース単位のページ）
 │   ├── README.md          29 コースの概要（学ぶ順・所要時間・既存ステップとの対応）
-│   ├── lessons.csv        レッスン 438 件の一覧
+│   ├── lessons.csv        レッスン 411 件の一覧（Claude 101・Cowork 入門の 27 件を除く）
 │   ├── c1_getting-started/  旅を始める
 │   ├── c2_products/         製品を学ぶ
 │   ├── c3_ai-fluency/       AI に精通する
