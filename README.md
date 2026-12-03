@@ -1,7 +1,9 @@
 # Claude Academy 学習メモ（learning-Claude-Academy）
 
-Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy）を、ページごとに学び、まとめた成果物のリポジトリ。
-ページごとに「原本 → 解説メモ 5 本 → 解説スライド」があり、全体は台帳と索引で管理する。
+Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy）を、ページごとに学び、まとめたリポジトリ。
+ページごとに「解説メモ 5 本 → 解説スライド」があり、全体は台帳と索引で管理する。学び方の切り口は 2 つあり、同じ学習を別の側から整理している。
+- **ステップ**（`steps/`）：学ぶ順（0 入口 → 4 発展）に、ページ 1 件ずつ
+- **コース**（`courses/`）：Academy のコース 29 件ごと（コース単位の解説メモ 1 式。優先のコースはレッスンごとの 1 式も持つ）
 
 **公開ページ（ブラウザで読む）：<https://sgtao.github.io/learning-Claude-Academy/>**
 
@@ -16,23 +18,32 @@ Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy�
 
 ## フォルダの見方
 ```
-03_outputs/
+learning-Claude-Academy/
 ├── README.md              この地図
+├── index.md               公開サイトのトップページ（VitePress）
 ├── 00_index.md            索引（表は ledger.csv から自動で作る。表の外の文章は手で直してよい）
 ├── CHANGELOG.md           版の記録（0.0.1〜）
 ├── ledger.csv             台帳。145 行（ステップ 73 ページ・コース 72 ページ）の ID・場所・状態・検査結果・学習済みの日（正本）
+├── steps/                 ステップ（学ぶ順。ステップごとに s<N>_<名前>/）
+│   ├── README.md          ステップの一覧（台帳から作る。ページ数と完了数）
+│   ├── s0_intro/          ステップ 0：入口
+│   ├── s1_basics/         ステップ 1：基礎（Claude 101 の 15 ページ）
+│   ├── s2_tools/          ステップ 2：道具を整える
+│   ├── s3_roles/          ステップ 3：職種で習熟（11 役割・42 ページ）
+│   ├── s4_advanced/       ステップ 4：発展
+│   └── s9_added/          ステップ 9：追加（台帳の対象外で、URL を渡して作ったもの）
+├── courses/               コース（Academy の 29 コース。分野ごとに c<N>_<名前>/ の下に、コース単位のページ）
+│   ├── README.md          29 コースの概要（学ぶ順・所要時間・既存ステップとの対応）
+│   ├── lessons.csv        レッスン 438 件の一覧
+│   ├── c1_getting-started/  旅を始める
+│   ├── c2_products/         製品を学ぶ
+│   ├── c3_ai-fluency/       AI に精通する
+│   └── c4_api/              API で構築する
+├── catalog/               Academy の一覧（サイトマップ）の取得結果と、前回との差分の記録
 ├── tools/                 台帳・索引・検査・参照のスクリプト（tools/README.md）
-├── .work/                 一度きりの移行スクリプトの記録（migrate-page-structure.sh。作業ログは R2 で廃止）
 ├── .vitepress/            ブラウザで読むための VitePress の設定（config.mjs）。index.md・package.json・.github/workflows/pages.yml とあわせて使う
-├── courses/               コース（Academy の 29 コース。分野ごとに c1〜c4 の下に、コース単位のページ）
-└── steps/                 ステップ（学ぶ順。ステップごとに s<N>_<名前>/）
-    ├── README.md          ステップの一覧（台帳から作る。ページ数と完了数）
-    ├── s0_intro/          ステップ 0：入口
-    ├── s1_basics/         ステップ 1：基礎（Claude 101 の 15 ページ）
-    ├── s2_tools/          ステップ 2：道具を整える
-    ├── s3_roles/          ステップ 3：職種で習熟（11 役割・42 ページ）
-    ├── s4_advanced/       ステップ 4：発展
-    └── s9_added/          ステップ 9：追加（台帳の対象外で、URL を渡して作ったもの）
+├── .github/workflows/     GitHub Pages への自動公開（pages.yml）
+└── .work/                 一度きりの移行スクリプトの記録
 ```
 
 ステップの中は、いつも同じ 3 段になっている。
@@ -51,6 +62,16 @@ steps/s1_basics/                          ← ステップ
         │   ├── working-with-skills-explained-slides.html   解説スライド
         │   └── working-with-skills-explained-slides.md     スライドの原稿（これを直して HTML を作り直す）
         └── .work/                     中間ファイル（スキルの作業用。git では追跡しない）
+```
+
+コースの中は、コース単位の 1 式（`00_course-overview/`）と、優先のコースだけレッスン単位の 1 式を持つ。
+
+```
+courses/c2_products/                      ← コースの区分
+└── 06_claude-code-in-action/             ← コース（1 コース分）
+    ├── README.md                         コースの表紙
+    ├── 00_course-overview/               コース単位の 1 式（README・解説メモ 5 本・docs/ のスライド）
+    └── 01_<レッスン>/                    レッスン単位の 1 式（優先のコースだけ。ページと同じ形）
 ```
 
 解説メモ 5 本の冒頭リンクは統一：`toTopPage` は 1 つ上（まとまり）の `../README.md`、`toREADME` は同じフォルダの `./README.md`（README 自身も自分を指す）。
@@ -84,13 +105,8 @@ python3 tools/test_site.py
 gh api -X POST repos/<ユーザー名>/<リポジトリ名>/pages -f build_type=workflow
 ```
 
-## URL を 1 つ追加するとき
-プロジェクトのスキル `learning-page`（リポジトリ直下の `.claude/skills/learning-page/`）に従う。取得と台帳は `tools/add_page.py`、解説とスライドは ced-skills、確かめは `tools/ledger.py refresh`。
-
 ## 状態の意味
 `未着手`／`取得済`／`作成中`／`完了`（解説メモ 12 PASS・スライド lint 0・数字とリンクの検査が通った）／`薄いページ`（本文が 300 字未満で作らない）／`重複`（同じページが別の場所にある）／`失敗`（取得できない）／`要確認`（検査が通らない）
 
 ## 読むときの注意
-- 各ページの検査の結果は台帳（`ledger.csv`・`00_index.md`）が正。作業ログ（`.work/working-log.md`）は v0-0-2 追補 R2 で廃止した。経緯は親リポジトリの `02_conversations/` と `DECISIONS.md`。
-- 内容は 2026-11-15〜11-24 に取得した時点のもの。所要時間・プラン条件は、使う前に公式ページで確かめる。
-- 旧リポジトリ（`01_sources/11_ref-effective-Claude-Learning/`）から写したページは、2026-11-24 に今の形（ced-skills 0.0.3）にそろえた。
+内容は 2026-11-15〜12-02 に取得した時点のもの。所要時間・プラン条件は、使う前に公式ページで確かめる。

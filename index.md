@@ -16,8 +16,7 @@ features:
   - title: ステップ 0〜4
     details: 入口 → 基礎（Claude 101）→ 道具 → 職種 → 発展。左のメニューか、上の「ステップ」から開く
     link: /steps/s1_basics/README
-  - title: 解説メモ
-    details: 各ページの README が表紙。解説メモ・FAQ・LLM 用プロンプトへのリンクと、状態・確認していないことの要約がある
-  - title: 解説スライド
-    details: ページごとの解説スライド（HTML）。表紙のリンクから開く
+  - title: コース
+    details: Academy の 29 コース（c1 旅を始める・c2 製品を学ぶ・c3 AI に精通する・c4 API で構築する）。コース単位の解説メモとスライドがある
+    link: /courses/README
 ---
