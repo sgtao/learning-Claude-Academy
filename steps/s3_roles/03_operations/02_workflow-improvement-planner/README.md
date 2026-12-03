@@ -32,7 +32,7 @@ Claude Academy のユースケース記事で、非営利団体の担当者が�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（公開していない）](https://academy.claude.com/ja/use-cases/workflow-improvement-planner)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/workflow-improvement-planner)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

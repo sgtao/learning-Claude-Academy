@@ -33,7 +33,7 @@ Claude のプロジェクトを紹介する入門ページ。プロジェクト�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/introduction-to-projects)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/introduction-to-projects)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

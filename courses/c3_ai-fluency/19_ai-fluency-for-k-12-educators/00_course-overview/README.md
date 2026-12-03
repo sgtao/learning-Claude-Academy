@@ -60,7 +60,7 @@ K-12（幼稚園から高校まで）の教育者向けに、AI 活用力を教�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（公開していない）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

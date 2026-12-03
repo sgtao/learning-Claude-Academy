@@ -10,7 +10,7 @@
 ## 成果物
 | 種類 | ファイル |
 |---|---|
-| 原本 | [原本（公開していない）](https://academy.claude.com/ja/courses/claude-101/certificate-of-completion) |
+| 原本 | [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-101/certificate-of-completion) |
 
 ## 確認していないこと
 - クイズの設問と内容（ログイン後にアカウントで解く形式と見られるが、本文には書かれていない【推測】）

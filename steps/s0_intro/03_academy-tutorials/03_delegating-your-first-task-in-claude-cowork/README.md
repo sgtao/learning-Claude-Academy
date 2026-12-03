@@ -32,7 +32,7 @@ Claude Cowork（Claude Desktop アプリの Cowork タブ）に、完全なタ�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（公開していない）](https://academy.claude.com/ja/tutorials/delegating-your-first-task-in-claude-cowork)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/tutorials/delegating-your-first-task-in-claude-cowork)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

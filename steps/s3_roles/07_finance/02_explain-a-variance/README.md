@@ -32,7 +32,7 @@ Claude の Finance プラグインにある `/variance-analysis` を使い、月
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（公開していない）](https://academy.claude.com/ja/use-cases/explain-a-variance)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/use-cases/explain-a-variance)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

@@ -32,7 +32,7 @@ Claude Academy のデータの役割ページを、Chrome で読んだ本文（�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（公開していない）](https://claude.ai/learning/roles/data)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://claude.ai/learning/roles/data)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

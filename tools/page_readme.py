@@ -58,8 +58,8 @@ def original_link(page):
         with open(ROOT / "ledger.csv", encoding="utf-8", newline="") as f:
             for row in csv.DictReader(f):
                 if row["page_dir"] == rel:
-                    return f"[コースのページ（原本は公開していない）]({row['url']})"
-        return "（原本は公開していない）"
+                    return f"[原本（Claude Academy）]({row['url']})"
+        return "（原本（Claude Academy）の URL が台帳に無い）"
     o = sorted((Path(page) / "00_originals").glob("*.md"))
     return f"[00_originals/{o[0].name}](./00_originals/{o[0].name})" if o else "00_originals/"
 

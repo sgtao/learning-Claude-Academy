@@ -33,7 +33,7 @@
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（公開していない）](https://academy.claude.com/ja/courses/claude-code-in-action/hooks)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/claude-code-in-action/hooks)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

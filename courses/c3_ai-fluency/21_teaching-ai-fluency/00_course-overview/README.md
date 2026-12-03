@@ -53,7 +53,7 @@ AI 活用力を教える教育者（指導者）のために、フレームワ�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（公開していない）](https://academy.claude.com/ja/courses/teaching-ai-fluency)：入力 Markdown の複製（本文は変更していません）
+- [原本（Claude Academy）](https://academy.claude.com/ja/courses/teaching-ai-fluency)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)
