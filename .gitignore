@@ -48,9 +48,8 @@ dist/
 build/
 *.log
 # ---- このリポジトリ：ページの作業用フォルダ ----
-# .work/ の中は、working-log.md（状態・検査の結果・経緯）だけを追跡する。intermediate/（スキルの中間ファイル）などは追跡しない
+# .work/ の中は、どれも追跡しない（作業ログは v0-0-2 追補 R2 で廃止。intermediate/ はスキルの中間ファイル）
 **/.work/*
-!**/.work/working-log.md
 # 構造の移行スクリプト（一度きり。記録として追跡する）
 !/.work/migrate-page-structure.sh
 !/.work/remove-page-status.py

@@ -55,9 +55,6 @@ NAV_HEAD = re.compile(r"\A###### \[toTopPage\]\(([^)]*)\)\n###### \[toREADME\]\(
 
 def expected_nav(rel):
     parts = rel.parts
-    # 作業ログ（R2 で削除するまで）：.work/ の中なので、ページのフォルダ（../README.md）と 1 つ上（../../README.md）を指す。
-    if len(parts) == 6 and parts[4] == ".work" and parts[5] == "working-log.md":
-        return ("../../README.md", "../README.md")
     # v0-0-2 追補（R1）：ステップは steps/s<N>_<名前>/ の下。ステップ・まとまり・ページの 3 段。
     if parts[0] == "steps" and len(parts) in (3, 4, 5):     # ステップ / まとまり / ページ
         if len(parts) == 3:
