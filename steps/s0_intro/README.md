@@ -1,4 +1,4 @@
-###### [toTopPage](../../README.md)
+###### [toTopPage](../README.md)
 ###### [toREADME](./README.md)
 # 11_step0 — ステップ 0：入口（講義メモ・解説スライド）
 

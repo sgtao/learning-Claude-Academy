@@ -1,4 +1,4 @@
-###### [toTopPage](../../README.md)
+###### [toTopPage](../README.md)
 ###### [toREADME](./README.md)
 # s9_added — ステップ 9：追加（台帳の対象外で、URL を渡して作ったもの）
 

@@ -1,4 +1,4 @@
-###### [toTopPage](../../README.md)
+###### [toTopPage](../README.md)
 ###### [toREADME](./README.md)
 # s3_roles — ステップ 3：職種で習熟
 

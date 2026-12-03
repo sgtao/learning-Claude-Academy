@@ -9,7 +9,8 @@ Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy�
 | 知りたいこと | 開くもの |
 |---|---|
 | 全ページの一覧と、作成の状態 | [00_index.md](./00_index.md)（台帳から作る索引） |
-| 学ぶ順番（5 つのステップ） | 下の「フォルダの見方」と、各 `steps/s*/README.md` |
+| 学ぶ順番（5 つのステップ） | [steps/README.md](./steps/README.md)（ステップの一覧）と、下の「フォルダの見方」 |
+| コース（Academy の 29 コース、分野 c1〜c4） | [courses/README.md](./courses/README.md) |
 | あるページの解説 | `steps/s*/<まとまり>/<ページ>/README.md`（そこから解説メモ・スライドへ） |
 | ページの状態を直す・学習済みにする | [ledger.csv](./ledger.csv)（正本）と [tools/README.md](./tools/README.md) |
 
@@ -19,16 +20,19 @@ Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy�
 ├── README.md              この地図
 ├── 00_index.md            索引（表は ledger.csv から自動で作る。表の外の文章は手で直してよい）
 ├── CHANGELOG.md           版の記録（0.0.1〜）
-├── ledger.csv             台帳。全 73 ページの ID・場所・状態・検査結果・学習済みの日（正本）
+├── ledger.csv             台帳。145 行（ステップ 73 ページ・コース 72 ページ）の ID・場所・状態・検査結果・学習済みの日（正本）
 ├── tools/                 台帳・索引・検査・参照のスクリプト（tools/README.md）
-├── .work/                 構造を移したときのスクリプト（migrate-page-structure.sh。一度きり）
+├── .work/                 一度きりの移行スクリプトの記録（migrate-page-structure.sh。作業ログは R2 で廃止）
 ├── .vitepress/            ブラウザで読むための VitePress の設定（config.mjs）。index.md・package.json・.github/workflows/pages.yml とあわせて使う
+├── courses/               コース（Academy の 29 コース。分野ごとに c1〜c4 の下に、コース単位のページ）
 └── steps/                 ステップ（学ぶ順。ステップごとに s<N>_<名前>/）
+    ├── README.md          ステップの一覧（台帳から作る。ページ数と完了数）
     ├── s0_intro/          ステップ 0：入口
     ├── s1_basics/         ステップ 1：基礎（Claude 101 の 15 ページ）
     ├── s2_tools/          ステップ 2：道具を整える
-    ├── s3_roles/          ステップ 3：職種で習熟（11 役割。未着手のためフォルダは作成時に増える）
-    └── s4_advanced/       ステップ 4：発展（未着手のため、作成時に増える）
+    ├── s3_roles/          ステップ 3：職種で習熟（11 役割・42 ページ）
+    ├── s4_advanced/       ステップ 4：発展
+    └── s9_added/          ステップ 9：追加（台帳の対象外で、URL を渡して作ったもの）
 ```
 
 ステップの中は、いつも同じ 3 段になっている。
@@ -37,7 +41,7 @@ Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy�
 steps/s1_basics/                          ← ステップ
 └── 01_academy-courses-claude-101/     ← まとまり（関連するページ。README に一覧）
     └── 07_working-with-skills/        ← ページ（1 ページ分）
-        ├── README.md                  表紙（タイトル、概要、AI の総括、各資料へのリンク、解説資料＝スライド HTML・原稿 MD へのリンク、最下段に状態 1 行と確認していないことの要約）
+        ├── README.md                  表紙（タイトル、概要、AI の総括、各資料へのリンク、末尾の「解説資料」＝スライド HTML・原稿 MD へのリンク）
         ├── 00_originals/              原本（取得したままの本文。frontmatter 付き）
         ├── 01_source.md               解説メモ一式（本文の複製）
         ├── 02_explanation_memo.md     解説メモ
@@ -52,7 +56,7 @@ steps/s1_basics/                          ← ステップ
 解説メモ 5 本の冒頭リンクは統一：`toTopPage` は 1 つ上（まとまり）の `../README.md`、`toREADME` は同じフォルダの `./README.md`（README 自身も自分を指す）。
 解説メモがないページ（薄いページ・取得失敗・重複）は、`README.md`（ページの説明）と `00_originals/` だけを置く。
 
-番号（`01_`、`02_`…）は並び順で、学ぶ順と台帳の順にそろえてある。ステップの番号とフォルダ名は台帳の `step` 列と同じ。
+番号（`01_`、`02_`…）は並び順で、学ぶ順と台帳の順にそろえてある。ステップの番号は台帳の `step` 列と同じ（フォルダ名は `s<番号>_<名前>`。`step` 列の値は 0・1・2・3・4・9）。
 
 ## ブラウザで読む（VitePress と GitHub Pages）
 この Markdown を、そのまま VitePress のサイトにして読める（Markdown は写さない。サイドバーは台帳 `ledger.csv` から作る）。

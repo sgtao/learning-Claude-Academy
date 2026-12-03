@@ -1,4 +1,4 @@
-###### [toTopPage](../../README.md)
+###### [toTopPage](../README.md)
 ###### [toREADME](./README.md)
 # s4_advanced — ステップ 4：発展
 

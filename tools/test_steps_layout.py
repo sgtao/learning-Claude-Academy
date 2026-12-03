@@ -7,6 +7,7 @@
   - 台帳（ledger.csv）の page_dir は、すべて実在するフォルダを指す。
   - ページ数は、台帳の数で数える（フォルダの数では数えない。node_modules などを含むため）。steps 73・courses 72。
   - （R-2）作業ログ（.work/working-log.md）は、追跡中も手元にも 0 本。.work/intermediate/ は対象外。
+  - （R-3）steps/README.md があり、6 ステップの名前・ページ数・完了数が台帳と一致し、各 sN_*/README.md と 00_index.md へのリンクが切れていない。
 
 使い方:  python3 tools/test_steps_layout.py
 """
@@ -56,6 +57,40 @@ def tracked_working_logs(root):
     return [f for f in out.stdout.split("\n") if f.endswith("/.work/working-log.md") or f == ".work/working-log.md"]
 
 
+STEP_NUMS = ["0", "1", "2", "3", "4", "9"]
+STEP_LINK_RE = re.compile(r"\]\((\./)?(s\d+_[^/)]+)/README\.md\)")
+
+
+def steps_index_problems(root, rows):
+    """R-3：steps/README.md の表（名前・ページ数・完了数）が台帳と一致し、リンクが切れていない。"""
+    root = Path(root)
+    f = root / "steps" / "README.md"
+    if not f.is_file():
+        return ["steps/README.md が無い"]
+    t = f.read_text(encoding="utf-8")
+    bad = []
+    for s in STEP_NUMS:
+        folder = {"0": "s0_intro", "1": "s1_basics", "2": "s2_tools", "3": "s3_roles", "4": "s4_advanced", "9": "s9_added"}[s]
+        pages = [r for r in rows if r.get("step") == s]
+        done = [r for r in pages if r.get("status") == "完了"]
+        m = re.search(r"^\|\s*\[" + folder + r"\]\([^)]*\)\s*\|[^|]*\|\s*(\d+)\s*\|\s*(\d+)\s*\|", t, re.M)
+        if not m:
+            bad.append(f"steps/README.md に {folder} の行が無い")
+            continue
+        if int(m.group(1)) != len(pages):
+            bad.append(f"{folder} のページ数 {m.group(1)} が台帳の {len(pages)} と違う")
+        if int(m.group(2)) != len(done):
+            bad.append(f"{folder} の完了数 {m.group(2)} が台帳の {len(done)} と違う")
+        if not (root / "steps" / folder / "README.md").is_file():
+            bad.append(f"{folder}/README.md が無い")
+    if not (root / "00_index.md").is_file() or "../00_index.md" not in t:
+        bad.append("steps/README.md から 00_index.md へのリンクが無い")
+    for m in STEP_LINK_RE.finditer(t):
+        if not (root / "steps" / m.group(2) / "README.md").is_file():
+            bad.append(f"リンク切れ: {m.group(2)}/README.md")
+    return bad
+
+
 def count_pages(rows, prefix):
     return sum(1 for r in rows if r.get("page_dir", "").startswith(prefix))
 
@@ -71,6 +106,24 @@ class StepsLayoutTests(unittest.TestCase):
         self.assertEqual(count_pages(self.rows, "steps/"), 73)
         self.assertEqual(count_pages(self.rows, "courses/"), 72)
         self.assertEqual(len(self.rows), 145)
+
+    def test_steps_index_matches_the_ledger(self):
+        """R-3：steps/README.md の数と名前が台帳と一致する（build_index が作る）。"""
+        self.assertEqual(steps_index_problems(ROOT, self.rows), [])
+
+    def test_steps_index_catches_a_wrong_count(self):
+        """わざと数を変えると不合格になることを確かめる（空振りの検査にしないため）。"""
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            text = (ROOT / "steps" / "README.md").read_text(encoding="utf-8")
+            (root / "steps").mkdir()
+            (root / "steps" / "README.md").write_text(text.replace("| 15 |", "| 16 |", 1), encoding="utf-8")
+            for name in STEP_DIRS:
+                (root / "steps" / name).mkdir()
+                (root / "steps" / name / "README.md").write_text("x", encoding="utf-8")
+            (root / "00_index.md").write_text("x", encoding="utf-8")
+            problems = steps_index_problems(root, self.rows)
+            self.assertTrue(any("ページ数" in p for p in problems), problems)
 
     def test_no_working_log_is_left(self):
         """R-2：作業ログが 0 本（手元にも追跡中にも）。削除（git rm）の後に通る。"""

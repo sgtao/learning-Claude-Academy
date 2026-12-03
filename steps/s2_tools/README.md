@@ -1,4 +1,4 @@
-###### [toTopPage](../../README.md)
+###### [toTopPage](../README.md)
 ###### [toREADME](./README.md)
 # 13_step2 — ステップ 2：道具を整える（共通チュートリアル 3 本）
 

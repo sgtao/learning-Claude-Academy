@@ -164,6 +164,35 @@ def readme_new(kind, d, title, rows):
     return head + block(rows, d) + "\n"
 
 
+# ---- steps/README.md（ステップの一覧。v0-0-2 追補 R3）----
+STEP_ORDER = ["0", "1", "2", "3", "4", "9"]
+STEPS_HEAD = ("###### [toTopPage](../README.md)\n###### [toREADME](./README.md)\n# steps — ステップ（学ぶ順）\n\n"
+              "ステップは 6 つ。ステップの中は「まとまり／ページ」の 2 段で、ページの表紙（README）は `s<N>_<名前>/<まとまり>/<ページ>/README.md`。\n"
+              "ページの一覧と状態は、台帳（[ledger.csv](../ledger.csv)）と索引（[00_index.md](../00_index.md)）が正。下の表は台帳から作る（`tools/build_index.py`）。\n\n"
+              "## ステップ\n")
+
+
+def steps_table(rows):
+    out = ["| ステップ | 名前 | ページ | 完了 |", "|---|---|---:|---:|"]
+    for s in STEP_ORDER:
+        rs = [r for r in rows if r["step"] == s]
+        done = sum(1 for r in rs if r["status"] == "完了")
+        folder = STEPS[s][0].split("/")[-1]
+        out.append(f"| [{folder}](./{folder}/README.md) | {STEPS[s][1]} | {len(rs)} | {done} |")
+    return "\n".join(out)
+
+
+def steps_index(old, rows):
+    """steps/README.md の台帳の表だけを作り直す。無ければひな形から作る。印の外の文章は触らない。"""
+    block_text = f"{START}\n{steps_table(rows)}\n{END}"
+    if old is None:
+        return STEPS_HEAD + block_text + "\n"
+    if START not in old:
+        return old                     # 人が書いた README は触らない
+    a, b = old.index(START), old.index(END) + len(END)
+    return old[:a] + block_text + old[b:]
+
+
 def apply(path, kind, title, rows, check, bad):
     base = path.parent
     if path.exists():
@@ -192,6 +221,15 @@ def main():
             bad.append("00_index.md")
         else:
             INDEX.write_text(txt, encoding="utf-8")
+    sp = ROOT / "steps" / "README.md"
+    old = sp.read_text(encoding="utf-8") if sp.exists() else None
+    new = steps_index(old, rows)
+    if old is None or new != old:
+        if check:
+            bad.append("steps/README.md")
+        else:
+            sp.parent.mkdir(parents=True, exist_ok=True)
+            sp.write_text(new, encoding="utf-8")
     steps, groups = OrderedDict(), OrderedDict()
     for r in rows:
         steps.setdefault(r["step"], []).append(r)
