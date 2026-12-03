@@ -168,5 +168,41 @@ class StepsLayoutTests(unittest.TestCase):
             self.assertTrue(any("s0_intro" in p for p in problems), problems)
 
 
+SOURCE_ROW_RE = re.compile(r"\[原本（([^）]*)）\]\(([^)]*)\)")
+
+
+def source_label_problems(root, rows):
+    """表紙の原本リンク（「## 本文」の行と、薄いページの「- 原本:」の行）の文言が、リンク先のサイトと合っているか。
+    academy.claude.com は「原本（Claude Academy）」、claude.ai は「原本（claude.ai）」。ほかのサイトは不合格。"""
+    labels = {"academy.claude.com": "Claude Academy", "claude.ai": "claude.ai"}
+    problems = []
+    for r in rows:
+        readme = Path(root) / r["page_dir"] / "README.md"
+        if not readme.exists():
+            continue
+        m = SOURCE_ROW_RE.search(readme.read_text(encoding="utf-8"))
+        if not m:
+            continue                                              # 原本リンクを持たない形のページ（重複・失敗など）は対象外
+        label, url = m.groups()
+        host = re.sub(r"^https?://([^/]+).*", r"\1", url)
+        if labels.get(host) != label:
+            problems.append(f"{r['page_dir']}: 文言「{label}」がリンク先 {host} に合わない")
+    return problems
+
+
+class SourceLabelTests(unittest.TestCase):
+    def test_real_pages_label_matches_host(self):
+        self.assertEqual(source_label_problems(ROOT, read_rows()), [])
+
+    def test_wrong_label_fails(self):
+        with tempfile.TemporaryDirectory() as td:
+            d = Path(td) / "p"
+            d.mkdir()
+            (d / "README.md").write_text("[原本（Claude Academy）](https://claude.ai/learning)：入力 Markdown の複製\n", encoding="utf-8")
+            self.assertEqual(len(source_label_problems(td, [{"page_dir": "p"}])), 1)
+            (d / "README.md").write_text("[原本（claude.ai）](https://claude.ai/learning)：入力 Markdown の複製\n", encoding="utf-8")
+            self.assertEqual(source_label_problems(td, [{"page_dir": "p"}]), [])
+
+
 if __name__ == "__main__":
     unittest.main()

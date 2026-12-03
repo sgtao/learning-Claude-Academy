@@ -32,7 +32,7 @@ Claude Academy の人事向けの役割ページを Chrome で読み、テキス
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://claude.ai/learning/roles/hr)：入力 Markdown の複製（本文は変更していません）
+- [原本（claude.ai）](https://claude.ai/learning/roles/hr)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)

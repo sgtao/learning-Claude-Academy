@@ -32,7 +32,7 @@ Claude Academy の営業向けの役割ページです。営業の仕事で使�
 -----
 [toTop](#totoppage)
 ## 本文
-- [原本（Claude Academy）](https://claude.ai/learning/roles/sales)：入力 Markdown の複製（本文は変更していません）
+- [原本（claude.ai）](https://claude.ai/learning/roles/sales)：入力 Markdown の複製（本文は変更していません）
 
 -----
 [toTop](#totoppage)
