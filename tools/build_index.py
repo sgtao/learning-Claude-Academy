@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """台帳（ledger.csv）から、索引（00_index.md）と、各ステップ・各まとまりの README の台帳の表を作る。
 
-索引（00_index.md）は、「## ステップ N：…」「## コース cN_…：…」の節の表だけを書き換える。表の外の文章（見出し・注記・フォルダの見方）は、
+索引（00_index.md）は、「## ステップ N：…」「## コース cN_…：…」の節の表と、ページ内の移動（先頭の toTopPage、冒頭の目次、
+各「## 」の前の toTop の区切り）だけを書き換える。表の外の文章（見出し・注記・フォルダの見方）は、
 手で直してよく、このスクリプトは触らない。索引が無いときだけ、ひな形（index_text）から作る。
 
 使い方:  python3 tools/build_index.py          書き込む
@@ -114,6 +115,54 @@ c<N>_<名前>/                     コースの区分
 </details>"""
 
 
+# ---- ページ内の移動（2026-12-04）：先頭の toTopPage、冒頭の目次、各「## 」の前の toTop の区切り ----
+TOPPAGE = "###### [toTopPage](./README.md)"          # 見出しなので、#totoppage の行き先になる（各ページの表紙と同じ形）
+TOC_START, TOC_END = "<!-- toc:start -->", "<!-- toc:end -->"
+SEP_ANCHOR_RE = re.compile(r'<a id="([a-z0-9-]+)"></a>\[toTop\]\(#totoppage\)')
+
+
+def section_id(head, n):
+    """見出しから、ページ内リンクの id を作る。サイトごとに見出しの自動の id が違うため、明示の id を置く。"""
+    m = re.match(r"## ステップ (\d+)：", head) or re.match(r"## コース (c\d+)_", head)
+    if m:
+        return ("s" if "ステップ" in head[:8] else "") + m.group(1)
+    if head == "## note":
+        return "note"
+    if head.startswith("## コース・"):
+        return "guide"
+    return f"sec-{n}"
+
+
+def add_navigation(text):
+    """先頭の toTopPage・各「## 」の前の区切り・冒頭の目次を、足りなければ足し、目次は見出しから作り直す。
+    区切りの id は、すでにあれば残す（見出しの文言を手で直しても、リンクが切れない）。何度動かしても同じ。"""
+    lines = text.split("\n")
+    if lines[0] != TOPPAGE:
+        lines.insert(0, TOPPAGE)
+    out, secs, n = [], [], 0
+    for l in lines:
+        if l.startswith("## "):
+            n += 1
+            m = SEP_ANCHOR_RE.fullmatch(out[-1]) if len(out) >= 2 and out[-2] == "-----" else None
+            if m:
+                sid = m.group(1)
+            else:
+                sid = section_id(l, n)
+                if out and out[-1] != "":
+                    out.append("")                      # 直前が文字だと、-----が見出し（setext）になってしまう
+                out += ["-----", f'<a id="{sid}"></a>[toTop](#totoppage)']
+            secs.append((sid, re.sub(r"（`[^`]*`）$", "", l[3:])))
+        out.append(l)
+    toc = [TOC_START, "**目次**", ""] + [f"- [{t}](#{i})" for i, t in secs] + [TOC_END]
+    t = "\n".join(out)
+    if TOC_START in t and TOC_END in t:
+        a, z = t.index(TOC_START), t.index(TOC_END) + len(TOC_END)
+        return t[:a] + "\n".join(toc) + t[z:]
+    first = next((i for i, l in enumerate(out) if l.startswith("# ")), 0)
+    out[first + 1:first + 1] = ["", *toc]
+    return "\n".join(out)
+
+
 def index_text(rows):
     """索引が無いときの、ひな形。今の索引の形（フォルダの見方 → ステップごとの表 → 末尾の注記）。"""
     L = ["# 学習メモ 索引（Claude Academy）", ""]
@@ -122,7 +171,7 @@ def index_text(rows):
         name, jp = STEPS[s]
         L += [f"## {label(s)} {s}：{jp}（`{name}/`）", "", table(rs, ROOT), ""]
     L += ["## note", "", NOTE, "", ""]
-    return "\n".join(L)
+    return add_navigation("\n".join(L))
 
 
 def update_index(old, rows):
@@ -139,6 +188,8 @@ def update_index(old, rows):
             pos = len(lines)
             if ends:                                       # 最後のステップの節の終わり（次の「## 」の手前）
                 pos = next((i for i in range(ends[-1] + 1, len(lines)) if lines[i].startswith("## ")), len(lines))
+                if pos >= 2 and lines[pos - 2] == "-----" and SEP_ANCHOR_RE.fullmatch(lines[pos - 1]):
+                    pos -= 2                               # 次の節の区切り（-----と toTop）は、次の節のもの。その前に足す
             sec = [f"## {label(s)} {s}：{jp}（`{name}/`）", ""] + tbl + [""]
             lines[pos:pos] = sec
             continue
@@ -152,7 +203,7 @@ def update_index(old, rows):
             lines[at + 1:at + 1] = ["", *tbl]
         else:
             lines[i:j] = tbl
-    return "\n".join(lines)
+    return add_navigation("\n".join(lines))
 
 
 def block(rows, base):

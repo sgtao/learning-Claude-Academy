@@ -1,5 +1,25 @@
+###### [toTopPage](./README.md)
 # 学習メモ 索引（Claude Academy）
 
+<!-- toc:start -->
+**目次**
+
+- [コース・フォルダの見方](#guide)
+- [ステップ 0：入口](#s0)
+- [ステップ 1：基礎（Claude 101）](#s1)
+- [ステップ 2：道具を整える](#s2)
+- [ステップ 3：職種で習熟](#s3)
+- [ステップ 4：発展](#s4)
+- [ステップ 9：追加（台帳の対象外で、URL を渡して作ったもの）](#s9)
+- [コース c1_getting-started：旅を始める](#c1)
+- [コース c2_products：製品を学ぶ](#c2)
+- [コース c3_ai-fluency：AI に精通する](#c3)
+- [コース c4_api：API で構築する](#c4)
+- [note](#note)
+<!-- toc:end -->
+
+-----
+<a id="guide"></a>[toTop](#totoppage)
 ## コース・フォルダの見方
 
 ここには Claude Academy の学習メモが、2 つの木で入っている。**ステップ**（`steps/s*/`）は「学ぶ順に 1 ページずつ」、**コース**（`courses/`）は「Academy のコース 29 件ごと」の木で、同じ学習を別の切り口で整理している。ページの実体は、どちらか一方にだけ置き、二重には作らない。
@@ -61,6 +81,8 @@ c<N>_<名前>/                     コースの区分
 
 </details>
 
+-----
+<a id="s0"></a>[toTop](#totoppage)
 ## ステップ 0：入口（`steps/s0_intro/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -72,6 +94,8 @@ c<N>_<名前>/                     コースの区分
 | 0-5 | [Coworkで最初のタスクを委任する](steps/s0_intro/03_academy-tutorials/03_delegating-your-first-task-in-claude-cowork/README.md) | 4 | 技術・ハウツー | 完了 |  | 旧名称の題名 |
 | 0-6 | [Claudeをカスタマイズする](steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/README.md) | 7 | 技術・ハウツー | 完了 |  | 2-1 と同じページ（実体はここ） |
 
+-----
+<a id="s1"></a>[toTop](#totoppage)
 ## ステップ 1：基礎（Claude 101）（`steps/s1_basics/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -92,6 +116,8 @@ c<N>_<名前>/                     コースの区分
 | 1-14 | [コースクイズ](steps/s1_basics/01_academy-courses-claude-101/14_certificate-of-completion/README.md) | 8 | 学習・ビジネス | 薄いページ |  | 本文なし（題名とクイズ 8 分だけ） |
 | 1-15 | [修了バッジ](steps/s1_basics/01_academy-courses-claude-101/15_badge/README.md) | － | 学習・ビジネス | 失敗 |  | 取得できない: REASON=JS_RENDERED |
 
+-----
+<a id="s2"></a>[toTop](#totoppage)
 ## ステップ 2：道具を整える（`steps/s2_tools/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -100,6 +126,8 @@ c<N>_<名前>/                     コースの区分
 | 2-2 | [Projectsの概要](steps/s2_tools/01_academy-tutorials/02_intro-to-projects/README.md) | 7 | 技術・ハウツー | 薄いページ |  | 本文 111 字（薄いページ。解説は作らない） |
 | 2-3 | [Skillsを使ってClaudeにあなたの仕事の進め方を教える](steps/s2_tools/01_academy-tutorials/03_teach-claude-your-way-of-working-using-skills/README.md) | － | 技術・ハウツー | 完了 |  | M1 の実例。本文に分数なし（学習メモの目安は 11） |
 
+-----
+<a id="s3"></a>[toTop](#totoppage)
 ## ステップ 3：職種で習熟（`steps/s3_roles/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -147,6 +175,8 @@ c<N>_<名前>/                     コースの区分
 | 3-11-01 | [データの役割ページ](steps/s3_roles/11_data/01_roles-data/README.md) | － | 学習・ビジネス | 完了 |  | 本文 425 字（解説はこれから作る。Chrome で読んだ原本） |
 | 3-11-02 | [データ：アドホックなデータ質問に答える（★1）](steps/s3_roles/11_data/02_answer-the-adhoc/README.md) | 10 | 技術・ハウツー | 完了 |  | 本文 1885 字（解説はこれから作る） |
 
+-----
+<a id="s4"></a>[toTop](#totoppage)
 ## ステップ 4：発展（`steps/s4_advanced/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -157,6 +187,8 @@ c<N>_<名前>/                     コースの区分
 | 4-4 | [Claude for personal use（コレクション）](steps/s4_advanced/02_academy-collections/01_claude-for-you/README.md) | － | 学習・ビジネス | 薄いページ |  | 本文 182 字（薄いページ。解説は作らない） |
 | 4-5 | [Claude for work（コレクション）](steps/s4_advanced/02_academy-collections/02_claude-for-work/README.md) | － | 学習・ビジネス | 薄いページ |  | 本文 180 字（薄いページ。解説は作らない） |
 
+-----
+<a id="s9"></a>[toTop](#totoppage)
 ## ステップ 9：追加（台帳の対象外で、URL を渡して作ったもの）（`steps/s9_added/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -164,6 +196,8 @@ c<N>_<名前>/                     コースの区分
 | 9-add-072 | [creating-your-first-skill](steps/s9_added/01_added/01_creating-your-first-skill/README.md) | － | 技術・ハウツー | 薄いページ |  | 本文 138 字（ナビとフッターを除く。動画のみ）。薄いページのため、解説は作らない |
 | 9-add-073 | [configuration-and-multi-file-skills](steps/s9_added/01_added/03_configuration-and-multi-file-skills/README.md) | － | 技術・ハウツー | 完了 |  | 本文 380 字（ナビを除く。訂正の注記を含む）。動画が中心。【本文が短い】 |
 
+-----
+<a id="c1"></a>[toTop](#totoppage)
 ## コース c1_getting-started：旅を始める（`courses/c1_getting-started/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -184,6 +218,8 @@ c<N>_<名前>/                     コースの区分
 | c1-04 | [Claude Tag入門](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/README.md) | 150 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 27220 字）。解説メモ・スライドは未作成 |
 | c1-05 | [Claude Platform 101](courses/c1_getting-started/05_claude-platform-101/00_course-overview/README.md) | 90 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 40436 字）。解説メモ・スライドは未作成 |
 
+-----
+<a id="c2"></a>[toTop](#totoppage)
 ## コース c2_products：製品を学ぶ（`courses/c2_products/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -229,6 +265,8 @@ c<N>_<名前>/                     コースの区分
 | c2-11-14 | [結びの言葉とリソース（AIネイティブSDLCプレイブック のレッスン 14）](courses/c2_products/11_ai-native-sdlc-playbook/14_closing-thoughts-and-resources/README.md) | － | 学習・ビジネス | 完了 |  | フェーズ B：レッスン単位 |
 | c2-12 | [Claude Enterpriseを自信を持って導入する：ロールアウトを形作る5つの決定](courses/c2_products/12_deploying-claude-enterprise-with-confidence/00_course-overview/README.md) | 150 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 61698 字）。解説メモ・スライドは未作成 |
 
+-----
+<a id="c3"></a>[toTop](#totoppage)
 ## コース c3_ai-fluency：AI に精通する（`courses/c3_ai-fluency/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -246,6 +284,8 @@ c<N>_<名前>/                     コースの区分
 | c3-23 | [中小企業のためのAI活用力](courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview/README.md) | 210 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 13029 字）。解説メモ・スライドは未作成 |
 | c3-24 | [学生向けAI活用力](courses/c3_ai-fluency/24_ai-fluency-for-students/00_course-overview/README.md) | 180 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 7237 字）。解説メモ・スライドは未作成 |
 
+-----
+<a id="c4"></a>[toTop](#totoppage)
 ## コース c4_api：API で構築する（`courses/c4_api/`）
 
 | ID | ページ | 分 | 種類 | 状態 | 学習済みの日 | 備考 |
@@ -256,6 +296,8 @@ c<N>_<名前>/                     コースの区分
 | c4-28 | [Amazon BedrockでのClaude](courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/README.md) | 480 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 117577 字）。解説メモ・スライドは未作成 |
 | c4-29 | [Google Cloud上のClaude](courses/c4_api/29_claude-with-google-cloud-s-vertex-ai/00_course-overview/README.md) | 510 | 学習・ビジネス | 完了 |  | レッスン原本を取得・連結（本文 118450 字）。解説メモ・スライドは未作成 |
 
+-----
+<a id="note"></a>[toTop](#totoppage)
 ## note
 
 > このファイルは `tools/build_index.py` が `ledger.csv` から作る。手で直さない（直すなら `ledger.csv`）。
