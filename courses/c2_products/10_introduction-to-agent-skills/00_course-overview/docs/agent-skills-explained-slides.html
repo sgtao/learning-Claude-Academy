@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agent Skills 入門（解説スライド）</title>
+<title>Agent Skills の紹介（解説スライド）</title>
 <style>/* ==== theme-vars.css ==== */
 /* theme-vars.css
  * ライト/ダークテーマ × カラーパレットのCSS変数定義。
@@ -3543,6 +3543,17 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
+  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
+    <div class="notes-header">
+      <span class="notes-title" aria-hidden="true">🗒️</span>
+      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
+      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
+      <span id="notes-page" class="notes-page"></span>
+      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
+    </div>
+    <div id="notes-body" class="notes-body"></div>
+  </div>
+  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3573,15 +3584,15 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 9"><div class="slide-inner"><h1>Agent Skills 入門</h1><p class="subtitle">Claude Code の Skills を、6 レッスンで理解する（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">製品を学ぶ</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースで学ぶこと</div></div><div class="slide-divider"></div><ul class="points"><li><strong>仕組み</strong>：説明で一致したときに、SKILL.md が読み込まれる</li><li><strong>作り方</strong>：SKILL.md に名前と説明を書き、複数ファイルに分ける</li><li><strong>比較</strong>：CLAUDE.md・サブエージェント・フック・MCP との使い分け</li><li><strong>共有と直し方</strong>：リポジトリ・プラグイン・エンタープライズ、トラブルの確認</li></ul><p class="note">本文の記載は取得時点のもの。操作は Claude Code の版で変わることがある</p></div></section>
-<section id="s3" class="slide" data-num="3 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L01・L02 Skills の基本</div></div><div class="slide-divider"></div><ul class="points"><li><strong>置き場所</strong>：個人用は ~/.claude/skills、プロジェクト用は .claude/skills</li><li><strong>読み込み</strong>：起動時は名前と説明だけ。一致したら SKILL.md 全体を読む</li><li><strong>競合の優先順位</strong>：Enterprise → Personal → Project</li></ul><p class="note">本文は、変更が現在のセッションに反映されると書いている</p></div></section>
-<section id="s4" class="slide" data-num="4 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L03 設定と複数ファイルスキル</div></div><div class="slide-divider"></div><ul class="points"><li><strong>任意の項目</strong>：description が推奨。allowed-tools と model は特に有用</li><li><strong>長さ</strong>：SKILL.md は 500 行未満に保つ</li><li><strong>分割</strong>：詳しい内容は参照ファイルに分け、必要なときだけ読ませる</li></ul></div></section>
-<section id="s5" class="slide" data-num="5 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L04 他の機能との比較</div></div><div class="slide-divider"></div><ul class="points"><li><strong>CLAUDE.md</strong>：すべての会話に読み込まれる常時の標準</li><li><strong>Skills</strong>：必要なときだけ読み込まれる、タスク固有の知識</li><li><strong>サブエージェント</strong>：別の実行コンテキストで作業し、結果を返す</li><li><strong>フック</strong>：イベントに応じて発火する。<strong>MCP</strong>：外部ツールとの連携</li></ul></div></section>
-<section id="s6" class="slide" data-num="6 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L05 スキルを共有する</div></div><div class="slide-divider"></div><ul class="points"><li><strong>リポジトリ</strong>：.claude/skills をコミットすれば、クローンした人が使える</li><li><strong>プラグイン</strong>：マーケットプレイスを通じて配布する</li><li><strong>エンタープライズ</strong>：必須の基準を組織全体に展開する</li></ul><p class="note">サブエージェントは、呼び出し済みのスキルを見られない。skills フィールドで渡す</p></div></section>
-<section id="s7" class="slide" data-num="7 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L06 トラブルの直し方</div></div><div class="slide-divider"></div><ul class="points"><li><strong>最初の確認</strong>：claude plugin validate（Claude Code v2.1.233 以降）</li><li><strong>呼ばれない</strong>：説明に、実際の言い回しを足す</li><li><strong>読まれない</strong>：SKILL.md の場所と名前を確かめる</li><li><strong>実行で失敗</strong>：依存関係・権限（chmod +x）・パスを確かめる</li></ul></div></section>
-<section id="s8" class="slide" data-num="8 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">6 レッスンの流れ</div></div><div class="slide-divider"></div><ol class="summary-list"><li>Skills とは：説明で読み込まれる指示のフォルダ</li><li>最初のスキル：SKILL.md の書き方と競合</li><li>設定と分割：任意の項目、500 行未満、参照ファイル</li><li>他の機能との比較：役割で組み合わせる</li><li>共有：3 つの配布方法</li><li>トラブル：validate から順に確かめる</li></ol></div></section>
-<section id="s9" class="slide" data-num="9 / 9"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/introduction-to-agent-skills" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 6 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
+<section id="s1" class="slide active" data-num="1 / 9"><div class="slide-inner"><h1>Agent Skills の紹介</h1><p class="subtitle">SKILL.md で、Claude Code にタスクの進め方を教える（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">製品を学ぶ</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">Skills とは：タスクの進め方を、フォルダで教える</div></div><p class="slide-lead">全 6 レッスン（本文あり）。個人用の PR 説明文スキルを作りながら学ぶ</p><div class="slide-divider"></div><ul class="points"><li><strong>中身</strong>：フロントマターに名前と説明を持つ SKILL.md を含む、指示のフォルダ</li><li><strong>使われ方</strong>：Claude は起動時に名前と説明だけを読み、依頼が説明に一致したときに SKILL.md の全体を読み込む</li><li><strong>置き場所</strong>：個人用は ~/.claude/skills、プロジェクト用はリポジトリの .claude/skills</li><li><strong>目安</strong>：同じことを繰り返し Claude に説明していたら、それがスキルの候補</li></ul></div><div class="slide-point">説明が、使うかどうかの判断の手がかり</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>コースのモジュールはカタログ上「レッスン」の 1 つだけ。最後の 1 件（バッジ）は本文がない。</p></aside></section>
+<section id="s3" class="slide" data-num="3 / 9"><div class="slide-inner steps-inner-grid"><div class="slide-title-row"><span class="slide-badge">L02</span><div class="slide-title">最初のスキル pr-description を作る</div></div><p class="slide-lead">ディレクトリ名はスキル名と一致させる。更新は SKILL.md の編集、削除はディレクトリの削除で、再起動は要らない</p><div class="slide-divider"></div><div class="steps-flow steps-cards steps-grid"><div class="steps-item"><div class="steps-icon">📁</div><div class="steps-title">ディレクトリ</div><div class="steps-desc">mkdir で pr-description を作る</div></div><div class="steps-item"><div class="steps-icon">📝</div><div class="steps-title">SKILL.md</div><div class="steps-desc">フロントマターの name と description を書く</div></div><div class="steps-item"><div class="steps-icon">📋</div><div class="steps-title">指示</div><div class="steps-desc">2 つ目のダッシュの組以降が、有効化時に従う内容</div></div><div class="steps-item steps-item--outline"><div class="steps-icon">✅</div><div class="steps-title">試す</div><div class="steps-desc">依頼が説明に一致すれば読み込まれる</div></div></div></div><div class="slide-point">名前が競合したときの優先順位は、Enterprise、Personal、Project の順</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>プラグインのスキルは「/プラグイン名:スキル名」と名前空間化されるため、この順序の外にある。</p></aside></section>
+<section id="s4" class="slide" data-num="4 / 9"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L03</span><div class="slide-title">フロントマターと、複数ファイルのスキル</div></div><div class="slide-divider"></div><ul class="points"><li><strong>推奨は description のみ</strong>：すべて任意。最初の 4 つは name、description、allowed-tools、model</li><li><strong>良い説明</strong>：「何をするか」と「いつ使うべきか」に答える。トリガーされないときは、実際の依頼の言い回しに合うキーワードを足す</li><li><strong>allowed-tools</strong>：リストしたツールを事前承認する。許可は、呼び出したターンの残りの間だけ有効</li><li><strong>プログレッシブディスクロージャー</strong>：必須の指示は SKILL.md に残し、詳細は scripts・references・assets に分ける。SKILL.md は 500 行未満が目安</li></ul></div><div class="slide-point">スクリプトは、内容をコンテキストに読み込まずに実行できる</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>Claude.ai や Claude API にアップロードするときは、name（小文字・数字・ハイフンのみ、最大 64 文字）と description（最大 1,024 文字）が必須。</p></aside></section>
+<section id="s5" class="slide" data-num="5 / 9"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L04</span><div class="slide-title">Skills と、ほかの機能の違い</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>機能</th><th>読み込まれ方・動き方</th><th>向く内容</th></tr></thead><tbody><tr><th>CLAUDE.md</th><td>常にすべての会話に読み込まれる</td><td>常時適用するプロジェクト標準</td></tr><tr><th>Skills</th><td>必要に応じて読み込まれる（リクエスト駆動）</td><td>タスク固有の専門知識</td></tr><tr><th>サブエージェント</th><td>別のコンテキストで独立して作業し、結果を返す</td><td>切り離したい作業</td></tr><tr><th>フック</th><td>イベント駆動（ファイル保存やツール呼び出しで発火）</td><td>必ず実行したい処理</td></tr><tr><th>MCP サーバー</th><td>外部ツールと連携機能を提供する</td><td>Skills とは別のカテゴリ</td></tr></tbody></table></div><div class="slide-point">組み合わせて使い、すべてを Skills に押し込まない</div></section>
+<section id="s6" class="slide" data-num="6 / 9"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L05</span><div class="slide-title">スキルを共有する 3 つの方法</div></div><div class="slide-divider"></div><ul class="points"><li><strong>リポジトリ</strong>：.claude/skills をコミットし、クローンした人と共有する</li><li><strong>プラグイン</strong>：マーケットプレイスで配布する</li><li><strong>管理対象設定</strong>：エンタープライズ向けで、最も高い優先度。strictKnownMarketplaces で追加できるマーケットプレイスを制限できる</li><li><strong>サブエージェントとの関係</strong>：サブエージェントは、すでに呼び出されているスキルを見られない。カスタムサブエージェントは、skills フィールドに列挙したスキルを起動時に事前読み込みする</li></ul></div><div class="slide-point">tools リストを指定するときは、Skill を含める</div></section>
+<section id="s7" class="slide" data-num="7 / 9"><div class="slide-inner steps-inner-grid"><div class="slide-title-row"><span class="slide-badge">L06</span><div class="slide-title">動かないときは、この順で確かめる</div></div><p class="slide-lead">問題は、トリガーされない・読み込まれない・競合がある・実行時に失敗する、のいずれか</p><div class="slide-divider"></div><div class="steps-flow steps-cards steps-grid"><div class="steps-item"><div class="steps-icon">🧪</div><div class="steps-title">検証</div><div class="steps-desc">claude plugin validate でフロントマターを調べる</div></div><div class="steps-item"><div class="steps-icon">🗣️</div><div class="steps-title">説明</div><div class="steps-desc">トリガーされない原因はほぼ常に description</div></div><div class="steps-item"><div class="steps-icon">📂</div><div class="steps-title">配置</div><div class="steps-desc">名前付きディレクトリの中に、正確に SKILL.md があるか</div></div><div class="steps-item steps-item--outline"><div class="steps-icon">🐞</div><div class="steps-title">デバッグ</div><div class="steps-desc">claude --debug で読み込みエラーを見る</div></div></div></div><div class="slide-point">検証には Claude Code v2.1.233 以降が必要</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>プラグインのスキルが見えないときは /plugin で Installed と Errors を見て、/reload-plugins を実行する。実行時エラーは、依存関係・chmod +x・パス区切り文字を確かめる。</p></aside></section>
+<section id="s8" class="slide" data-num="8 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">作る前に確かめる 4 つ</div></div><div class="slide-divider"></div><ol class="summary-list"><li><strong>候補</strong>：同じことを繰り返し Claude に説明していないか</li><li><strong>説明</strong>：「何をするか」と「いつ使うか」が description に書いてあるか</li><li><strong>置き場所</strong>：常時の標準は CLAUDE.md、タスク固有の知識は Skills、必ず実行したい処理はフックか</li><li><strong>共有</strong>：リポジトリ・プラグイン・管理対象設定のどれで配るか</li></ol></div></section>
+<section id="s9" class="slide" data-num="9 / 9"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/introduction-to-agent-skills" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">表紙（README）</a><span class="src-note"> — 6 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li><li><a href="#" target="_blank" rel="noreferrer">Q&amp;A</a><span class="src-note"> — 内容の確認のための質問と回答</span></li></ul></div></section>
 <div id="slide-counter">1 / 9</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
@@ -3602,6 +3613,7 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
+      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3613,8 +3625,8 @@ html[data-mode='present'] .app-header .app-logo {
   </div>
 </div>
 <script>
-const DECK_TITLE = "Agent Skills 入門（解説スライド）";
-const DECK_MD = "---\ntitle: Agent Skills 入門（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Agent Skills 入門\nsubtitle: Claude Code の Skills を、6 レッスンで理解する（取得日 2026-12-02）\nbadges: [コース, 製品を学ぶ]\n---\n<!-- slide: points -->\n## このコースで学ぶこと\n- **仕組み**：説明で一致したときに、SKILL.md が読み込まれる\n- **作り方**：SKILL.md に名前と説明を書き、複数ファイルに分ける\n- **比較**：CLAUDE.md・サブエージェント・フック・MCP との使い分け\n- **共有と直し方**：リポジトリ・プラグイン・エンタープライズ、トラブルの確認\n> 本文の記載は取得時点のもの。操作は Claude Code の版で変わることがある\n---\n<!-- slide: points -->\n## L01・L02 Skills の基本\n- **置き場所**：個人用は ~/.claude/skills、プロジェクト用は .claude/skills\n- **読み込み**：起動時は名前と説明だけ。一致したら SKILL.md 全体を読む\n- **競合の優先順位**：Enterprise → Personal → Project\n> 本文は、変更が現在のセッションに反映されると書いている\n---\n<!-- slide: points -->\n## L03 設定と複数ファイルスキル\n- **任意の項目**：description が推奨。allowed-tools と model は特に有用\n- **長さ**：SKILL.md は 500 行未満に保つ\n- **分割**：詳しい内容は参照ファイルに分け、必要なときだけ読ませる\n---\n<!-- slide: points -->\n## L04 他の機能との比較\n- **CLAUDE.md**：すべての会話に読み込まれる常時の標準\n- **Skills**：必要なときだけ読み込まれる、タスク固有の知識\n- **サブエージェント**：別の実行コンテキストで作業し、結果を返す\n- **フック**：イベントに応じて発火する。**MCP**：外部ツールとの連携\n---\n<!-- slide: points -->\n## L05 スキルを共有する\n- **リポジトリ**：.claude/skills をコミットすれば、クローンした人が使える\n- **プラグイン**：マーケットプレイスを通じて配布する\n- **エンタープライズ**：必須の基準を組織全体に展開する\n> サブエージェントは、呼び出し済みのスキルを見られない。skills フィールドで渡す\n---\n<!-- slide: points -->\n## L06 トラブルの直し方\n- **最初の確認**：claude plugin validate（Claude Code v2.1.233 以降）\n- **呼ばれない**：説明に、実際の言い回しを足す\n- **読まれない**：SKILL.md の場所と名前を確かめる\n- **実行で失敗**：依存関係・権限（chmod +x）・パスを確かめる\n---\n<!-- slide: summary -->\n## 6 レッスンの流れ\n1. Skills とは：説明で読み込まれる指示のフォルダ\n2. 最初のスキル：SKILL.md の書き方と競合\n3. 設定と分割：任意の項目、500 行未満、参照ファイル\n4. 他の機能との比較：役割で組み合わせる\n5. 共有：3 つの配布方法\n6. トラブル：validate から順に確かめる\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/introduction-to-agent-skills) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 6 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
+const DECK_TITLE = "Agent Skills の紹介（解説スライド）";
+const DECK_MD = "---\ntitle: Agent Skills の紹介（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Agent Skills の紹介\nsubtitle: SKILL.md で、Claude Code にタスクの進め方を教える（取得日 2026-12-02）\nbadges: [コース, 製品を学ぶ]\n---\n<!-- slide: points -->\n## Skills とは：タスクの進め方を、フォルダで教える\nlead: 全 6 レッスン（本文あり）。個人用の PR 説明文スキルを作りながら学ぶ\n- **中身**：フロントマターに名前と説明を持つ SKILL.md を含む、指示のフォルダ\n- **使われ方**：Claude は起動時に名前と説明だけを読み、依頼が説明に一致したときに SKILL.md の全体を読み込む\n- **置き場所**：個人用は ~/.claude/skills、プロジェクト用はリポジトリの .claude/skills\n- **目安**：同じことを繰り返し Claude に説明していたら、それがスキルの候補\npoint: 説明が、使うかどうかの判断の手がかり\nnote: コースのモジュールはカタログ上「レッスン」の 1 つだけ。最後の 1 件（バッジ）は本文がない。\n---\n<!-- slide: steps, layout: grid -->\nbadge: L02\n## 最初のスキル pr-description を作る\nlead: ディレクトリ名はスキル名と一致させる。更新は SKILL.md の編集、削除はディレクトリの削除で、再起動は要らない\n```steps\nstyle: cards\nitems:\n  - icon: \"📁\"\n    title: ディレクトリ\n    desc: mkdir で pr-description を作る\n  - icon: \"📝\"\n    title: SKILL.md\n    desc: フロントマターの name と description を書く\n  - icon: \"📋\"\n    title: 指示\n    desc: 2 つ目のダッシュの組以降が、有効化時に従う内容\n  - icon: \"✅\"\n    title: 試す\n    desc: 依頼が説明に一致すれば読み込まれる\n    tone: outline\n```\npoint: 名前が競合したときの優先順位は、Enterprise、Personal、Project の順\nnote: プラグインのスキルは「/プラグイン名:スキル名」と名前空間化されるため、この順序の外にある。\n---\n<!-- slide: points -->\nbadge: L03\n## フロントマターと、複数ファイルのスキル\n- **推奨は description のみ**：すべて任意。最初の 4 つは name、description、allowed-tools、model\n- **良い説明**：「何をするか」と「いつ使うべきか」に答える。トリガーされないときは、実際の依頼の言い回しに合うキーワードを足す\n- **allowed-tools**：リストしたツールを事前承認する。許可は、呼び出したターンの残りの間だけ有効\n- **プログレッシブディスクロージャー**：必須の指示は SKILL.md に残し、詳細は scripts・references・assets に分ける。SKILL.md は 500 行未満が目安\npoint: スクリプトは、内容をコンテキストに読み込まずに実行できる\nnote: Claude.ai や Claude API にアップロードするときは、name（小文字・数字・ハイフンのみ、最大 64 文字）と description（最大 1,024 文字）が必須。\n---\n<!-- slide: table -->\nbadge: L04\n## Skills と、ほかの機能の違い\n| 機能 | 読み込まれ方・動き方 | 向く内容 |\n|---|---|---|\n| CLAUDE.md | 常にすべての会話に読み込まれる | 常時適用するプロジェクト標準 |\n| Skills | 必要に応じて読み込まれる（リクエスト駆動） | タスク固有の専門知識 |\n| サブエージェント | 別のコンテキストで独立して作業し、結果を返す | 切り離したい作業 |\n| フック | イベント駆動（ファイル保存やツール呼び出しで発火） | 必ず実行したい処理 |\n| MCP サーバー | 外部ツールと連携機能を提供する | Skills とは別のカテゴリ |\npoint: 組み合わせて使い、すべてを Skills に押し込まない\n---\n<!-- slide: points -->\nbadge: L05\n## スキルを共有する 3 つの方法\n- **リポジトリ**：.claude/skills をコミットし、クローンした人と共有する\n- **プラグイン**：マーケットプレイスで配布する\n- **管理対象設定**：エンタープライズ向けで、最も高い優先度。strictKnownMarketplaces で追加できるマーケットプレイスを制限できる\n- **サブエージェントとの関係**：サブエージェントは、すでに呼び出されているスキルを見られない。カスタムサブエージェントは、skills フィールドに列挙したスキルを起動時に事前読み込みする\npoint: tools リストを指定するときは、Skill を含める\n---\n<!-- slide: steps, layout: grid -->\nbadge: L06\n## 動かないときは、この順で確かめる\nlead: 問題は、トリガーされない・読み込まれない・競合がある・実行時に失敗する、のいずれか\n```steps\nstyle: cards\nitems:\n  - icon: \"🧪\"\n    title: 検証\n    desc: claude plugin validate でフロントマターを調べる\n  - icon: \"🗣️\"\n    title: 説明\n    desc: トリガーされない原因はほぼ常に description\n  - icon: \"📂\"\n    title: 配置\n    desc: 名前付きディレクトリの中に、正確に SKILL.md があるか\n  - icon: \"🐞\"\n    title: デバッグ\n    desc: claude --debug で読み込みエラーを見る\n    tone: outline\n```\npoint: 検証には Claude Code v2.1.233 以降が必要\nnote: プラグインのスキルが見えないときは /plugin で Installed と Errors を見て、/reload-plugins を実行する。実行時エラーは、依存関係・chmod +x・パス区切り文字を確かめる。\n---\n<!-- slide: summary -->\n## 作る前に確かめる 4 つ\n1. **候補**：同じことを繰り返し Claude に説明していないか\n2. **説明**：「何をするか」と「いつ使うか」が description に書いてあるか\n3. **置き場所**：常時の標準は CLAUDE.md、タスク固有の知識は Skills、必ず実行したい処理はフックか\n4. **共有**：リポジトリ・プラグイン・管理対象設定のどれで配るか\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/introduction-to-agent-skills) — 取得日 2026-12-02\n- [表紙（README）](../README.md) — 6 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3894,6 +3906,67 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
+
+
+/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
+var notesOpen = false;
+function currentNotesHtml() {
+  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
+  return aside ? aside.innerHTML : '';
+}
+function refreshNotes() {
+  var btn = document.getElementById('notes-toggle');
+  var pop = document.getElementById('notes-popup');
+  if (!btn || !pop) return;
+  var hero = (currentView === 'hero');
+  var html = currentNotesHtml();
+  btn.classList.toggle('is-empty', !html);
+  btn.setAttribute('aria-expanded', String(hero && notesOpen));
+  pop.hidden = !(hero && notesOpen);
+  if (pop.hidden) return;
+  var body = document.getElementById('notes-body');
+  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
+  body.scrollTop = 0;
+  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
+  document.getElementById('notes-prev').disabled = (cur === 0);
+  document.getElementById('notes-next').disabled = (cur === total - 1);
+}
+function toggleNotes() {
+  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
+  if (currentView !== 'hero') {
+    notesOpen = true;
+    currentView = 'hero';
+    applyView();
+    return;
+  }
+  notesOpen = !notesOpen;
+  refreshNotes();
+}
+function closeNotes() {
+  notesOpen = false;
+  refreshNotes();
+}
+var baseUpdate = update;
+update = function () { baseUpdate(); refreshNotes(); };
+var baseApplyView = applyView;
+applyView = function () { baseApplyView(); refreshNotes(); };
+(function () {
+  var pop = document.getElementById('notes-popup');
+  if (pop) {
+    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
+    pop.addEventListener('mousedown', function (e) {
+      if (e.target.closest('button')) e.preventDefault();
+    });
+  }
+})();
+document.addEventListener('keydown', function (e) {
+  var t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
+  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
+});
+refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */

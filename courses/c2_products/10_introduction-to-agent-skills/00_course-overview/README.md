@@ -6,13 +6,12 @@
 - `source_format`: html
 - `retrieved_at`: 2026-12-02
 - `profile`: article
-- `content_type`: 学習・ビジネス
+- `content_type`: 技術・ハウツー
 
 -----
 [toTop](#totoppage)
 ## セクション
 入力の見出しによる区切りです。
-
 - 1 : [L01 Skillsとは？（what-are-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
 - 2 : [L02 最初のスキルを作成する（creating-your-first-skill）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
 - 3 : [L03 設定と複数ファイルスキル（configuration-and-multi-file-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
@@ -23,19 +22,18 @@
 -----
 [toTop](#totoppage)
 ## 概要
-このコースは、Claude Code に作業のやり方を教える Skills を、6 つのレッスンで説明します。Skills は必要なときだけ読み込まれ、CLAUDE.md・サブエージェント・フック・MCP サーバーとは役割が違います。第 1 レッスンは仕組み、第 2 と第 3 レッスンは作り方と複数ファイルの構成、第 4 レッスンは他の機能との比較、第 5 レッスンは共有（リポジトリ・プラグイン・エンタープライズ）、第 6 レッスンは問題の直し方です。本文はテキストと動画の説明で、取得日（2026-12-02）時点の記載です。Claude Code の操作は版によって変わることがあります。
+Claude Code の Skills（SKILL.md を含む指示のフォルダ）を学ぶコース「Agent Skills入門」の、6 レッスン分の原本を連結した資料です。Skills とは何か、置き場所（個人用は ~/.claude/skills、プロジェクト用は .claude/skills）、説明による照合と読み込みを説明します。続いて、最初のスキルの作り方と名前の優先順位（Enterprise、Personal、Project）、フロントマターと allowed-tools、複数ファイル構成を扱います。さらに、CLAUDE.md・サブエージェント・フック・MCP サーバーとの使い分け、共有の 3 つの方法、トラブルシューティングも学びます。画像は URL のリンクのままで、画像の中身は根拠にしていません。
 
 -----
 [toTop](#totoppage)
 ## 生成AIの総括
-### Skills は、必要なときだけ読み込まれる指示のフォルダ
-
+### 説明で選ばれ、必要なときだけ読まれる知識のフォルダ
 - 横断分析：
-  - 仕組み：説明で一致したときに、SKILL.md 全体が読まれる。
-  - 使い分け：常時の標準は CLAUDE.md、タスクの知識は Skills、イベントの処理はフック、外部連携は MCP。
-  - 共有：リポジトリ・プラグイン・エンタープライズの 3 方法を、用途で選ぶ。
-  - 直し方：説明・構造・競合・権限の順に確かめる。
-- 一言まとめ：何度も繰り返す指示を Skill にして、説明を具体的にし、共有の前に検査する。
+  - 読み込みの仕組み：名前と説明だけを先に読み、一致したときに SKILL.md の全体を読み、さらに詳細は別ファイルへ分けるという、必要なときに必要な分だけ読む考え方が L01 から L03 まで一貫している。
+  - 置き場所と優先順位：個人用、プロジェクト用、管理対象設定（Enterprise）と置き場所が分かれ、同名なら Enterprise、Personal、Project の順に優先され、プラグインのスキルは名前空間で別に扱われる。
+  - 他機能との役割分担：常時は CLAUDE.md、必要時は Skills、委任はサブエージェント、イベントはフック、外部ツールは MCP サーバーと分け、組み合わせて使う。
+  - 共有と確認の順序：リポジトリ、プラグイン、管理対象設定で配り、動かないときは validate から症状別に確かめる。説明の書き方がトリガーにも競合にも効く。
+- 一言まとめ：Skill は、説明が依頼と一致したときだけ読み込まれる手順の束で、説明の書き方と置き場所が、使われるかどうかを決める。
 
 -----
 [toTop](#totoppage)

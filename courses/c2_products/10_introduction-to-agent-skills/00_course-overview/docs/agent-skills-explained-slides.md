@@ -1,66 +1,112 @@
 ---
-title: Agent Skills 入門（解説スライド）
+title: Agent Skills の紹介（解説スライド）
 palette: ocean
 purpose: self-study
 ---
 <!-- slide: title -->
-# Agent Skills 入門
-subtitle: Claude Code の Skills を、6 レッスンで理解する（取得日 2026-12-02）
+# Agent Skills の紹介
+subtitle: SKILL.md で、Claude Code にタスクの進め方を教える（取得日 2026-12-02）
 badges: [コース, 製品を学ぶ]
 ---
 <!-- slide: points -->
-## このコースで学ぶこと
-- **仕組み**：説明で一致したときに、SKILL.md が読み込まれる
-- **作り方**：SKILL.md に名前と説明を書き、複数ファイルに分ける
-- **比較**：CLAUDE.md・サブエージェント・フック・MCP との使い分け
-- **共有と直し方**：リポジトリ・プラグイン・エンタープライズ、トラブルの確認
-> 本文の記載は取得時点のもの。操作は Claude Code の版で変わることがある
+## Skills とは：タスクの進め方を、フォルダで教える
+lead: 全 6 レッスン（本文あり）。個人用の PR 説明文スキルを作りながら学ぶ
+- **中身**：フロントマターに名前と説明を持つ SKILL.md を含む、指示のフォルダ
+- **使われ方**：Claude は起動時に名前と説明だけを読み、依頼が説明に一致したときに SKILL.md の全体を読み込む
+- **置き場所**：個人用は ~/.claude/skills、プロジェクト用はリポジトリの .claude/skills
+- **目安**：同じことを繰り返し Claude に説明していたら、それがスキルの候補
+point: 説明が、使うかどうかの判断の手がかり
+note: コースのモジュールはカタログ上「レッスン」の 1 つだけ。最後の 1 件（バッジ）は本文がない。
+---
+<!-- slide: steps, layout: grid -->
+badge: L02
+## 最初のスキル pr-description を作る
+lead: ディレクトリ名はスキル名と一致させる。更新は SKILL.md の編集、削除はディレクトリの削除で、再起動は要らない
+```steps
+style: cards
+items:
+  - icon: "📁"
+    title: ディレクトリ
+    desc: mkdir で pr-description を作る
+  - icon: "📝"
+    title: SKILL.md
+    desc: フロントマターの name と description を書く
+  - icon: "📋"
+    title: 指示
+    desc: 2 つ目のダッシュの組以降が、有効化時に従う内容
+  - icon: "✅"
+    title: 試す
+    desc: 依頼が説明に一致すれば読み込まれる
+    tone: outline
+```
+point: 名前が競合したときの優先順位は、Enterprise、Personal、Project の順
+note: プラグインのスキルは「/プラグイン名:スキル名」と名前空間化されるため、この順序の外にある。
 ---
 <!-- slide: points -->
-## L01・L02 Skills の基本
-- **置き場所**：個人用は ~/.claude/skills、プロジェクト用は .claude/skills
-- **読み込み**：起動時は名前と説明だけ。一致したら SKILL.md 全体を読む
-- **競合の優先順位**：Enterprise → Personal → Project
-> 本文は、変更が現在のセッションに反映されると書いている
+badge: L03
+## フロントマターと、複数ファイルのスキル
+- **推奨は description のみ**：すべて任意。最初の 4 つは name、description、allowed-tools、model
+- **良い説明**：「何をするか」と「いつ使うべきか」に答える。トリガーされないときは、実際の依頼の言い回しに合うキーワードを足す
+- **allowed-tools**：リストしたツールを事前承認する。許可は、呼び出したターンの残りの間だけ有効
+- **プログレッシブディスクロージャー**：必須の指示は SKILL.md に残し、詳細は scripts・references・assets に分ける。SKILL.md は 500 行未満が目安
+point: スクリプトは、内容をコンテキストに読み込まずに実行できる
+note: Claude.ai や Claude API にアップロードするときは、name（小文字・数字・ハイフンのみ、最大 64 文字）と description（最大 1,024 文字）が必須。
+---
+<!-- slide: table -->
+badge: L04
+## Skills と、ほかの機能の違い
+| 機能 | 読み込まれ方・動き方 | 向く内容 |
+|---|---|---|
+| CLAUDE.md | 常にすべての会話に読み込まれる | 常時適用するプロジェクト標準 |
+| Skills | 必要に応じて読み込まれる（リクエスト駆動） | タスク固有の専門知識 |
+| サブエージェント | 別のコンテキストで独立して作業し、結果を返す | 切り離したい作業 |
+| フック | イベント駆動（ファイル保存やツール呼び出しで発火） | 必ず実行したい処理 |
+| MCP サーバー | 外部ツールと連携機能を提供する | Skills とは別のカテゴリ |
+point: 組み合わせて使い、すべてを Skills に押し込まない
 ---
 <!-- slide: points -->
-## L03 設定と複数ファイルスキル
-- **任意の項目**：description が推奨。allowed-tools と model は特に有用
-- **長さ**：SKILL.md は 500 行未満に保つ
-- **分割**：詳しい内容は参照ファイルに分け、必要なときだけ読ませる
+badge: L05
+## スキルを共有する 3 つの方法
+- **リポジトリ**：.claude/skills をコミットし、クローンした人と共有する
+- **プラグイン**：マーケットプレイスで配布する
+- **管理対象設定**：エンタープライズ向けで、最も高い優先度。strictKnownMarketplaces で追加できるマーケットプレイスを制限できる
+- **サブエージェントとの関係**：サブエージェントは、すでに呼び出されているスキルを見られない。カスタムサブエージェントは、skills フィールドに列挙したスキルを起動時に事前読み込みする
+point: tools リストを指定するときは、Skill を含める
 ---
-<!-- slide: points -->
-## L04 他の機能との比較
-- **CLAUDE.md**：すべての会話に読み込まれる常時の標準
-- **Skills**：必要なときだけ読み込まれる、タスク固有の知識
-- **サブエージェント**：別の実行コンテキストで作業し、結果を返す
-- **フック**：イベントに応じて発火する。**MCP**：外部ツールとの連携
----
-<!-- slide: points -->
-## L05 スキルを共有する
-- **リポジトリ**：.claude/skills をコミットすれば、クローンした人が使える
-- **プラグイン**：マーケットプレイスを通じて配布する
-- **エンタープライズ**：必須の基準を組織全体に展開する
-> サブエージェントは、呼び出し済みのスキルを見られない。skills フィールドで渡す
----
-<!-- slide: points -->
-## L06 トラブルの直し方
-- **最初の確認**：claude plugin validate（Claude Code v2.1.233 以降）
-- **呼ばれない**：説明に、実際の言い回しを足す
-- **読まれない**：SKILL.md の場所と名前を確かめる
-- **実行で失敗**：依存関係・権限（chmod +x）・パスを確かめる
+<!-- slide: steps, layout: grid -->
+badge: L06
+## 動かないときは、この順で確かめる
+lead: 問題は、トリガーされない・読み込まれない・競合がある・実行時に失敗する、のいずれか
+```steps
+style: cards
+items:
+  - icon: "🧪"
+    title: 検証
+    desc: claude plugin validate でフロントマターを調べる
+  - icon: "🗣️"
+    title: 説明
+    desc: トリガーされない原因はほぼ常に description
+  - icon: "📂"
+    title: 配置
+    desc: 名前付きディレクトリの中に、正確に SKILL.md があるか
+  - icon: "🐞"
+    title: デバッグ
+    desc: claude --debug で読み込みエラーを見る
+    tone: outline
+```
+point: 検証には Claude Code v2.1.233 以降が必要
+note: プラグインのスキルが見えないときは /plugin で Installed と Errors を見て、/reload-plugins を実行する。実行時エラーは、依存関係・chmod +x・パス区切り文字を確かめる。
 ---
 <!-- slide: summary -->
-## 6 レッスンの流れ
-1. Skills とは：説明で読み込まれる指示のフォルダ
-2. 最初のスキル：SKILL.md の書き方と競合
-3. 設定と分割：任意の項目、500 行未満、参照ファイル
-4. 他の機能との比較：役割で組み合わせる
-5. 共有：3 つの配布方法
-6. トラブル：validate から順に確かめる
+## 作る前に確かめる 4 つ
+1. **候補**：同じことを繰り返し Claude に説明していないか
+2. **説明**：「何をするか」と「いつ使うか」が description に書いてあるか
+3. **置き場所**：常時の標準は CLAUDE.md、タスク固有の知識は Skills、必ず実行したい処理はフックか
+4. **共有**：リポジトリ・プラグイン・管理対象設定のどれで配るか
 ---
 <!-- slide: sources -->
 ## 出典と解説メモ
 - [コースのページ（取得元）](https://academy.claude.com/ja/courses/introduction-to-agent-skills) — 取得日 2026-12-02
-- [解説メモ（README）](../README.md) — 6 レッスンの要点と注意
+- [表紙（README）](../README.md) — 6 レッスンの要点と注意
 - [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用
+- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答
