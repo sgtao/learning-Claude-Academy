@@ -6,36 +6,38 @@
 - `source_format`: html
 - `retrieved_at`: 2026-12-02
 - `profile`: article
-- `content_type`: 学習・ビジネス
+- `content_type`: 技術・ハウツー
 
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : L01 Claudeが選ぶツールを作成する（creating-tools-that-claude-picks）
-- 2 : L02 厳格なツール使用：自分自身の呼び出しを拒否するのをやめる（strict-tool-use）
-- 3 : L03 並列ツール呼び出し：レイテンシを削減する（parallel-tool-calling）
-- 4 : L04 ツール呼び出しのストリーミング: 固まったスピナーとはもうお別れ（streaming-tool-calls）
-- 5 : L05 コード実行：Claudeが自ら書いたコードを実行する（code-execution）
-- 6 : L06 ウェブ検索: 信頼できるサイトからの回答（web-search）
-- 7 : L07 コンピューター操作: APIなしでデスクトップソフトウェアを自動化する（computer-use）
-- 8 : L08 ツール多用型ワークフローのコストを削減する（cut-the-cost-of-tool-heavy-workflows）
-- 9 : L09 自分のツールの修正を始めましょう（next-steps）
+入力の見出しによる区切りです。
+
+- 1 : [L01 Claudeが選ぶツールを作成する（creating-tools-that-claude-picks）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
+- 2 : [L02 厳格なツール使用：自分自身の呼び出しを拒否するのをやめる（strict-tool-use）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
+- 3 : [L03 並列ツール呼び出し：レイテンシを削減する（parallel-tool-calling）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
+- 4 : [L04 ツール呼び出しのストリーミング: 固まったスピナーとはもうお別れ（streaming-tool-calls）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
+- 5 : [L05 コード実行：Claudeが自ら書いたコードを実行する（code-execution）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
+- 6 : [L06 ウェブ検索: 信頼できるサイトからの回答（web-search）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
+- 7 : [L07 コンピューター操作: APIなしでデスクトップソフトウェアを自動化する（computer-use）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
+- 8 : [L08 ツール多用型ワークフローのコストを削減する（cut-the-cost-of-tool-heavy-workflows）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
+- 9 : [L09 自分のツールの修正を始めましょう（next-steps）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
 
 -----
 [toTop](#totoppage)
 ## 概要
-Claude API でツールを使うエージェントを作る人向けに、ツール定義の書き方、厳格なツール使用、並列呼び出し、ストリーミング、Anthropic 提供のツール（コード実行・ウェブ検索・コンピューター操作）、コスト削減を 9 レッスンで扱うコースです。例の多くは架空の会社 Meridian の社内アシスタントです。
+Claude Academy のコース「Messages API を使ったツール使用」の全 9 レッスン（クイズとバッジを除く）を連結した資料です。架空のエンジニアリングコンサルティング会社 Meridian を例に、Claude が正しいツールを選ぶためのツール定義と eval（L01）、入力をスキーマに一致させる strict: true（L02）、並列ツール呼び出し（L03）、ツール呼び出しのストリーミング（L04）を扱います。続いて、Anthropic 側で動くコード実行（L05）とウェブ検索（L06）、API のないソフト向けのコンピューター操作（L07）を学びます。最後に、入力トークンの計測、プログラムによるツール呼び出し、プロンプトキャッシュでコストを下げる方法（L08）と、自分の問題から直す進め方（L09）で締めます。コードと JSON が多く、図（画像）は URL のリンクのままで内容は読めていません。
 
 -----
 [toTop](#totoppage)
 ## 生成AIの総括
-### ツールを使うエージェントを、正確に・速く・安く動かす
+### Claude に見えるのは定義と結果だけ：直す場所は、そこから逆算する
 - 横断分析：
-  - 正確さ：説明文とスキーマを直し、評価で測り、厳格な出力で入力を揃える。
-  - 待ち時間：独立した呼び出しは並列にし、結果は 1 つのメッセージにまとめ、ストリーミングで進み具合を見せる。
-  - 外部のツール：コード実行・ウェブ検索はサーバーツールとして加え、画面操作は隔離と承認を前提に最後の手段とする。
-  - コスト：入力トークンを計測し、キャッシュから始め、依存しない呼び出しだけをスクリプトに移す。
-- 一言まとめ：ツールの問題は、定義・待ち時間・外部実行・コストの 4 つに分け、測ってから直す。
+  - 見えるものが決める：Claude は送った定義と返した結果だけを見る（L01）。そのため、誤ったツール選択は説明文、誤った入力の形はスキーマと strict、画面表示は受け取り方（stream）、コストは再送する中身、と原因の場所が分かれる。
+  - 渡す単位をそろえる：並列では、すべての `tool_use` に対して 1 つの `tool_result` を、1 つのユーザーメッセージで返す（L03）。コード実行ではファイルを `container_upload` ブロックで（L05）、プログラムによるツール呼び出しではコンテナの ID を（L08）、決まった形で渡す。
+  - 実行する主体を見分ける：コード実行・ウェブ検索は Anthropic 側で動き、ハンドラーが要らない（L05・L06）。コンピューター操作は、Claude が要求し、自分のプログラムが実行する（L07）。主体によって、書く部分と、守る部分（専用コンテナ、`confirm`）が変わる。
+  - 測って 1 か所ずつ直す：eval で 14/30 から 26/30（L01）、`usage.input_tokens` で 606 から 47,905（L08）と、数字で効果を確かめる。直すのは、問題のある部分だけで、まず最も悩ませている問題から（L09）。
+- 一言まとめ：Claude が見る定義と結果、そして送り返す形を整え、数字で測りながら、困っている問題から 1 か所ずつ直す。
 
 -----
 [toTop](#totoppage)
