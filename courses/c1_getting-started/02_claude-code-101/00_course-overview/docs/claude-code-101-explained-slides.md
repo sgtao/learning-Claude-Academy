@@ -15,7 +15,7 @@ lead: 全 12 レッスン（本文あり）。最後のクイズと修了バッ�
 - **Claude.ai との違い**：ファイル、ターミナル、コードベース全体に直接アクセスし、Claude Code 自身が作業を実行する
 - **使える場所**：ターミナル、Visual Studio Code、Claude Desktop アプリ、Web、JetBrains IDE
 - **念頭に置く 3 つ**：コンテキスト ウィンドウ、権限はあなたが管理する、ミスをすることもある
-point: 4 つの章を順に進む：仕組み、最初のプロンプト、日常のワークフロー、カスタマイズ
+point: カタログの 4 つのモジュール：Claude Codeとは？、最初のプロンプト、日常のワークフロー、Claude Codeをカスタマイズする
 note: 学習の進め方はコースのカタログ順。レッスンの番号は原本の L01〜L12。
 ---
 <!-- slide: steps, layout: grid -->
@@ -30,7 +30,7 @@ items:
     desc: 依頼を入力する
   - icon: "🔎"
     title: 収集
-    desc: コンテキストを集め、テキストかツール呼び出しを返す
+    desc: Claude がコンテキストを集め、モデルがテキストかツール呼び出しを返す
   - icon: "🛠️"
     title: 行動
     desc: ファイルの編集やコマンドの実行
@@ -49,11 +49,10 @@ badge: L02・L04
 | モード | 動き |
 |---|---|
 | 手動（Manual） | 編集とシェルコマンドの前に許可を求める |
-| 編集を承認（Accept edits） | ファイル編集と mkdir・mv・rm のような一般的なコマンドは確認なし |
+| 編集を承認（Accept edits） | ファイル編集と、mkdir・mv・rm のような一般的なファイルシステムコマンドは確認なし。それ以外は手動と同様 |
 | プランモード（Plan mode） | ソースファイルを編集せずに調査して、行動計画をまとめる |
-| 自動モード（Auto mode） | 取り消し不能・破壊的・環境の外部を対象とする操作を、分類器がブロックする |
-point: Shift + Tab で切り替える。確認をスキップするほど、ミスの発見が難しくなる
-note: 新しいセッションがどのモードで始まるかは、バージョンと設定による。
+| 自動モード（Auto mode） | 通常の権限確認なしで進み、分類器が取り消し不能・破壊的・環境の外部を対象とする操作のブロックを図る |
+point: Shift + Tab で切り替える。新しいセッションの開始モードはバージョンと設定による。確認をスキップするほど、ミスの発見が難しくなる
 ---
 <!-- slide: points -->
 badge: L03・L04
@@ -63,8 +62,8 @@ badge: L03・L04
 - **Windows の PowerShell**：irm https://claude.ai/install.ps1 | iex
 - **起動**：プロジェクトのディレクトリで claude を実行。動かなければ新しいターミナルを開く
 - **最初の依頼**：ステータスバーに plan mode on と出るまで Shift + Tab を押し、できるだけ詳細に書く
+- **Web 版**：claude.ai/code。GitHub リポジトリに限定される
 point: プランを承認する前に、想定していたファイルが挙げられているかを確認する
-note: Web の Claude Code は GitHub リポジトリに限定される。
 ---
 <!-- slide: steps, layout: grid -->
 badge: L05
@@ -115,7 +114,7 @@ badge: L08〜L10
 |---|---|---|
 | CLAUDE.md | すべての会話、毎セッション | プロジェクトのルート、またはユーザーの設定フォルダ |
 | サブエージェント | 独立したコンテキスト ウィンドウで動き、要約を返す | .claude/agents/（プロジェクト）、~/.claude/agents/（全プロジェクト） |
-| Skills | リクエストに一致したときにオンデマンド。読まれるのは名前と説明文 | ホームの .claude/skills（個人）、リポジトリの .claude/skills（プロジェクト） |
+| Skills | 名前と説明文は常にコンテキストにあり、本体はリクエストに一致したときに読み込まれる | ホームの .claude/skills（個人）、リポジトリの .claude/skills（プロジェクト） |
 point: 常に守らせたいことは CLAUDE.md、特定のタスクの専門知識は Skills に書く
 note: CLAUDE.md は最初は無しで始め、準備ができたら /init で生成する。
 ---
@@ -140,5 +139,5 @@ point: 保証したいことはフックに組み込む。/hooks で設定を確
 <!-- slide: sources -->
 ## 出典と解説メモ
 - [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-code-101) — 取得日 2026-12-02
-- [解説メモ（README）](../README.md) — 12 レッスンの要点と注意
+- [解説メモ（README）](../README.md) — コースの概要と総括
 - [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用
