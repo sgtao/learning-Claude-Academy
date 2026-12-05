@@ -3543,6 +3543,17 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
+  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
+    <div class="notes-header">
+      <span class="notes-title" aria-hidden="true">🗒️</span>
+      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
+      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
+      <span id="notes-page" class="notes-page"></span>
+      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
+    </div>
+    <div id="notes-body" class="notes-body"></div>
+  </div>
+  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3573,17 +3584,19 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 10"><div class="slide-inner"><h1>Claude Code 101</h1><p class="subtitle">仕組み・インストール・日常の流れ・拡張（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">旅を始める</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースで学ぶこと</div></div><div class="slide-divider"></div><ul class="points"><li><strong>仕組み</strong>：読む・編集する・実行する・検証する、を目的まで繰り返す</li><li><strong>はじめ方</strong>：権限を決め、プランモードで最初の依頼をする</li><li><strong>日常</strong>：探索・計画・コーディング・コミット、差分でレビュー</li><li><strong>拡張</strong>：CLAUDE.md・サブエージェント・Skills・MCP・フック</li></ul><p class="note">本文の記載は取得時点のもの。インストール方法やプラン名は版と契約で変わる</p></div></section>
-<section id="s3" class="slide" data-num="3 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L01・L02 仕組み</div></div><div class="slide-divider"></div><ul class="points"><li><strong>役割</strong>：ファイルとターミナルに直接触れるエージェント型のツール</li><li><strong>ループ</strong>：プロンプト、情報の収集、行動、結果の検証</li><li><strong>注意</strong>：コンテキストには上限があり、ミスもある</li></ul></div></section>
-<section id="s4" class="slide" data-num="4 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L03・L04 はじめ方</div></div><div class="slide-divider"></div><ul class="points"><li><strong>入り口</strong>：ターミナル、VS Code、JetBrains、デスクトップ、Web</li><li><strong>権限</strong>：Shift + Tab でモードを切り替える</li><li><strong>最初の依頼</strong>：プランモードで計画を出させ、読んでから承認する</li></ul></div></section>
-<section id="s5" class="slide" data-num="5 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L05 探索・計画・コーディング・コミット</div></div><div class="slide-divider"></div><ul class="points"><li><strong>探索</strong>：関連する文脈を Claude に与える</li><li><strong>計画</strong>：成功の基準を決める</li><li><strong>コミット</strong>：差分をレビューしてから次へ進む</li></ul></div></section>
-<section id="s6" class="slide" data-num="6 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L06・L07 コンテキストとレビュー</div></div><div class="slide-divider"></div><ul class="points"><li><strong>圧縮</strong>：/compact で要約、/clear で最初からやり直す</li><li><strong>確認</strong>：/diff で差分を読み、全体が誤れば /rewind で戻す</li><li><strong>レビュー</strong>：/code-review で別の文脈から二つ目の意見を得る</li></ul></div></section>
-<section id="s7" class="slide" data-num="7 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L08・L09 CLAUDE.md とサブエージェント</div></div><div class="slide-divider"></div><ul class="points"><li><strong>CLAUDE.md</strong>：セッションの開始時に読まれるプロジェクトの記憶</li><li><strong>階層</strong>：プロジェクトはチームで、ユーザーは個人の好み</li><li><strong>サブエージェント</strong>：別のコンテキストで作業し、結果だけを返す</li></ul></div></section>
-<section id="s8" class="slide" data-num="8 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L10・L11 Skills と MCP</div></div><div class="slide-divider"></div><ul class="points"><li><strong>Skills</strong>：関係する場面で使われる手順の Markdown</li><li><strong>MCP</strong>：データベースや生産性アプリなど、外部のツールとデータへの接続</li><li><strong>範囲</strong>：Local・User・Project の 3 つ</li></ul></div></section>
-<section id="s9" class="slide" data-num="9 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L12 フック</div></div><div class="slide-divider"></div><ul class="points"><li><strong>必ず実行</strong>：プロンプトに頼らず、決まったタイミングでコマンドを実行する</li><li><strong>例</strong>：編集後の自動フォーマット</li><li><strong>ブロック</strong>：PreToolUse で終了コード 2 を返すと止められる</li></ul></div></section>
-<section id="s10" class="slide" data-num="10 / 10"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-code-101" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 12 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
-<div id="slide-counter">1 / 10</div>
+<section id="s1" class="slide active" data-num="1 / 12"><div class="slide-inner"><h1>Claude Code 101</h1><p class="subtitle">仕組み・インストール・日常の流れ・カスタマイズ（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">入門</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 12"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">Claude Code とは：読み、編集し、実行するエージェント</div></div><p class="slide-lead">全 12 レッスン（本文あり）。最後のクイズと修了バッジには本文がない</p><div class="slide-divider"></div><ul class="points"><li><strong>何をするか</strong>：コードベースの理解、ファイル編集、コマンド実行、開発者ツールとの統合</li><li><strong>Claude.ai との違い</strong>：ファイル、ターミナル、コードベース全体に直接アクセスし、Claude Code 自身が作業を実行する</li><li><strong>使える場所</strong>：ターミナル、Visual Studio Code、Claude Desktop アプリ、Web、JetBrains IDE</li><li><strong>念頭に置く 3 つ</strong>：コンテキスト ウィンドウ、権限はあなたが管理する、ミスをすることもある</li></ul></div><div class="slide-point">4 つの章を順に進む：仕組み、最初のプロンプト、日常のワークフロー、カスタマイズ</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>学習の進め方はコースのカタログ順。レッスンの番号は原本の L01〜L12。</p></aside></section>
+<section id="s3" class="slide" data-num="3 / 12"><div class="slide-inner steps-inner-grid"><div class="slide-title-row"><span class="slide-badge">L02</span><div class="slide-title">エージェンティックループの 5 段階</div></div><p class="slide-lead">結果が完全で検証可能になるまで、ループに戻って再試行する。いつでも追加、中断、誘導ができる</p><div class="slide-divider"></div><div class="steps-flow steps-cards steps-grid"><div class="steps-item"><div class="steps-icon">⌨️</div><div class="steps-title">プロンプト</div><div class="steps-desc">依頼を入力する</div></div><div class="steps-item"><div class="steps-icon">🔎</div><div class="steps-title">収集</div><div class="steps-desc">コンテキストを集め、テキストかツール呼び出しを返す</div></div><div class="steps-item"><div class="steps-icon">🛠️</div><div class="steps-title">行動</div><div class="steps-desc">ファイルの編集やコマンドの実行</div></div><div class="steps-item"><div class="steps-icon">✅</div><div class="steps-title">検証</div><div class="steps-desc">結果を確かめる</div></div><div class="steps-item"><div class="steps-icon">🔁</div><div class="steps-title">終了か再試行</div><div class="steps-desc">達成なら終了、未達ならループへ戻る</div></div></div></div><div class="slide-point">コンテキスト ウィンドウが上限に達すると、会話を自動で圧縮する</div></section>
+<section id="s4" class="slide" data-num="4 / 12"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L02・L04</span><div class="slide-title">4 つの権限モード</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>モード</th><th>動き</th></tr></thead><tbody><tr><th>手動（Manual）</th><td>編集とシェルコマンドの前に許可を求める</td></tr><tr><th>編集を承認（Accept edits）</th><td>ファイル編集と mkdir・mv・rm のような一般的なコマンドは確認なし</td></tr><tr><th>プランモード（Plan mode）</th><td>ソースファイルを編集せずに調査して、行動計画をまとめる</td></tr><tr><th>自動モード（Auto mode）</th><td>取り消し不能・破壊的・環境の外部を対象とする操作を、分類器がブロックする</td></tr></tbody></table></div><div class="slide-point">Shift + Tab で切り替える。確認をスキップするほど、ミスの発見が難しくなる</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>新しいセッションがどのモードで始まるかは、バージョンと設定による。</p></aside></section>
+<section id="s5" class="slide" data-num="5 / 12"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L03・L04</span><div class="slide-title">入れて、プランモードで最初の依頼をする</div></div><div class="slide-divider"></div><ul class="points"><li><strong>前提</strong>：Pro・Max・Ultra・Team・Enterprise のプラン、Claude Console アカウント、またはクラウドプロバイダー経由。無料プランには含まれない</li><li><strong>macOS・Linux・WSL</strong>：curl -fsSL https://claude.ai/install.sh | bash</li><li><strong>Windows の PowerShell</strong>：irm https://claude.ai/install.ps1 | iex</li><li><strong>起動</strong>：プロジェクトのディレクトリで claude を実行。動かなければ新しいターミナルを開く</li><li><strong>最初の依頼</strong>：ステータスバーに plan mode on と出るまで Shift + Tab を押し、できるだけ詳細に書く</li></ul></div><div class="slide-point">プランを承認する前に、想定していたファイルが挙げられているかを確認する</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>Web の Claude Code は GitHub リポジトリに限定される。</p></aside></section>
+<section id="s6" class="slide" data-num="6 / 12"><div class="slide-inner steps-inner-grid"><div class="slide-title-row"><span class="slide-badge">L05</span><div class="slide-title">探索 → 計画 → コーディング → コミット</div></div><p class="slide-lead">最初の 2 つは、ファイルを編集できないプランモードで行うのが最も速い</p><div class="slide-divider"></div><div class="steps-flow steps-cards steps-grid"><div class="steps-item"><div class="steps-icon">🧭</div><div class="steps-title">探索</div><div class="steps-desc">コードベースを読み、関係する所を探す</div></div><div class="steps-item"><div class="steps-icon">📝</div><div class="steps-title">計画</div><div class="steps-desc">コードを書く前に軌道修正する</div></div><div class="steps-item"><div class="steps-icon">⌨️</div><div class="steps-title">コーディング</div><div class="steps-desc">成功基準、ツール、テストスイートを添える</div></div><div class="steps-item"><div class="steps-icon">📌</div><div class="steps-title">コミット</div><div class="steps-desc">サブエージェントのレビュアーに見せ、メッセージを生成させる</div></div></div></div><div class="slide-point">計画を承認するときの「Yes」のオプションが、権限モードを決める</div></section>
+<section id="s7" class="slide" data-num="7 / 12"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L06</span><div class="slide-title">コンテキストを管理する</div></div><div class="slide-divider"></div><ul class="points"><li><strong>占めるもの</strong>：読み込むファイル、実行するコマンド、送るメッセージのすべて</li><li><strong>/compact</strong>：上限に近いが、同じ機能の作業を続けるとき。圧縮では詳細が失われうる</li><li><strong>/clear</strong>：新しい機能を始めるとき。最初からやり直す</li><li><strong>/context</strong>：何が最もスペースを占めているかを確認する</li><li><strong>節約の方法</strong>：具体的に指示する、MCP サーバーを管理する、サブエージェントを使う</li></ul></div><div class="slide-point">セッションをまたいで覚えさせたいことは CLAUDE.md に書く</div></section>
+<section id="s8" class="slide" data-num="8 / 12"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L07</span><div class="slide-title">変更を保持する前の、二度の確認</div></div><div class="slide-divider"></div><ul class="points"><li><strong>/diff で自分が読む 3 点</strong>：頼んでいない変更、弱くなったテスト、新しいパッケージやハードコードされた値</li><li><strong>/code-review</strong>：クリーンなコンテキストの Claude にレビューさせる。依頼しない限り編集せず、報告だけする</li><li><strong>指摘の 3 つの山</strong>：今すぐ修正する、理由を尋ねる、放置する</li><li><strong>/rewind</strong>：変更全体が誤っているとき。パッケージのインストールなど、シェルコマンドだけで変わったファイルは戻らない</li></ul></div><div class="slide-point">変更が大きい、リスクがある、共有する予定のときは、両方のチェックを行う</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>例のサインアップフォームのレビューは 4 件の指摘を返したが、個々の内容は本文に書かれていない。</p></aside></section>
+<section id="s9" class="slide" data-num="9 / 12"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L08〜L10</span><div class="slide-title">記憶と分業：CLAUDE.md・サブエージェント・Skills</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>仕組み</th><th>読み込まれ方</th><th>置き場所・定義</th></tr></thead><tbody><tr><th>CLAUDE.md</th><td>すべての会話、毎セッション</td><td>プロジェクトのルート、またはユーザーの設定フォルダ</td></tr><tr><th>サブエージェント</th><td>独立したコンテキスト ウィンドウで動き、要約を返す</td><td>.claude/agents/（プロジェクト）、~/.claude/agents/（全プロジェクト）</td></tr><tr><th>Skills</th><td>リクエストに一致したときにオンデマンド。読まれるのは名前と説明文</td><td>ホームの .claude/skills（個人）、リポジトリの .claude/skills（プロジェクト）</td></tr></tbody></table></div><div class="slide-point">常に守らせたいことは CLAUDE.md、特定のタスクの専門知識は Skills に書く</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>CLAUDE.md は最初は無しで始め、準備ができたら /init で生成する。</p></aside></section>
+<section id="s10" class="slide" data-num="10 / 12"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L11</span><div class="slide-title">MCP：外部のツールやデータソースにつなぐ</div></div><div class="slide-divider"></div><ul class="points"><li><strong>何か</strong>：Claude Code が外部のツールやデータソースに接続できるようにするオープンスタンダード</li><li><strong>追加</strong>：claude mcp add。種類は HTTP（リモートのサービス）と Stdio（自分のマシン上のローカルプロセス）</li><li><strong>スコープ</strong>：Local、User、Project の 3 つ。Project は .mcp.json をバージョン管理に入れ、全員が同じサーバーを使える</li><li><strong>コンテキスト</strong>：使っていなくても、ツール名と指示が追加される。gh や aws のような CLI があれば、CLI のほうが効率が良い</li></ul></div><div class="slide-point">/mcp で、接続状況の確認と不要なサーバーの無効化ができる</div></section>
+<section id="s11" class="slide" data-num="11 / 12"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L12</span><div class="slide-title">フック：必ず実行させたいことを、仕組みに組み込む</div></div><div class="slide-divider"></div><ul class="points"><li><strong>性質</strong>：ライフサイクルの特定のタイミングでコマンドを実行する。CLAUDE.md の指示と違い、決定論的</li><li><strong>設定</strong>：settings.json で、イベント、マッチャー（任意）、コマンドを指定する</li><li><strong>例</strong>：Edit|Write の後に自動フォーマット（PostToolUse、jq が必要）。sed による編集は、このフックを発火させない</li><li><strong>ブロック</strong>：PreToolUse フックの終了コード 2 でツール呼び出しを止める。0 は通常どおり、それ以外はブロックしないエラー</li></ul></div><div class="slide-point">保証したいことはフックに組み込む。/hooks で設定を確認できる</div></section>
+<section id="s12" class="slide" data-num="12 / 12"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-code-101" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 12 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
+<div id="slide-counter">1 / 12</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
 <div id="overview-grid" class="overview-grid" role="group" aria-label="スライド一覧" hidden></div>
@@ -3603,6 +3616,7 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
+      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3615,7 +3629,7 @@ html[data-mode='present'] .app-header .app-logo {
 </div>
 <script>
 const DECK_TITLE = "Claude Code 101（解説スライド）";
-const DECK_MD = "---\ntitle: Claude Code 101（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Claude Code 101\nsubtitle: 仕組み・インストール・日常の流れ・拡張（取得日 2026-12-02）\nbadges: [コース, 旅を始める]\n---\n<!-- slide: points -->\n## このコースで学ぶこと\n- **仕組み**：読む・編集する・実行する・検証する、を目的まで繰り返す\n- **はじめ方**：権限を決め、プランモードで最初の依頼をする\n- **日常**：探索・計画・コーディング・コミット、差分でレビュー\n- **拡張**：CLAUDE.md・サブエージェント・Skills・MCP・フック\n> 本文の記載は取得時点のもの。インストール方法やプラン名は版と契約で変わる\n---\n<!-- slide: points -->\n## L01・L02 仕組み\n- **役割**：ファイルとターミナルに直接触れるエージェント型のツール\n- **ループ**：プロンプト、情報の収集、行動、結果の検証\n- **注意**：コンテキストには上限があり、ミスもある\n---\n<!-- slide: points -->\n## L03・L04 はじめ方\n- **入り口**：ターミナル、VS Code、JetBrains、デスクトップ、Web\n- **権限**：Shift + Tab でモードを切り替える\n- **最初の依頼**：プランモードで計画を出させ、読んでから承認する\n---\n<!-- slide: points -->\n## L05 探索・計画・コーディング・コミット\n- **探索**：関連する文脈を Claude に与える\n- **計画**：成功の基準を決める\n- **コミット**：差分をレビューしてから次へ進む\n---\n<!-- slide: points -->\n## L06・L07 コンテキストとレビュー\n- **圧縮**：/compact で要約、/clear で最初からやり直す\n- **確認**：/diff で差分を読み、全体が誤れば /rewind で戻す\n- **レビュー**：/code-review で別の文脈から二つ目の意見を得る\n---\n<!-- slide: points -->\n## L08・L09 CLAUDE.md とサブエージェント\n- **CLAUDE.md**：セッションの開始時に読まれるプロジェクトの記憶\n- **階層**：プロジェクトはチームで、ユーザーは個人の好み\n- **サブエージェント**：別のコンテキストで作業し、結果だけを返す\n---\n<!-- slide: points -->\n## L10・L11 Skills と MCP\n- **Skills**：関係する場面で使われる手順の Markdown\n- **MCP**：データベースや生産性アプリなど、外部のツールとデータへの接続\n- **範囲**：Local・User・Project の 3 つ\n---\n<!-- slide: points -->\n## L12 フック\n- **必ず実行**：プロンプトに頼らず、決まったタイミングでコマンドを実行する\n- **例**：編集後の自動フォーマット\n- **ブロック**：PreToolUse で終了コード 2 を返すと止められる\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-code-101) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 12 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
+const DECK_MD = "---\ntitle: Claude Code 101（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Claude Code 101\nsubtitle: 仕組み・インストール・日常の流れ・カスタマイズ（取得日 2026-12-02）\nbadges: [コース, 入門]\n---\n<!-- slide: points -->\n## Claude Code とは：読み、編集し、実行するエージェント\nlead: 全 12 レッスン（本文あり）。最後のクイズと修了バッジには本文がない\n- **何をするか**：コードベースの理解、ファイル編集、コマンド実行、開発者ツールとの統合\n- **Claude.ai との違い**：ファイル、ターミナル、コードベース全体に直接アクセスし、Claude Code 自身が作業を実行する\n- **使える場所**：ターミナル、Visual Studio Code、Claude Desktop アプリ、Web、JetBrains IDE\n- **念頭に置く 3 つ**：コンテキスト ウィンドウ、権限はあなたが管理する、ミスをすることもある\npoint: 4 つの章を順に進む：仕組み、最初のプロンプト、日常のワークフロー、カスタマイズ\nnote: 学習の進め方はコースのカタログ順。レッスンの番号は原本の L01〜L12。\n---\n<!-- slide: steps, layout: grid -->\nbadge: L02\n## エージェンティックループの 5 段階\nlead: 結果が完全で検証可能になるまで、ループに戻って再試行する。いつでも追加、中断、誘導ができる\n```steps\nstyle: cards\nitems:\n  - icon: \"⌨️\"\n    title: プロンプト\n    desc: 依頼を入力する\n  - icon: \"🔎\"\n    title: 収集\n    desc: コンテキストを集め、テキストかツール呼び出しを返す\n  - icon: \"🛠️\"\n    title: 行動\n    desc: ファイルの編集やコマンドの実行\n  - icon: \"✅\"\n    title: 検証\n    desc: 結果を確かめる\n  - icon: \"🔁\"\n    title: 終了か再試行\n    desc: 達成なら終了、未達ならループへ戻る\n```\npoint: コンテキスト ウィンドウが上限に達すると、会話を自動で圧縮する\n---\n<!-- slide: table -->\nbadge: L02・L04\n## 4 つの権限モード\n| モード | 動き |\n|---|---|\n| 手動（Manual） | 編集とシェルコマンドの前に許可を求める |\n| 編集を承認（Accept edits） | ファイル編集と mkdir・mv・rm のような一般的なコマンドは確認なし |\n| プランモード（Plan mode） | ソースファイルを編集せずに調査して、行動計画をまとめる |\n| 自動モード（Auto mode） | 取り消し不能・破壊的・環境の外部を対象とする操作を、分類器がブロックする |\npoint: Shift + Tab で切り替える。確認をスキップするほど、ミスの発見が難しくなる\nnote: 新しいセッションがどのモードで始まるかは、バージョンと設定による。\n---\n<!-- slide: points -->\nbadge: L03・L04\n## 入れて、プランモードで最初の依頼をする\n- **前提**：Pro・Max・Ultra・Team・Enterprise のプラン、Claude Console アカウント、またはクラウドプロバイダー経由。無料プランには含まれない\n- **macOS・Linux・WSL**：curl -fsSL https://claude.ai/install.sh | bash\n- **Windows の PowerShell**：irm https://claude.ai/install.ps1 | iex\n- **起動**：プロジェクトのディレクトリで claude を実行。動かなければ新しいターミナルを開く\n- **最初の依頼**：ステータスバーに plan mode on と出るまで Shift + Tab を押し、できるだけ詳細に書く\npoint: プランを承認する前に、想定していたファイルが挙げられているかを確認する\nnote: Web の Claude Code は GitHub リポジトリに限定される。\n---\n<!-- slide: steps, layout: grid -->\nbadge: L05\n## 探索 → 計画 → コーディング → コミット\nlead: 最初の 2 つは、ファイルを編集できないプランモードで行うのが最も速い\n```steps\nstyle: cards\nitems:\n  - icon: \"🧭\"\n    title: 探索\n    desc: コードベースを読み、関係する所を探す\n  - icon: \"📝\"\n    title: 計画\n    desc: コードを書く前に軌道修正する\n  - icon: \"⌨️\"\n    title: コーディング\n    desc: 成功基準、ツール、テストスイートを添える\n  - icon: \"📌\"\n    title: コミット\n    desc: サブエージェントのレビュアーに見せ、メッセージを生成させる\n```\npoint: 計画を承認するときの「Yes」のオプションが、権限モードを決める\n---\n<!-- slide: points -->\nbadge: L06\n## コンテキストを管理する\n- **占めるもの**：読み込むファイル、実行するコマンド、送るメッセージのすべて\n- **/compact**：上限に近いが、同じ機能の作業を続けるとき。圧縮では詳細が失われうる\n- **/clear**：新しい機能を始めるとき。最初からやり直す\n- **/context**：何が最もスペースを占めているかを確認する\n- **節約の方法**：具体的に指示する、MCP サーバーを管理する、サブエージェントを使う\npoint: セッションをまたいで覚えさせたいことは CLAUDE.md に書く\n---\n<!-- slide: points -->\nbadge: L07\n## 変更を保持する前の、二度の確認\n- **/diff で自分が読む 3 点**：頼んでいない変更、弱くなったテスト、新しいパッケージやハードコードされた値\n- **/code-review**：クリーンなコンテキストの Claude にレビューさせる。依頼しない限り編集せず、報告だけする\n- **指摘の 3 つの山**：今すぐ修正する、理由を尋ねる、放置する\n- **/rewind**：変更全体が誤っているとき。パッケージのインストールなど、シェルコマンドだけで変わったファイルは戻らない\npoint: 変更が大きい、リスクがある、共有する予定のときは、両方のチェックを行う\nnote: 例のサインアップフォームのレビューは 4 件の指摘を返したが、個々の内容は本文に書かれていない。\n---\n<!-- slide: table -->\nbadge: L08〜L10\n## 記憶と分業：CLAUDE.md・サブエージェント・Skills\n| 仕組み | 読み込まれ方 | 置き場所・定義 |\n|---|---|---|\n| CLAUDE.md | すべての会話、毎セッション | プロジェクトのルート、またはユーザーの設定フォルダ |\n| サブエージェント | 独立したコンテキスト ウィンドウで動き、要約を返す | .claude/agents/（プロジェクト）、~/.claude/agents/（全プロジェクト） |\n| Skills | リクエストに一致したときにオンデマンド。読まれるのは名前と説明文 | ホームの .claude/skills（個人）、リポジトリの .claude/skills（プロジェクト） |\npoint: 常に守らせたいことは CLAUDE.md、特定のタスクの専門知識は Skills に書く\nnote: CLAUDE.md は最初は無しで始め、準備ができたら /init で生成する。\n---\n<!-- slide: points -->\nbadge: L11\n## MCP：外部のツールやデータソースにつなぐ\n- **何か**：Claude Code が外部のツールやデータソースに接続できるようにするオープンスタンダード\n- **追加**：claude mcp add。種類は HTTP（リモートのサービス）と Stdio（自分のマシン上のローカルプロセス）\n- **スコープ**：Local、User、Project の 3 つ。Project は .mcp.json をバージョン管理に入れ、全員が同じサーバーを使える\n- **コンテキスト**：使っていなくても、ツール名と指示が追加される。gh や aws のような CLI があれば、CLI のほうが効率が良い\npoint: /mcp で、接続状況の確認と不要なサーバーの無効化ができる\n---\n<!-- slide: points -->\nbadge: L12\n## フック：必ず実行させたいことを、仕組みに組み込む\n- **性質**：ライフサイクルの特定のタイミングでコマンドを実行する。CLAUDE.md の指示と違い、決定論的\n- **設定**：settings.json で、イベント、マッチャー（任意）、コマンドを指定する\n- **例**：Edit|Write の後に自動フォーマット（PostToolUse、jq が必要）。sed による編集は、このフックを発火させない\n- **ブロック**：PreToolUse フックの終了コード 2 でツール呼び出しを止める。0 は通常どおり、それ以外はブロックしないエラー\npoint: 保証したいことはフックに組み込む。/hooks で設定を確認できる\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-code-101) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 12 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3895,6 +3909,67 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
+
+
+/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
+var notesOpen = false;
+function currentNotesHtml() {
+  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
+  return aside ? aside.innerHTML : '';
+}
+function refreshNotes() {
+  var btn = document.getElementById('notes-toggle');
+  var pop = document.getElementById('notes-popup');
+  if (!btn || !pop) return;
+  var hero = (currentView === 'hero');
+  var html = currentNotesHtml();
+  btn.classList.toggle('is-empty', !html);
+  btn.setAttribute('aria-expanded', String(hero && notesOpen));
+  pop.hidden = !(hero && notesOpen);
+  if (pop.hidden) return;
+  var body = document.getElementById('notes-body');
+  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
+  body.scrollTop = 0;
+  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
+  document.getElementById('notes-prev').disabled = (cur === 0);
+  document.getElementById('notes-next').disabled = (cur === total - 1);
+}
+function toggleNotes() {
+  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
+  if (currentView !== 'hero') {
+    notesOpen = true;
+    currentView = 'hero';
+    applyView();
+    return;
+  }
+  notesOpen = !notesOpen;
+  refreshNotes();
+}
+function closeNotes() {
+  notesOpen = false;
+  refreshNotes();
+}
+var baseUpdate = update;
+update = function () { baseUpdate(); refreshNotes(); };
+var baseApplyView = applyView;
+applyView = function () { baseApplyView(); refreshNotes(); };
+(function () {
+  var pop = document.getElementById('notes-popup');
+  if (pop) {
+    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
+    pop.addEventListener('mousedown', function (e) {
+      if (e.target.closest('button')) e.preventDefault();
+    });
+  }
+})();
+document.addEventListener('keydown', function (e) {
+  var t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
+  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
+});
+refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */
