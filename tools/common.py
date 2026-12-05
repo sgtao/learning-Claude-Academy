@@ -117,10 +117,31 @@ def body_of(md_path):
     return t
 
 
+# 2026-12-05 決定：LLM 用プロンプト（12）の字数の上限を、スキルの 2000 字から 6000 字に緩める（2000 字では、コースの要点・
+# コードの形・使い分けの判断を知識に入れ切れず、reviewer の指摘が毎回動いたため。数字は仮。決めたのはユーザー、数字は私の仮置き）。
+# スキル側（plugins の check_docs.py）は変えず、写しの上限の 1 行だけを書き換えたものを検査に使う。
+SYSTEM_PROMPT_LIMIT = 6000
+LIMIT_LINE_RE = re.compile(r"(?m)^LIMIT_SYSTEM_PROMPT = \d+$")
+CHECKER_COPY = ROOT / ".work" / "checker"
+
+
 def find_checker():
-    """ced-craft-explanation-docs の check_docs.py の、いちばん新しい版を探す。"""
+    """ced-craft-explanation-docs の check_docs.py の、いちばん新しい版の写し（12 の字数の上限だけ緩めたもの）を返す。
+    スキルの scripts/ をそのまま写し（_common.py などを読むため）、LIMIT_SYSTEM_PROMPT の行だけ書き換える。
+    上限の行が見つからなければ（スキルの版が変わった）、写さずにもとのファイルを返す。"""
     c = sorted(glob.glob(str(Path.home() / ".claude/plugins/cache/ced-skills/ced-skills/*/ced-craft-explanation-docs/scripts/check_docs.py")))
-    return c[-1] if c else None
+    if not c:
+        return None
+    src = Path(c[-1])
+    text = src.read_text(encoding="utf-8")
+    if not LIMIT_LINE_RE.search(text):
+        return str(src)
+    CHECKER_COPY.mkdir(parents=True, exist_ok=True)
+    for f in src.parent.glob("*.py"):
+        shutil.copy2(f, CHECKER_COPY / f.name)
+    dst = CHECKER_COPY / "check_docs.py"
+    dst.write_text(LIMIT_LINE_RE.sub(f"LIMIT_SYSTEM_PROMPT = {SYSTEM_PROMPT_LIMIT}", text, count=1), encoding="utf-8")
+    return str(dst)
 
 
 def run_py(script, *args):

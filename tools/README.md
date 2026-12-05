@@ -22,6 +22,7 @@
 | `test_regen.py` | 新しいページ（scaffold.py の出力の形）を `page_readme.py` が、このリポジトリの形（「## 本文」の行は原本へのリンクだけ、01_source.md に toTop の区切り）にすること。何度でも同じで、すでに直したページは変えないこと。表紙のセクション一覧の `./01_source.md#…` を参照 URL に直すこと。台帳を LF のまま書くこと | `page_readme.py` を直したあと |
 | `compare_memo.py <現行> <新版>` | 現行と作り直した解説メモ・Q&A を機械で比べる（行数・字数・見出し・原本のコード名と数字の拾い方・原本に無い数字）。原本に無い数字があれば終了コード 1 | 解説メモを作り直したとき |
 | `test_compare_memo.py` | `compare_memo.py` の検査（原本に無い数字・コード名の取りこぼし・ファイルの欠けを、わざと壊した入力で報告できること） | `compare_memo.py` を直したあと |
+| `test_prompt_limit.py` | LLM 用プロンプト（12）の字数の上限の緩和（`common.SYSTEM_PROMPT_LIMIT`＝6000 字。`find_checker()` が返す check_docs の写しは、上限の行だけがスキルと違う。上限の内側は通り、上限を超えると不合格になること） | `find_checker()` や上限を直したあと |
 | `memo.py groups [STEP]` | ステップごとの「まとまり」の名前だけの一覧 | 何があるか見たいとき |
 | `memo.py pages [STEP] GROUP` / `pages -a [STEP]` | まとまりの中のページ（解説メモ）の一覧。`-a` は全ページ（STEP を付けるとそのステップだけ） | 読むページを探すとき |
 | `memo.py info PAGE [--json]` | 表紙 `README.md` のフロントマター（題名・URL・取得日など。無いページは原本の frontmatter） | ページの素性を確かめるとき |
