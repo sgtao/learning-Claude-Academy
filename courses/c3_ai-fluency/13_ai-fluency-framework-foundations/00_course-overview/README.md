@@ -13,36 +13,36 @@
 ## セクション
 入力の見出しによる区切りです。
 
-- 1 : L01 AI活用力入門（introduction-to-ai-fluency）
-- 2 : L02 なぜAI活用力が必要なのか？（why-do-we-need-ai-fluency）
-- 3 : L03 4D フレームワーク（the-4d-framework）
-- 4 : L04 生成 AI の基礎（generative-ai-fundamentals）
-- 5 : L05 生成 AI の能力と限界（capabilities-limitations）
-- 6 : L06 委任力 (Delegation) を詳しく見る（a-closer-look-at-delegation）
-- 7 : L07 プロジェクト計画と委任力（project-planning-and-delegation）
-- 8 : L08 記述力 (Description) を詳しく見る（a-closer-look-at-description）
-- 9 : L09 効果的なプロンプティング技法（effective-prompting-techniques）
-- 10 : L10 評価力 (Discernment) を詳しく見る（a-closer-look-at-discernment）
-- 11 : L11 記述・評価のループ（the-description-discernment-loop）
-- 12 : L12 倫理的責任 (Diligence) を詳しく見る（a-closer-look-at-diligence）
-- 13 : L13 まとめ（conclusion）
-- 14 : L14 追加アクティビティ（additional-activities）
+- 1 : [L01 AI活用力入門（introduction-to-ai-fluency）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 2 : [L02 なぜAI活用力が必要なのか？（why-do-we-need-ai-fluency）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 3 : [L03 4D フレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 4 : [L04 生成 AI の基礎（generative-ai-fundamentals）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 5 : [L05 生成 AI の能力と限界（capabilities-limitations）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 6 : [L06 委任力 (Delegation) を詳しく見る（a-closer-look-at-delegation）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 7 : [L07 プロジェクト計画と委任力（project-planning-and-delegation）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 8 : [L08 記述力 (Description) を詳しく見る（a-closer-look-at-description）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 9 : [L09 効果的なプロンプティング技法（effective-prompting-techniques）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 10 : [L10 評価力 (Discernment) を詳しく見る（a-closer-look-at-discernment）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 11 : [L11 記述・評価のループ（the-description-discernment-loop）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 12 : [L12 倫理的責任 (Diligence) を詳しく見る（a-closer-look-at-diligence）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 13 : [L13 まとめ（conclusion）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
+- 14 : [L14 追加アクティビティ（additional-activities）](https://academy.claude.com/ja/courses/ai-fluency-framework-foundations)
 
 -----
 [toTop](#totoppage)
 ## 概要
-AI 技術を学ぶだけでなく、AI との有意義な協働を発展させるコースです。AI活用力を、効果的、効率的、倫理的かつ安全に AI と協働する能力と位置づけ、関わり方を自動化・拡張・自律の 3 つに分けます。中核は 4D、委任力 (Delegation)・記述力 (Description)・評価力 (Discernment)・倫理的責任 (Diligence) です。14 のレッスンで、全体像、生成 AI の基礎と限界、4D の解説と演習、プロジェクトでの実践、まとめを学びます。所要時間は台帳（ledger.csv）で 240 分（4 時間）で、原本に合計の記載はありません。L04 は本文 262 字の薄いレッスンです。本文は動画や画像の中身を含みません。
+AI 技術を学ぶだけでなく、AI と効果的、効率的、倫理的かつ安全に協働する力（AI活用力）を育てるコースの、14 レッスンの本文を連結したものです。AI との関わり方（自動化・拡張・自律）と、中核の 4 つの能力「4D」（委任力・記述力・評価力・倫理的責任）を紹介し、生成 AI の基礎と限界、委任の計画、プロンプト技法、成果物・プロセス・パフォーマンスの評価、記述・評価のループ、倫理的責任声明を、Claude との演習で実践します。最後に 4D を振り返り、追加アクティビティで練習を続けます。注意：変換は direct のため図や画像は再現されておらず、クイズと修了バッジの本文はありません。
 
 -----
 [toTop](#totoppage)
 ## 生成AIの総括
-### 4D は、任せる・伝える・確かめる・責任を持つ、という一巡の流れ
+### 4D を、3 つの関わり方に共通する型として身につけるコース
 - 横断分析：
-  - 役割の分担：人間は目標、判断、創造性、倫理的監督を担い、AI は補完的な強みを担う。L05・L06・L11 に共通する考え方である。
-  - 双方向のパートナー：AI をデータベースや自動販売機ではなく、対話の相手として扱う。記述と評価の往復が、成果の質を決める。
-  - 実践による習得：委任計画、プロンプトの改善、専門分野での評価、倫理的責任声明と、各能力に Claude との演習が付く。
-  - 持続性：特定の製品や技法に頼らず、AI が進化しても通用する枠組みを目標にする。
-- 一言まとめ：4D は、AI に何を任せ、どう伝え、どう確かめ、誰が責任を持つかを、繰り返し練習して身につける枠組みである。
+  - 同じ軸での対応：記述の 3 つ（成果物・プロセス・パフォーマンス）と評価の 3 つが同じ名前で対になり、伝える側と確かめる側が同じ軸でそろいます。
+  - 人間が担う部分：分担の決定（委任）、最終決定と責任（統合する、倫理的責任）は人間の役割とされ、AI は強みを組み合わせる相手です。
+  - 導入の順序：用語は、L01 で名前、L03 で定義、L06〜L12 で能力ごとの詳細、L13 で言い直し、の順に現れます。
+  - 実践への接続：各レッスンは演習と問いで終わり、L07 で作る計画が L11 の実行と L12 の声明へつながります。
+- 一言まとめ：4D は、AI にどこまで任せ、どう伝え、どう確かめ、どう責任を持つかを、能力ごとに分けて身につける枠組みです。
 
 -----
 [toTop](#totoppage)
