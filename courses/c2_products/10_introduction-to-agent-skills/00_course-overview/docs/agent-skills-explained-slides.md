@@ -1,10 +1,10 @@
 ---
-title: Agent Skills の紹介（解説スライド）
+title: Agent Skills入門（解説スライド）
 palette: ocean
 purpose: self-study
 ---
 <!-- slide: title -->
-# Agent Skills の紹介
+# Agent Skills入門
 subtitle: SKILL.md で、Claude Code にタスクの進め方を教える（取得日 2026-12-02）
 badges: [コース, 製品を学ぶ]
 ---
@@ -36,7 +36,7 @@ items:
     desc: 2 つ目のダッシュの組以降が、有効化時に従う内容
   - icon: "✅"
     title: 試す
-    desc: 依頼が説明に一致すれば読み込まれる
+    desc: ブランチで変更をコミットしてから、依頼が説明に一致すれば読み込まれるかを確かめる
     tone: outline
 ```
 point: 名前が競合したときの優先順位は、Enterprise、Personal、Project の順
@@ -60,7 +60,7 @@ badge: L04
 | CLAUDE.md | 常にすべての会話に読み込まれる | 常時適用するプロジェクト標準 |
 | Skills | 必要に応じて読み込まれる（リクエスト駆動） | タスク固有の専門知識 |
 | サブエージェント | 別のコンテキストで独立して作業し、結果を返す | 切り離したい作業 |
-| フック | イベント駆動（ファイル保存やツール呼び出しで発火） | 必ず実行したい処理 |
+| フック | イベント駆動（ファイル保存やツール呼び出しで発火） | ファイル保存のたびの処理、ツール呼び出し前の検証、自動化された副作用 |
 | MCP サーバー | 外部ツールと連携機能を提供する | Skills とは別のカテゴリ |
 point: 組み合わせて使い、すべてを Skills に押し込まない
 ---
@@ -71,37 +71,40 @@ badge: L05
 - **プラグイン**：マーケットプレイスで配布する
 - **管理対象設定**：エンタープライズ向けで、最も高い優先度。strictKnownMarketplaces で追加できるマーケットプレイスを制限できる
 - **サブエージェントとの関係**：サブエージェントは、すでに呼び出されているスキルを見られない。カスタムサブエージェントは、skills フィールドに列挙したスキルを起動時に事前読み込みする
-point: tools リストを指定するときは、Skill を含める
+point: tools リストを指定するときは、Skill を含めると、一覧にないスキルも呼び出せる
 ---
 <!-- slide: steps, layout: grid -->
 badge: L06
-## 動かないときは、この順で確かめる
-lead: 問題は、トリガーされない・読み込まれない・競合がある・実行時に失敗する、のいずれか
+## 動かないときは、最初に validate、その後は症状別
+lead: 問題は、トリガーされない・読み込まれない・競合がある・実行時に失敗する、のいずれか。最初に claude plugin validate でフロントマターを調べる
 ```steps
 style: cards
 items:
-  - icon: "🧪"
-    title: 検証
-    desc: claude plugin validate でフロントマターを調べる
   - icon: "🗣️"
-    title: 説明
-    desc: トリガーされない原因はほぼ常に description
+    title: トリガーされない
+    desc: description を改善し、実際の依頼の言い回しに合うトリガーフレーズを足す
   - icon: "📂"
-    title: 配置
-    desc: 名前付きディレクトリの中に、正確に SKILL.md があるか
+    title: 読み込まれない
+    desc: パス、ファイル名、YAML 構文を確かめる。claude --debug で読み込みエラーを見る
+  - icon: "🙈"
+    title: 隠れている
+    desc: 優先順位の階層を確かめ、必要なら名前を変える
+  - icon: "🔌"
+    title: プラグインのスキルが見えない
+    desc: /plugin でエラーを確かめ、/reload-plugins を実行する
   - icon: "🐞"
-    title: デバッグ
-    desc: claude --debug で読み込みエラーを見る
+    title: 実行時に失敗する
+    desc: 依存関係、chmod +x、パス区切り文字を確かめる
     tone: outline
 ```
 point: 検証には Claude Code v2.1.233 以降が必要
-note: プラグインのスキルが見えないときは /plugin で Installed と Errors を見て、/reload-plugins を実行する。実行時エラーは、依存関係・chmod +x・パス区切り文字を確かめる。
+note: 誤ったスキルが使われるときは、description 同士をもっと明確に区別する。
 ---
 <!-- slide: summary -->
 ## 作る前に確かめる 4 つ
 1. **候補**：同じことを繰り返し Claude に説明していないか
 2. **説明**：「何をするか」と「いつ使うか」が description に書いてあるか
-3. **置き場所**：常時の標準は CLAUDE.md、タスク固有の知識は Skills、必ず実行したい処理はフックか
+3. **置き場所**：常時の標準は CLAUDE.md、タスク固有の知識は Skills、保存のたびの処理や呼び出し前の検証はフックか
 4. **共有**：リポジトリ・プラグイン・管理対象設定のどれで配るか
 ---
 <!-- slide: sources -->
