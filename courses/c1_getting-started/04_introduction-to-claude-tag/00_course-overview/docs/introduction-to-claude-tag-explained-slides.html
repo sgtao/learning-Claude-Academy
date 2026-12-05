@@ -3543,6 +3543,17 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
+  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
+    <div class="notes-header">
+      <span class="notes-title" aria-hidden="true">🗒️</span>
+      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
+      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
+      <span id="notes-page" class="notes-page"></span>
+      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
+    </div>
+    <div id="notes-body" class="notes-body"></div>
+  </div>
+  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3573,17 +3584,16 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 10"><div class="slide-inner"><h1>Claude Tag 入門</h1><p class="subtitle">Slack で動く Claude の使い方（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">旅を始める</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースで学ぶこと</div></div><div class="slide-divider"></div><ul class="points"><li><strong>場所</strong>：DM・パブリック・プライベートチャンネルの違い</li><li><strong>学び</strong>：メモリとチャンネルの指示で、Claude の作業を改善する</li><li><strong>任せ方</strong>：タグなしの返信、ルーチン、アウトカムで書く依頼</li></ul><p class="note">本文の記載は取得時点のもの。Slack の画面と管理者の設定は変わることがある</p></div></section>
-<section id="s3" class="slide" data-num="3 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L01・L02 はじめの一歩</div></div><div class="slide-divider"></div><ul class="points"><li><strong>常駐</strong>：@Claude と書くと、スレッドで返信する</li><li><strong>DM</strong>：自分のアカウントで、自分だけに見える作業をする</li><li><strong>学び</strong>：DM で学んだことは、そのDMに留まる</li></ul></div></section>
-<section id="s4" class="slide" data-num="4 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L03・L04 チャンネルの範囲</div></div><div class="slide-divider"></div><ul class="points"><li><strong>パブリック</strong>：チームのツールに接続でき、全員が振る舞いを形作る</li><li><strong>権限</strong>：Claude 自身のアカウントが許可された範囲だけ</li><li><strong>プライベート</strong>：メンバーだけに閉じ、学びもそのチャンネルに残る</li></ul></div></section>
-<section id="s5" class="slide" data-num="5 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L05 場所の選び方</div></div><div class="slide-divider"></div><ul class="points"><li><strong>原則</strong>：チームメイトに尋ねる場所と同じ場所で、Claude にも頼む</li><li><strong>迷ったら</strong>：複数の場所が当てはまる場合は、パブリックを選ぶ</li><li><strong>確認</strong>：ここから何にアクセスできるかを、Claude に尋ねる</li></ul></div></section>
-<section id="s6" class="slide" data-num="6 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L06 メモリと指示</div></div><div class="slide-divider"></div><ul class="points"><li><strong>メモリ</strong>：Claude が書き留める学び。メッセージで直せる</li><li><strong>指示</strong>：担当者が書くルール。すべてのスレッドに適用される</li><li><strong>食い違い</strong>：指示に従う。変更は新しいスレッドで試す</li></ul></div></section>
-<section id="s7" class="slide" data-num="7 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L07 タグなしの返信</div></div><div class="slide-divider"></div><ul class="points"><li><strong>仕組み</strong>：Claude はチャンネルを読み、参加するかを判断する</li><li><strong>設定</strong>：返信すべきメッセージを、チャンネルに一文で伝える</li><li><strong>絞り込み</strong>：うるさいときは、返信の範囲を具体的にする</li></ul></div></section>
-<section id="s8" class="slide" data-num="8 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L08 ルーチン</div></div><div class="slide-divider"></div><ul class="points"><li><strong>内容</strong>：何を読み、何を投稿し、いつ行うかを一度伝える</li><li><strong>管理</strong>：ルーチンはチャンネルに属し、誰でも一覧・変更・停止できる</li><li><strong>静かな日</strong>：何もない日には、投稿しない</li></ul></div></section>
-<section id="s9" class="slide" data-num="9 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L09・L10 依頼と任せる範囲</div></div><div class="slide-divider"></div><ul class="points"><li><strong>依頼</strong>：目標、入力、確認の方法、優先事項、結果の形を書く</li><li><strong>任せ方</strong>：検証を重ね、信頼を一歩ずつ広げる</li><li><strong>確認</strong>：結果は、引用されたリンクと照らし合わせてから使う</li></ul></div></section>
-<section id="s10" class="slide" data-num="10 / 10"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/introduction-to-claude-tag" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 11 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
-<div id="slide-counter">1 / 10</div>
+<section id="s1" class="slide active" data-num="1 / 9"><div class="slide-inner"><h1>Claude Tag 入門</h1><p class="subtitle">Slack のチームにいる Claude に、頼む場所と任せ方を決める（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">Slack</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">Claude Tag とは：チームの Slack にいる Claude</div></div><p class="slide-lead">全 11 レッスン（本文あり）。最後の「理解度を確認する」には本文がない</p><div class="slide-divider"></div><ul class="points"><li><strong>使い方</strong>：チャンネルで @Claude と書くと、スレッドで返信する</li><li><strong>背景の説明が要らない</strong>：チャンネルにすでにある内容を、先に読む</li><li><strong>ツール</strong>：チャンネルに接続されていれば、Google Drive・カレンダー・チケット管理システムなどを調べたり変更したりできる</li><li><strong>3 つの形</strong>：タグなしの返信、継続的な責任、ルーチン</li></ul></div><div class="slide-point">Claude 自体は同じで、変わるのは参加者、アクセス先、学んだ内容の保持先</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>実習は、/invite @Claude で追加して短い質問でタグ付けするところから始める（5 分）。</p></aside></section>
+<section id="s3" class="slide" data-num="3 / 9"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L02〜L05</span><div class="slide-title">頼む場所は 3 つ：誰のための作業かで選ぶ</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>場所</th><th>向く作業</th><th>学んだことの行き先・限界</th></tr></thead><tbody><tr><th>DM</th><td>自分のアカウントとツールで、自分しか見ない作業。朝のブリーフなど</td><td>この DM に限られる。ほかの人は見ることも続けることもできない</td></tr><tr><th>パブリックチャンネル</th><td>他の人が見て、修正し、続けられる作業</td><td>チャンネルの全員に役立つ。複数の場所が使えるならこちら</td></tr><tr><th>プライベートチャンネル</th><td>人事・財務・法務・機密の顧客エスカレーションなど</td><td>そのチャンネルのメモにだけ保存。メンバーリストがアクセスリスト</td></tr></tbody></table></div><div class="slide-point">DM とプライベートチャンネルを何にでも使うと、非公開である必要のなかった作業まで非公開になる</div></section>
+<section id="s4" class="slide" data-num="4 / 9"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L03</span><div class="slide-title">パブリックチャンネルの 2 種類のアクセス</div></div><div class="slide-divider"></div><ul class="points"><li><strong>チームのコネクション</strong>：Claude 自身のアカウントで動く。チャンネルの誰もが、そのアクセスレベルで使える。設定は、チャンネルの Claude Tag を管理する人</li><li><strong>個人用コネクタ</strong>：あなたの名前で、あなたのリクエストにだけ使われる</li><li><strong>使う前のプロンプト</strong>：許可、レビュー付きで許可、許可しない、の 3 つ</li><li><strong>実習</strong>：このチャンネルで何にアクセスできるかを尋ね、実際の項目を 1 つ取得させて、元のソースと比べる</li></ul></div><div class="slide-point">DM では Claude はあなたの名前で動き、チームのコネクションでは Claude 自身のアカウントで動く</div></section>
+<section id="s5" class="slide" data-num="5 / 9"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L06</span><div class="slide-title">メモリとチャンネルの指示の違い</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th></th><th>メモリ</th><th>チャンネルの指示</th></tr></thead><tbody><tr><th>何か</th><td>Claude のメモ</td><td>担当者が設定ページに書くルール</td></tr><tr><th>変え方</th><td>メッセージで変更する</td><td>Configure から編集する</td></tr><tr><th>食い違うとき</th><td>指示が優先される</td><td>こちらに従う</td></tr></tbody></table></div><div class="slide-point">メモリで試したルールが定着したら、チャンネルの指示に移す。変更は新しいスレッドで試す</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>チャンネルの指示は、絶対的な制約ではない。絶対に起きてはならないことには、設定やアクセス制御を使う。</p></aside></section>
+<section id="s6" class="slide" data-num="6 / 9"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L07・L08</span><div class="slide-title">タグなしの返信と、ルーチン</div></div><div class="slide-divider"></div><ul class="points"><li><strong>タグなしの返信</strong>：自動返信がオンのチャンネルで、Claude が各メッセージを見て、参加するかを判断する。焦点を絞ったチャンネルほど有用</li><li><strong>騒がしいとき</strong>：まず指示を具体的にする。返信の対象を絞る。1 つのスレッドは !mute で静かにでき、!unmute で戻せる</li><li><strong>ルーチン</strong>：作業内容と実行のタイミングを一度伝えると、スケジュールで実行され、結果をチャンネルに投稿する。何もない日は何も投稿しない設定にできる</li><li><strong>管理</strong>：最初の投稿は下書きとして扱う。ルーチンはチャンネルに属し、中の誰でも一覧・変更できる</li></ul></div><div class="slide-point">メンションを待たない形は、タグなしの返信とルーチンの 2 つ</div></section>
+<section id="s7" class="slide" data-num="7 / 9"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L09</span><div class="slide-title">Claude が取り組めるリクエストを書く</div></div><div class="slide-divider"></div><ul class="points"><li><strong>書く前に考える</strong>：何を求めるか、入力にアクセスできるか、誰がその作業を見られるか</li><li><strong>書くこと</strong>：目標、その後に重要なプロセス、使ってほしい入力、確認できる仕組み、優先事項、結果の形</li><li><strong>作業中</strong>：進捗チェックリストの更新や新しい返信で様子が分かる。送信済みメッセージの編集では、動作が変わらない場合がある</li><li><strong>作業後</strong>：使う前にレビューする。リスクが大きいほど注意深く確認する</li></ul></div><div class="slide-point">方向づけは、メッセージの編集ではなく、新しい返信で行う</div></section>
+<section id="s8" class="slide" data-num="8 / 9"><div class="slide-inner steps-inner-grid"><div class="slide-title-row"><span class="slide-badge">L10・L11</span><div class="slide-title">任せる範囲を、段階的に広げる</div></div><p class="slide-lead">接続、メモリと指示、タグなしの返信、ルーチンが合わさると、Claude は目標に向かって何週間も働き続けられる</p><div class="slide-divider"></div><div class="steps-flow steps-cards steps-grid"><div class="steps-item"><div class="steps-icon">🔌</div><div class="steps-title">接続を整える</div><div class="steps-desc">ツールと、場所と権限を選ぶ</div></div><div class="steps-item"><div class="steps-icon">🧠</div><div class="steps-title">学ばせる</div><div class="steps-desc">メモリとチャンネルの指示を育てる</div></div><div class="steps-item"><div class="steps-icon">📡</div><div class="steps-title">任せる</div><div class="steps-desc">専用チャンネルで目標と担当範囲を伝える</div></div><div class="steps-item"><div class="steps-icon">📋</div><div class="steps-title">見直す</div><div class="steps-desc">チェックリストで、チームの習慣を点検する</div></div></div></div><div class="slide-point">人の役割は、タスクごとの指示から、目標の設定と方向づけに移る</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>タスクの種類ごとに、一歩ずつ信頼を広げる。すべてに到達していなくても問題ない。</p></aside></section>
+<section id="s9" class="slide" data-num="9 / 9"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/introduction-to-claude-tag" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 11 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
+<div id="slide-counter">1 / 9</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
 <div id="overview-grid" class="overview-grid" role="group" aria-label="スライド一覧" hidden></div>
@@ -3603,6 +3613,7 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
+      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3615,7 +3626,7 @@ html[data-mode='present'] .app-header .app-logo {
 </div>
 <script>
 const DECK_TITLE = "Claude Tag 入門（解説スライド）";
-const DECK_MD = "---\ntitle: Claude Tag 入門（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Claude Tag 入門\nsubtitle: Slack で動く Claude の使い方（取得日 2026-12-02）\nbadges: [コース, 旅を始める]\n---\n<!-- slide: points -->\n## このコースで学ぶこと\n- **場所**：DM・パブリック・プライベートチャンネルの違い\n- **学び**：メモリとチャンネルの指示で、Claude の作業を改善する\n- **任せ方**：タグなしの返信、ルーチン、アウトカムで書く依頼\n> 本文の記載は取得時点のもの。Slack の画面と管理者の設定は変わることがある\n---\n<!-- slide: points -->\n## L01・L02 はじめの一歩\n- **常駐**：@Claude と書くと、スレッドで返信する\n- **DM**：自分のアカウントで、自分だけに見える作業をする\n- **学び**：DM で学んだことは、そのDMに留まる\n---\n<!-- slide: points -->\n## L03・L04 チャンネルの範囲\n- **パブリック**：チームのツールに接続でき、全員が振る舞いを形作る\n- **権限**：Claude 自身のアカウントが許可された範囲だけ\n- **プライベート**：メンバーだけに閉じ、学びもそのチャンネルに残る\n---\n<!-- slide: points -->\n## L05 場所の選び方\n- **原則**：チームメイトに尋ねる場所と同じ場所で、Claude にも頼む\n- **迷ったら**：複数の場所が当てはまる場合は、パブリックを選ぶ\n- **確認**：ここから何にアクセスできるかを、Claude に尋ねる\n---\n<!-- slide: points -->\n## L06 メモリと指示\n- **メモリ**：Claude が書き留める学び。メッセージで直せる\n- **指示**：担当者が書くルール。すべてのスレッドに適用される\n- **食い違い**：指示に従う。変更は新しいスレッドで試す\n---\n<!-- slide: points -->\n## L07 タグなしの返信\n- **仕組み**：Claude はチャンネルを読み、参加するかを判断する\n- **設定**：返信すべきメッセージを、チャンネルに一文で伝える\n- **絞り込み**：うるさいときは、返信の範囲を具体的にする\n---\n<!-- slide: points -->\n## L08 ルーチン\n- **内容**：何を読み、何を投稿し、いつ行うかを一度伝える\n- **管理**：ルーチンはチャンネルに属し、誰でも一覧・変更・停止できる\n- **静かな日**：何もない日には、投稿しない\n---\n<!-- slide: points -->\n## L09・L10 依頼と任せる範囲\n- **依頼**：目標、入力、確認の方法、優先事項、結果の形を書く\n- **任せ方**：検証を重ね、信頼を一歩ずつ広げる\n- **確認**：結果は、引用されたリンクと照らし合わせてから使う\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/introduction-to-claude-tag) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 11 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
+const DECK_MD = "---\ntitle: Claude Tag 入門（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Claude Tag 入門\nsubtitle: Slack のチームにいる Claude に、頼む場所と任せ方を決める（取得日 2026-12-02）\nbadges: [コース, Slack]\n---\n<!-- slide: points -->\n## Claude Tag とは：チームの Slack にいる Claude\nlead: 全 11 レッスン（本文あり）。最後の「理解度を確認する」には本文がない\n- **使い方**：チャンネルで @Claude と書くと、スレッドで返信する\n- **背景の説明が要らない**：チャンネルにすでにある内容を、先に読む\n- **ツール**：チャンネルに接続されていれば、Google Drive・カレンダー・チケット管理システムなどを調べたり変更したりできる\n- **3 つの形**：タグなしの返信、継続的な責任、ルーチン\npoint: Claude 自体は同じで、変わるのは参加者、アクセス先、学んだ内容の保持先\nnote: 実習は、/invite @Claude で追加して短い質問でタグ付けするところから始める（5 分）。\n---\n<!-- slide: table -->\nbadge: L02〜L05\n## 頼む場所は 3 つ：誰のための作業かで選ぶ\n| 場所 | 向く作業 | 学んだことの行き先・限界 |\n|---|---|---|\n| DM | 自分のアカウントとツールで、自分しか見ない作業。朝のブリーフなど | この DM に限られる。ほかの人は見ることも続けることもできない |\n| パブリックチャンネル | 他の人が見て、修正し、続けられる作業 | チャンネルの全員に役立つ。複数の場所が使えるならこちら |\n| プライベートチャンネル | 人事・財務・法務・機密の顧客エスカレーションなど | そのチャンネルのメモにだけ保存。メンバーリストがアクセスリスト |\npoint: DM とプライベートチャンネルを何にでも使うと、非公開である必要のなかった作業まで非公開になる\n---\n<!-- slide: points -->\nbadge: L03\n## パブリックチャンネルの 2 種類のアクセス\n- **チームのコネクション**：Claude 自身のアカウントで動く。チャンネルの誰もが、そのアクセスレベルで使える。設定は、チャンネルの Claude Tag を管理する人\n- **個人用コネクタ**：あなたの名前で、あなたのリクエストにだけ使われる\n- **使う前のプロンプト**：許可、レビュー付きで許可、許可しない、の 3 つ\n- **実習**：このチャンネルで何にアクセスできるかを尋ね、実際の項目を 1 つ取得させて、元のソースと比べる\npoint: DM では Claude はあなたの名前で動き、チームのコネクションでは Claude 自身のアカウントで動く\n---\n<!-- slide: table -->\nbadge: L06\n## メモリとチャンネルの指示の違い\n| | メモリ | チャンネルの指示 |\n|---|---|---|\n| 何か | Claude のメモ | 担当者が設定ページに書くルール |\n| 変え方 | メッセージで変更する | Configure から編集する |\n| 食い違うとき | 指示が優先される | こちらに従う |\npoint: メモリで試したルールが定着したら、チャンネルの指示に移す。変更は新しいスレッドで試す\nnote: チャンネルの指示は、絶対的な制約ではない。絶対に起きてはならないことには、設定やアクセス制御を使う。\n---\n<!-- slide: points -->\nbadge: L07・L08\n## タグなしの返信と、ルーチン\n- **タグなしの返信**：自動返信がオンのチャンネルで、Claude が各メッセージを見て、参加するかを判断する。焦点を絞ったチャンネルほど有用\n- **騒がしいとき**：まず指示を具体的にする。返信の対象を絞る。1 つのスレッドは !mute で静かにでき、!unmute で戻せる\n- **ルーチン**：作業内容と実行のタイミングを一度伝えると、スケジュールで実行され、結果をチャンネルに投稿する。何もない日は何も投稿しない設定にできる\n- **管理**：最初の投稿は下書きとして扱う。ルーチンはチャンネルに属し、中の誰でも一覧・変更できる\npoint: メンションを待たない形は、タグなしの返信とルーチンの 2 つ\n---\n<!-- slide: points -->\nbadge: L09\n## Claude が取り組めるリクエストを書く\n- **書く前に考える**：何を求めるか、入力にアクセスできるか、誰がその作業を見られるか\n- **書くこと**：目標、その後に重要なプロセス、使ってほしい入力、確認できる仕組み、優先事項、結果の形\n- **作業中**：進捗チェックリストの更新や新しい返信で様子が分かる。送信済みメッセージの編集では、動作が変わらない場合がある\n- **作業後**：使う前にレビューする。リスクが大きいほど注意深く確認する\npoint: 方向づけは、メッセージの編集ではなく、新しい返信で行う\n---\n<!-- slide: steps, layout: grid -->\nbadge: L10・L11\n## 任せる範囲を、段階的に広げる\nlead: 接続、メモリと指示、タグなしの返信、ルーチンが合わさると、Claude は目標に向かって何週間も働き続けられる\n```steps\nstyle: cards\nitems:\n  - icon: \"🔌\"\n    title: 接続を整える\n    desc: ツールと、場所と権限を選ぶ\n  - icon: \"🧠\"\n    title: 学ばせる\n    desc: メモリとチャンネルの指示を育てる\n  - icon: \"📡\"\n    title: 任せる\n    desc: 専用チャンネルで目標と担当範囲を伝える\n  - icon: \"📋\"\n    title: 見直す\n    desc: チェックリストで、チームの習慣を点検する\n```\npoint: 人の役割は、タスクごとの指示から、目標の設定と方向づけに移る\nnote: タスクの種類ごとに、一歩ずつ信頼を広げる。すべてに到達していなくても問題ない。\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/introduction-to-claude-tag) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 11 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3895,6 +3906,67 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
+
+
+/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
+var notesOpen = false;
+function currentNotesHtml() {
+  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
+  return aside ? aside.innerHTML : '';
+}
+function refreshNotes() {
+  var btn = document.getElementById('notes-toggle');
+  var pop = document.getElementById('notes-popup');
+  if (!btn || !pop) return;
+  var hero = (currentView === 'hero');
+  var html = currentNotesHtml();
+  btn.classList.toggle('is-empty', !html);
+  btn.setAttribute('aria-expanded', String(hero && notesOpen));
+  pop.hidden = !(hero && notesOpen);
+  if (pop.hidden) return;
+  var body = document.getElementById('notes-body');
+  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
+  body.scrollTop = 0;
+  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
+  document.getElementById('notes-prev').disabled = (cur === 0);
+  document.getElementById('notes-next').disabled = (cur === total - 1);
+}
+function toggleNotes() {
+  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
+  if (currentView !== 'hero') {
+    notesOpen = true;
+    currentView = 'hero';
+    applyView();
+    return;
+  }
+  notesOpen = !notesOpen;
+  refreshNotes();
+}
+function closeNotes() {
+  notesOpen = false;
+  refreshNotes();
+}
+var baseUpdate = update;
+update = function () { baseUpdate(); refreshNotes(); };
+var baseApplyView = applyView;
+applyView = function () { baseApplyView(); refreshNotes(); };
+(function () {
+  var pop = document.getElementById('notes-popup');
+  if (pop) {
+    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
+    pop.addEventListener('mousedown', function (e) {
+      if (e.target.closest('button')) e.preventDefault();
+    });
+  }
+})();
+document.addEventListener('keydown', function (e) {
+  var t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
+  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
+});
+refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */
