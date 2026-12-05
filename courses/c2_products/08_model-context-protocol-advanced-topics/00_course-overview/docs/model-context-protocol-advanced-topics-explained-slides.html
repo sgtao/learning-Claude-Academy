@@ -3543,6 +3543,17 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
+  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
+    <div class="notes-header">
+      <span class="notes-title" aria-hidden="true">🗒️</span>
+      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
+      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
+      <span id="notes-page" class="notes-page"></span>
+      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
+    </div>
+    <div id="notes-body" class="notes-body"></div>
+  </div>
+  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3573,16 +3584,17 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 9"><div class="slide-inner"><h1>MCP 上級トピック</h1><p class="subtitle">サンプリング・通知・Roots・トランスポート（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">製品を学ぶ</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースで学ぶこと</div></div><div class="slide-divider"></div><ul class="points"><li><strong>サンプリング</strong>：クライアントを通じて Claude を使う</li><li><strong>通知と Roots</strong>：進捗・ログの表示と、ファイルの範囲</li><li><strong>トランスポート</strong>：STDIO と StreamableHTTP の仕組みと制限</li><li><strong>状態の管理</strong>：stateless_http と json_response の代償</li></ul><p class="note">ウォークスルー 3 件（L02・L04・L06）は本文が短く、内容は確かめていない</p></div></section>
-<section id="s3" class="slide" data-num="3 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L01 サンプリング</div></div><div class="slide-divider"></div><ul class="points"><li><strong>仕組み</strong>：サーバーがクライアントに Claude での生成を依頼する</li><li><strong>利点</strong>：サーバーは APIキーも言語モデルとの統合も要らない</li><li><strong>注意</strong>：クライアントのコールバックは、すべてのリクエストを受け入れる</li></ul></div></section>
-<section id="s4" class="slide" data-num="4 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L03 ログと進捗通知</div></div><div class="slide-divider"></div><ul class="points"><li><strong>通知</strong>：ツールの中で info と report_progress を送る</li><li><strong>受け取り</strong>：クライアントの logging_callback と progress_callback</li><li><strong>表示</strong>：CLI はターミナル、Web は SSE、デスクトップは進捗バー</li></ul></div></section>
-<section id="s5" class="slide" data-num="5 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L05 Roots</div></div><div class="slide-divider"></div><ul class="points"><li><strong>役割</strong>：見てよいファイルとフォルダの範囲を伝える</li><li><strong>流れ</strong>：list_roots で範囲を確かめ、フルパスでツールを呼ぶ</li></ul><p class="note">SDK は範囲を自動では強制しない。is_path_allowed() のような確認を自分で書く</p></div></section>
-<section id="s6" class="slide" data-num="6 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L07 JSON メッセージと双方向</div></div><div class="slide-divider"></div><ul class="points"><li><strong>種類</strong>：リクエストと結果、応答の要らない通知</li><li><strong>向き</strong>：MCP は双方向。どちらの側からも通信を始められる</li></ul></div></section>
-<section id="s7" class="slide" data-num="7 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L08・L09 トランスポート</div></div><div class="slide-divider"></div><ul class="points"><li><strong>STDIO</strong>：標準入出力。同じマシンでのみ動く。開発に向く</li><li><strong>StreamableHTTP</strong>：リモートに接続する。サーバーからの要求が難しい</li><li><strong>代償</strong>：HTTP の制限を回避する設定は、進捗やサンプリングを失わせる</li></ul></div></section>
-<section id="s8" class="slide" data-num="8 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L10・L11 状態と水平スケーリング</div></div><div class="slide-divider"></div><ul class="points"><li><strong>セッション ID</strong>：初期化で返り、以降のリクエストに含める</li><li><strong>stateless_http</strong>：初期化が要らないが、サンプリングや進捗が使えない</li><li><strong>json_response</strong>：ストリーミングを止め、最終の結果だけを返す</li></ul></div></section>
-<section id="s9" class="slide" data-num="9 / 9"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 11 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
-<div id="slide-counter">1 / 9</div>
+<section id="s1" class="slide active" data-num="1 / 10"><div class="slide-inner"><h1>MCP 上級トピック</h1><p class="subtitle">サンプリング・通知・Roots・トランスポート（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">製品を学ぶ</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースの地図：コア機能とトランスポート</div></div><p class="slide-lead">全 11 レッスン。前半は機能、後半は「それを運ぶ道」</p><div class="slide-divider"></div><ul class="points"><li><strong>コア機能</strong>：サンプリング・ログと進捗通知・Roots。どれもサーバーからクライアントへ向かう通信に頼る</li><li><strong>トランスポート</strong>：stdio は双方向が自然にできる。HTTP は、サーバーがクライアントの宛先を知らないので難しい</li><li><strong>StreamableHTTP</strong>：SSE と <code>mcp-session-id</code> で回避する。ただし、横に増やすための設定は機能を失わせる</li></ul></div><div class="slide-point">機能とスケーリングの要件から、トランスポートとフラグを選ぶ</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>L02・L04・L06 のウォークスルー 3 件は、本文に解説が無い（ナビゲーションとフッターだけ）。この 3 件の内容は確かめられていない。</p></aside></section>
+<section id="s3" class="slide" data-num="3 / 10"><div class="slide-inner steps-inner-grid"><div class="slide-title-row"><span class="slide-badge">L01</span><div class="slide-title">サンプリング：生成の役目をクライアントへ</div></div><p class="slide-lead">サーバーは Claude を直接呼ばず、接続中のクライアントに頼む</p><div class="slide-divider"></div><div class="steps-flow steps-cards steps-grid"><div class="steps-item"><div class="steps-icon">🔧</div><div class="steps-title">① 作業</div><div class="steps-desc">サーバーが記事の取得などを終える</div></div><div class="steps-item"><div class="steps-icon">✍️</div><div class="steps-title">② 文面</div><div class="steps-desc">テキスト生成を求める内容を作る</div></div><div class="steps-item"><div class="steps-icon">📨</div><div class="steps-title">③ 依頼</div><div class="steps-desc">サンプリングリクエストをクライアントへ送る</div></div><div class="steps-item"><div class="steps-icon">🤖</div><div class="steps-title">④ 生成</div><div class="steps-desc">クライアントが Claude を呼ぶ</div></div><div class="steps-item"><div class="steps-icon">↩️</div><div class="steps-title">⑤ 返す</div><div class="steps-desc">生成テキストをサーバーに返す</div></div><div class="steps-item steps-item--outline"><div class="steps-icon">✅</div><div class="steps-title">⑥ 応答</div><div class="steps-desc">サーバーが応答の中で使う</div></div></div></div><div class="slide-point">コストと認証はクライアントの側。API キーはサーバーに要らない</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>注意点：コールバックはすべてのリクエストを受け入れ、利用者の API キーに課金される。管理下にないサーバーにつなぐ前に、確認・拒否の手段と頻度の制限を入れる。</p></aside></section>
+<section id="s4" class="slide" data-num="4 / 10"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L03</span><div class="slide-title">ログと進捗通知：止まったのか、動いているのか</div></div><p class="slide-lead">実装は簡単で、ユーザー体験への効果が大きい</p><div class="slide-divider"></div><ul class="points"><li><strong>サーバー</strong>：ツール関数に渡される Context で、<code>context.info()</code> がログ、<code>context.report_progress()</code> が進捗（現在値と合計値）を送る</li><li><strong>クライアント</strong>：ログ用のコールバックは <code>ClientSession</code> の作成時に、進捗用は <code>call_tool</code> の呼び出しごとに渡す</li><li><strong>表示</strong>：CLI はターミナル、Web は WebSocket・SSE・ポーリング、デスクトップは進捗バー。実装は任意</li></ul></div><div class="slide-point">渡す場所が違う。ログは作成時、進捗は呼び出し時</div></section>
+<section id="s5" class="slide" data-num="5 / 10"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L05</span><div class="slide-title">Roots：触ってよい範囲を伝える</div></div><p class="slide-lead">権限であると同時に、ファイルを探す手がかり</p><div class="slide-divider"></div><ul class="points"><li><strong>Roots が無いと</strong>：「biking.mp4 を mov に変換して」と頼まれても、場所を探せない。毎回フルパスが要る</li><li><strong>Roots があると</strong>：<code>list_roots</code> → <code>read_dir</code> → フルパスで変換ツール、の順に自動で進む</li><li><strong>範囲を守るのは、サーバー</strong>：SDK は自動では強制しない。<code>is_path_allowed()</code> のような確認を、ファイル操作の前に必ず呼ぶ</li></ul></div><div class="slide-point">確認関数は、ファイルやディレクトリに触るすべてのツールに入れる</div></section>
+<section id="s6" class="slide" data-num="6 / 10"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L07・L08</span><div class="slide-title">JSON メッセージと stdio：基準になる形</div></div><p class="slide-lead">MCP は双方向。どちらからも通信を始められる</p><div class="slide-divider"></div><ul class="points"><li><strong>2 種類のメッセージ</strong>：リクエストと結果の組（Call Tool・List Prompts・Read Resource・Initialize）と、応答の要らない通知（Progress・Logging Message・Tool List Changed・Resource Updated）</li><li><strong>stdio</strong>：クライアントがサーバーをサブプロセスとして起動し、stdin／stdout でやり取りする。同じマシンでだけ動く</li><li><strong>接続の始まり</strong>：Initialize Request → Initialize Result → Initialized Notification の 3 つのハンドシェイク</li><li><strong>4 つの通信パターン</strong>がどれも自然にできる。他のトランスポートを考える基準になる</li></ul></div><div class="slide-point">開発とテストに最適。別マシンの本番では、他の方式を検討する</div></section>
+<section id="s7" class="slide" data-num="7 / 10"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L09・L10</span><div class="slide-title">StreamableHTTP：SSE とセッション ID で双方向を作る</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>メッセージ</th><th>通る接続</th></tr></thead><tbody><tr><th>サーバー起点のリクエスト</th><td>プライマリ SSE 接続（初期化後の GET で作り、無期限に開く）</td></tr><tr><th>進捗通知</th><td>プライマリ SSE 接続</td></tr><tr><th>ロギングメッセージ・ツールの結果</th><td>ツール固有の SSE 接続（呼び出しごとに作り、結果で閉じる）</td></tr></tbody></table></div><div class="slide-point">サーバーは mcp-session-id を返し、以降のすべてのリクエストに含める</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>素の HTTP で難しいのは、サーバー起点のリクエスト（Create Message・List Roots）と、通知（進捗・ロギング・Initialized・Cancelled）。stateless_http と json_response の既定は、どちらも false。true にすると、この回避の仕組みが破られることがある。</p></aside></section>
+<section id="s8" class="slide" data-num="8 / 10"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L11</span><div class="slide-title">横に増やすための 2 つのフラグ</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>フラグ</th><th>失うもの</th><th>得るもの</th></tr></thead><tbody><tr><th><code>stateless_http=True</code></th><td>セッション ID、サーバーからのリクエスト、サンプリング、進捗報告、サブスクリプション</td><td>サーバー間の連携の問題が消える。初期化が要らない</td></tr><tr><th><code>json_response=True</code></th><td>POST のレスポンスのストリーミング（中間の進捗・実行中のログ）</td><td>最終結果だけをプレーンな JSON で受け取れる</td></tr></tbody></table></div><div class="slide-point">有効にするかは、サンプリングや進捗に頼るかで決める</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>stateless_http を使う条件（本文の列挙）：ロードバランサーによる水平スケーリングが必要／サーバーからクライアントへの通信が不要／ツールがサンプリングを必要としない／接続のオーバーヘッドを最小にしたい。</p></aside></section>
+<section id="s9" class="slide" data-num="9 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">まとめ：作る前に確かめる 3 つ</div></div><div class="slide-divider"></div><ol class="summary-list"><li><strong>機能を棚卸しする</strong>：サンプリング・進捗・ログは、サーバーからクライアントへの通信に頼る。どのツールが頼っているかを先に洗い出す</li><li><strong>境界は自分で書く</strong>：Roots の範囲も、サンプリングの確認・頻度の制限も、SDK は自動では強制しない</li><li><strong>本番と同じ道で試す</strong>：stdio で動いても、HTTP で進捗・ログ・サンプリングが壊れることがある。開発中から本番と同じトランスポートでテストする</li></ol></div></section>
+<section id="s10" class="slide" data-num="10 / 10"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 11 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li><li><a href="#" target="_blank" rel="noreferrer">Q&amp;A</a><span class="src-note"> — 内容の確認のための質問と回答</span></li></ul></div></section>
+<div id="slide-counter">1 / 10</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
 <div id="overview-grid" class="overview-grid" role="group" aria-label="スライド一覧" hidden></div>
@@ -3602,6 +3614,7 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
+      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3614,7 +3627,7 @@ html[data-mode='present'] .app-header .app-logo {
 </div>
 <script>
 const DECK_TITLE = "MCP 上級トピック（解説スライド）";
-const DECK_MD = "---\ntitle: MCP 上級トピック（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# MCP 上級トピック\nsubtitle: サンプリング・通知・Roots・トランスポート（取得日 2026-12-02）\nbadges: [コース, 製品を学ぶ]\n---\n<!-- slide: points -->\n## このコースで学ぶこと\n- **サンプリング**：クライアントを通じて Claude を使う\n- **通知と Roots**：進捗・ログの表示と、ファイルの範囲\n- **トランスポート**：STDIO と StreamableHTTP の仕組みと制限\n- **状態の管理**：stateless_http と json_response の代償\n> ウォークスルー 3 件（L02・L04・L06）は本文が短く、内容は確かめていない\n---\n<!-- slide: points -->\n## L01 サンプリング\n- **仕組み**：サーバーがクライアントに Claude での生成を依頼する\n- **利点**：サーバーは APIキーも言語モデルとの統合も要らない\n- **注意**：クライアントのコールバックは、すべてのリクエストを受け入れる\n---\n<!-- slide: points -->\n## L03 ログと進捗通知\n- **通知**：ツールの中で info と report_progress を送る\n- **受け取り**：クライアントの logging_callback と progress_callback\n- **表示**：CLI はターミナル、Web は SSE、デスクトップは進捗バー\n---\n<!-- slide: points -->\n## L05 Roots\n- **役割**：見てよいファイルとフォルダの範囲を伝える\n- **流れ**：list_roots で範囲を確かめ、フルパスでツールを呼ぶ\n> SDK は範囲を自動では強制しない。is_path_allowed() のような確認を自分で書く\n---\n<!-- slide: points -->\n## L07 JSON メッセージと双方向\n- **種類**：リクエストと結果、応答の要らない通知\n- **向き**：MCP は双方向。どちらの側からも通信を始められる\n---\n<!-- slide: points -->\n## L08・L09 トランスポート\n- **STDIO**：標準入出力。同じマシンでのみ動く。開発に向く\n- **StreamableHTTP**：リモートに接続する。サーバーからの要求が難しい\n- **代償**：HTTP の制限を回避する設定は、進捗やサンプリングを失わせる\n---\n<!-- slide: points -->\n## L10・L11 状態と水平スケーリング\n- **セッション ID**：初期化で返り、以降のリクエストに含める\n- **stateless_http**：初期化が要らないが、サンプリングや進捗が使えない\n- **json_response**：ストリーミングを止め、最終の結果だけを返す\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 11 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
+const DECK_MD = "---\ntitle: MCP 上級トピック（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# MCP 上級トピック\nsubtitle: サンプリング・通知・Roots・トランスポート（取得日 2026-12-02）\nbadges: [コース, 製品を学ぶ]\n---\n<!-- slide: points -->\n## このコースの地図：コア機能とトランスポート\nlead: 全 11 レッスン。前半は機能、後半は「それを運ぶ道」\n- **コア機能**：サンプリング・ログと進捗通知・Roots。どれもサーバーからクライアントへ向かう通信に頼る\n- **トランスポート**：stdio は双方向が自然にできる。HTTP は、サーバーがクライアントの宛先を知らないので難しい\n- **StreamableHTTP**：SSE と `mcp-session-id` で回避する。ただし、横に増やすための設定は機能を失わせる\npoint: 機能とスケーリングの要件から、トランスポートとフラグを選ぶ\nnote: L02・L04・L06 のウォークスルー 3 件は、本文に解説が無い（ナビゲーションとフッターだけ）。この 3 件の内容は確かめられていない。\n---\n<!-- slide: steps, layout: grid -->\nbadge: L01\n## サンプリング：生成の役目をクライアントへ\nlead: サーバーは Claude を直接呼ばず、接続中のクライアントに頼む\n```steps\nstyle: cards\nitems:\n  - icon: \"🔧\"\n    title: ① 作業\n    desc: サーバーが記事の取得などを終える\n  - icon: \"✍️\"\n    title: ② 文面\n    desc: テキスト生成を求める内容を作る\n  - icon: \"📨\"\n    title: ③ 依頼\n    desc: サンプリングリクエストをクライアントへ送る\n  - icon: \"🤖\"\n    title: ④ 生成\n    desc: クライアントが Claude を呼ぶ\n  - icon: \"↩️\"\n    title: ⑤ 返す\n    desc: 生成テキストをサーバーに返す\n  - icon: \"✅\"\n    title: ⑥ 応答\n    desc: サーバーが応答の中で使う\n    tone: outline\n```\npoint: コストと認証はクライアントの側。API キーはサーバーに要らない\nnote: 注意点：コールバックはすべてのリクエストを受け入れ、利用者の API キーに課金される。管理下にないサーバーにつなぐ前に、確認・拒否の手段と頻度の制限を入れる。\n---\n<!-- slide: points -->\nbadge: L03\n## ログと進捗通知：止まったのか、動いているのか\nlead: 実装は簡単で、ユーザー体験への効果が大きい\n- **サーバー**：ツール関数に渡される Context で、`context.info()` がログ、`context.report_progress()` が進捗（現在値と合計値）を送る\n- **クライアント**：ログ用のコールバックは `ClientSession` の作成時に、進捗用は `call_tool` の呼び出しごとに渡す\n- **表示**：CLI はターミナル、Web は WebSocket・SSE・ポーリング、デスクトップは進捗バー。実装は任意\npoint: 渡す場所が違う。ログは作成時、進捗は呼び出し時\n---\n<!-- slide: points -->\nbadge: L05\n## Roots：触ってよい範囲を伝える\nlead: 権限であると同時に、ファイルを探す手がかり\n- **Roots が無いと**：「biking.mp4 を mov に変換して」と頼まれても、場所を探せない。毎回フルパスが要る\n- **Roots があると**：`list_roots` → `read_dir` → フルパスで変換ツール、の順に自動で進む\n- **範囲を守るのは、サーバー**：SDK は自動では強制しない。`is_path_allowed()` のような確認を、ファイル操作の前に必ず呼ぶ\npoint: 確認関数は、ファイルやディレクトリに触るすべてのツールに入れる\n---\n<!-- slide: points -->\nbadge: L07・L08\n## JSON メッセージと stdio：基準になる形\nlead: MCP は双方向。どちらからも通信を始められる\n- **2 種類のメッセージ**：リクエストと結果の組（Call Tool・List Prompts・Read Resource・Initialize）と、応答の要らない通知（Progress・Logging Message・Tool List Changed・Resource Updated）\n- **stdio**：クライアントがサーバーをサブプロセスとして起動し、stdin／stdout でやり取りする。同じマシンでだけ動く\n- **接続の始まり**：Initialize Request → Initialize Result → Initialized Notification の 3 つのハンドシェイク\n- **4 つの通信パターン**がどれも自然にできる。他のトランスポートを考える基準になる\npoint: 開発とテストに最適。別マシンの本番では、他の方式を検討する\n---\n<!-- slide: table -->\nbadge: L09・L10\n## StreamableHTTP：SSE とセッション ID で双方向を作る\n| メッセージ | 通る接続 |\n|---|---|\n| サーバー起点のリクエスト | プライマリ SSE 接続（初期化後の GET で作り、無期限に開く） |\n| 進捗通知 | プライマリ SSE 接続 |\n| ロギングメッセージ・ツールの結果 | ツール固有の SSE 接続（呼び出しごとに作り、結果で閉じる） |\npoint: サーバーは mcp-session-id を返し、以降のすべてのリクエストに含める\nnote: 素の HTTP で難しいのは、サーバー起点のリクエスト（Create Message・List Roots）と、通知（進捗・ロギング・Initialized・Cancelled）。stateless_http と json_response の既定は、どちらも false。true にすると、この回避の仕組みが破られることがある。\n---\n<!-- slide: table -->\nbadge: L11\n## 横に増やすための 2 つのフラグ\n| フラグ | 失うもの | 得るもの |\n|---|---|---|\n| `stateless_http=True` | セッション ID、サーバーからのリクエスト、サンプリング、進捗報告、サブスクリプション | サーバー間の連携の問題が消える。初期化が要らない |\n| `json_response=True` | POST のレスポンスのストリーミング（中間の進捗・実行中のログ） | 最終結果だけをプレーンな JSON で受け取れる |\npoint: 有効にするかは、サンプリングや進捗に頼るかで決める\nnote: stateless_http を使う条件（本文の列挙）：ロードバランサーによる水平スケーリングが必要／サーバーからクライアントへの通信が不要／ツールがサンプリングを必要としない／接続のオーバーヘッドを最小にしたい。\n---\n<!-- slide: summary -->\n## まとめ：作る前に確かめる 3 つ\n1. **機能を棚卸しする**：サンプリング・進捗・ログは、サーバーからクライアントへの通信に頼る。どのツールが頼っているかを先に洗い出す\n2. **境界は自分で書く**：Roots の範囲も、サンプリングの確認・頻度の制限も、SDK は自動では強制しない\n3. **本番と同じ道で試す**：stdio で動いても、HTTP で進捗・ログ・サンプリングが壊れることがある。開発中から本番と同じトランスポートでテストする\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 11 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3894,6 +3907,67 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
+
+
+/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
+var notesOpen = false;
+function currentNotesHtml() {
+  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
+  return aside ? aside.innerHTML : '';
+}
+function refreshNotes() {
+  var btn = document.getElementById('notes-toggle');
+  var pop = document.getElementById('notes-popup');
+  if (!btn || !pop) return;
+  var hero = (currentView === 'hero');
+  var html = currentNotesHtml();
+  btn.classList.toggle('is-empty', !html);
+  btn.setAttribute('aria-expanded', String(hero && notesOpen));
+  pop.hidden = !(hero && notesOpen);
+  if (pop.hidden) return;
+  var body = document.getElementById('notes-body');
+  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
+  body.scrollTop = 0;
+  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
+  document.getElementById('notes-prev').disabled = (cur === 0);
+  document.getElementById('notes-next').disabled = (cur === total - 1);
+}
+function toggleNotes() {
+  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
+  if (currentView !== 'hero') {
+    notesOpen = true;
+    currentView = 'hero';
+    applyView();
+    return;
+  }
+  notesOpen = !notesOpen;
+  refreshNotes();
+}
+function closeNotes() {
+  notesOpen = false;
+  refreshNotes();
+}
+var baseUpdate = update;
+update = function () { baseUpdate(); refreshNotes(); };
+var baseApplyView = applyView;
+applyView = function () { baseApplyView(); refreshNotes(); };
+(function () {
+  var pop = document.getElementById('notes-popup');
+  if (pop) {
+    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
+    pop.addEventListener('mousedown', function (e) {
+      if (e.target.closest('button')) e.preventDefault();
+    });
+  }
+})();
+document.addEventListener('keydown', function (e) {
+  var t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
+  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
+});
+refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */
