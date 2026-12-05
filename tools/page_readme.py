@@ -171,6 +171,16 @@ def normalize_source_link(text, r):
     return ASSEMBLE_SOURCE_LINE_RE.sub(lambda m: source_link(r), text, count=1)
 
 
+SECTION_LINK_RE = re.compile(r"(?m)^(- \d+ : \[[^\]\n]*\])\(\./01_source\.md#[^)\n]*\)")
+
+
+def normalize_section_links(text, r):
+    """表紙のセクション一覧（scaffold.py が「- 1 : [L01 …](./01_source.md#…)」と作る）のリンクを、原本の参照 URL（台帳の url）に直す。
+    原本（01_source.md）は公開しない方針のため。check_links は手元に 01_source.md があるので見逃す。
+    一覧の行（- 数字 : [題名](…)）だけを直し、ほかのリンクは触らない。すでに URL なら変えない。"""
+    return SECTION_LINK_RE.sub(lambda m: f"{m.group(1)}({r['url']})", text)
+
+
 def apply_source_nav(page):
     """01_source.md の本文に toTop の区切りを置く（assemble.py は置かない）。置いたら True。印が無いなど置けなければ画面に出す。"""
     f = Path(page) / "01_source.md"
@@ -195,7 +205,7 @@ def update_cover(r, page):
     st = page_status(page)
     normalize_nav(page)                                # 5 本の冒頭リンク
     f = page / "README.md"
-    new = apply_cover_sections(normalize_source_link(f.read_text(encoding="utf-8"), r), slides_block(page))
+    new = apply_cover_sections(normalize_section_links(normalize_source_link(f.read_text(encoding="utf-8"), r), r), slides_block(page))
     f.write_text(new, encoding="utf-8")
     apply_source_nav(page)                             # 01_source.md の toTop の区切り
     return st

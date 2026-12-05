@@ -101,7 +101,7 @@ def read_ledger():
 
 def write_ledger(rows):
     with open(LEDGER, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=COLS)
+        w = csv.DictWriter(f, fieldnames=COLS, lineterminator="\n")      # 既定は CRLF。LF で書かないと、中身が同じでも全行が差分になる
         w.writeheader()
         for r in rows:
             w.writerow({c: r.get(c, "") for c in COLS})
