@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>実践 Claude Code（解説スライド）</title>
+<title>実践Claude Code（解説スライド）</title>
 <style>/* ==== theme-vars.css ==== */
 /* theme-vars.css
  * ライト/ダークテーマ × カラーパレットのCSS変数定義。
@@ -3543,6 +3543,17 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
+  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
+    <div class="notes-header">
+      <span class="notes-title" aria-hidden="true">🗒️</span>
+      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
+      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
+      <span id="notes-page" class="notes-page"></span>
+      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
+    </div>
+    <div id="notes-body" class="notes-body"></div>
+  </div>
+  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3573,16 +3584,18 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 9"><div class="slide-inner"><h1>実践 Claude Code</h1><p class="subtitle">長い作業の操縦・指示・権限・自動化・プラグイン（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">製品を学ぶ</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースで学ぶこと</div></div><div class="slide-divider"></div><ul class="points"><li><strong>操縦</strong>：計画を立て、コンテキスト圧縮と巻き戻しで進路を直す</li><li><strong>指示</strong>：CLAUDE.md はガイダンス、絶対のルールはフック</li><li><strong>権限と自動化</strong>：確認の回数を決め、無人の結果を差分で確かめる</li><li><strong>配布</strong>：設定をプラグインにまとめてチームに配る</li></ul><p class="note">機能の名前や条件は版と契約で変わる。取得時点の記載</p></div></section>
-<section id="s3" class="slide" data-num="3 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L01 長い作業を操縦する</div></div><div class="slide-divider"></div><ul class="points"><li><strong>計画</strong>：プランモードで、ソースを編集せずに調査して計画を出す</li><li><strong>圧縮</strong>：/compact には、残す内容の指示を添える</li><li><strong>巻き戻し</strong>：Rewind で、チェックポイントに戻る</li></ul></div></section>
-<section id="s4" class="slide" data-num="4 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L02・L03 指示と検証</div></div><div class="slide-divider"></div><ul class="points"><li><strong>CLAUDE.md</strong>：強制ではなくガイダンス。具体的で検証できる文にする</li><li><strong>検証スキル</strong>：テスト・差分・緩めの有無を、手順として固定する</li><li><strong>置き場所</strong>：慣習は CLAUDE.md、手順はスキル、絶対のルールはフック</li></ul></div></section>
-<section id="s5" class="slide" data-num="5 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L04 権限モード</div></div><div class="slide-divider"></div><ul class="points"><li><strong>manual</strong>：読み取りだけ自由。ほかは確認する</li><li><strong>auto</strong>：分類器が意図を見る。正しさは見ない</li><li><strong>don&#x27;t ask</strong>：承認者がいない無人のパイプラインに向く</li></ul></div></section>
-<section id="s6" class="slide" data-num="6 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L05 フック</div></div><div class="slide-divider"></div><ul class="points"><li><strong>3 つの部分</strong>：イベント、マッチャー、コマンド</li><li><strong>ブロック</strong>：アクションの前のフックで、終了コード 2 で止める</li><li><strong>JSON</strong>：allow・deny・ask を返し、updatedInput で書き換える</li></ul><p class="note">失敗したフックは、通常ブロックしない</p></div></section>
-<section id="s7" class="slide" data-num="7 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L06・L07 自動化と GitHub 連携</div></div><div class="slide-divider"></div><ul class="points"><li><strong>クラウド</strong>：スケジュールタスクは既定の選択肢。リサーチプレビュー</li><li><strong>ヘッドレス</strong>：-p で 1 回実行し、JSON で結果を受け取る</li><li><strong>レビューと Action</strong>：コメントはコードレビュー、作業は Action</li></ul></div></section>
-<section id="s8" class="slide" data-num="8 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L08・L09 検証とプラグイン</div></div><div class="slide-divider"></div><ul class="points"><li><strong>無人の結果</strong>：要約ではなく差分から読み、テストが走ったかを確かめる</li><li><strong>プラグイン</strong>：スキル・エージェント・フック・MCP の設定を 1 単位にまとめる</li></ul><p class="note">プラグインは自分の権限でコードを実行する。導入の前に読む</p></div></section>
-<section id="s9" class="slide" data-num="9 / 9"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-code-in-action" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 9 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
-<div id="slide-counter">1 / 9</div>
+<section id="s1" class="slide active" data-num="1 / 11"><div class="slide-inner"><h1>実践Claude Code</h1><p class="subtitle">見ていない時間を、仕組みで埋める（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">製品を学ぶ</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースの地図：任せる範囲を広げる 9 レッスン</div></div><p class="slide-lead">長時間・無人の実行を Claude Code に任せるための、操縦・指示・自動化・検証の手順</p><div class="slide-divider"></div><ul class="points"><li><strong>操作する（L01）</strong>：先に計画を読み、実行中は /compact・Rewind・Goal・Loop・worktree で操縦する</li><li><strong>設定する（L02〜L05）</strong>：CLAUDE.md、検証スキル、権限モード、フックで、守らせたいことの置き場所を決める</li><li><strong>自動化する（L06・L07）</strong>：スケジュールタスク、ヘッドレス、GitHub Actions に繰り返しを任せる</li><li><strong>検証して共有する（L08・L09）</strong>：無人の結果は差分から確かめ、動く設定はプラグインにする</li></ul></div><div class="slide-point">任せる範囲を広げるほど、守らせる仕組みと確かめる手順を先に置く</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>モジュールの区切り（作業を操作する・Claudeを設定する・繰り返しの作業を自動化する・検証して共有する）は、Academy のカタログによる。コースの本文には無い。</p></aside></section>
+<section id="s3" class="slide" data-num="3 / 11"><div class="slide-inner steps-inner-grid"><div class="slide-title-row"><span class="slide-badge">L01</span><div class="slide-title">長時間のセッションを、計画 → 操縦 → 自律で進める</div></div><p class="slide-lead">習慣は 2 つ。始める前に作業の範囲を決めることと、実行中に操縦すること</p><div class="slide-divider"></div><div class="steps-flow steps-cards steps-grid"><div class="steps-item"><div class="steps-icon">🗺️</div><div class="steps-title">計画</div><div class="steps-desc">プランモードで調査し、計画を読む</div></div><div class="steps-item"><div class="steps-icon">🧭</div><div class="steps-title">操縦</div><div class="steps-desc">/compact に指示を添え、Rewind で戻る</div></div><div class="steps-item"><div class="steps-icon">🔁</div><div class="steps-title">自律</div><div class="steps-desc">Goal は完了条件まで、Loop は外部をポーリング</div></div><div class="steps-item steps-item--outline"><div class="steps-icon">🌳</div><div class="steps-title">並行</div><div class="steps-desc">worktree で作業を分ける</div></div></div></div><div class="slide-point">計画は流し読みしない。コマンドの後に書いた内容が、要約に残るものを決める</div></section>
+<section id="s4" class="slide" data-num="4 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L02・L03・L05</span><div class="slide-title">守らせたいことの置き場所は、強制の強さで決める</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>置き場所</th><th>性質</th><th>向く内容</th></tr></thead><tbody><tr><th>CLAUDE.md</th><td>ガイダンス。強制ではなく、長いほど従う可能性が下がる</td><td>常に適用する慣習</td></tr><tr><th>スキル</th><td>タスク別の手順。完了時に自動で発動する</td><td>検証など、手順のあるもの</td></tr><tr><th>フック</th><td>実際に実行されるコード</td><td>飛ばせないルール</td></tr></tbody></table></div><div class="slide-point">飛ばすことが許容できないルールは、従うかどうかに委ねず、フックにする</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>CLAUDE.md は Managed policy・User・Project・Local の 4 か所がすべて読み込まれる。import は整理のためで、読み込み量は減らない（L02）。</p></aside></section>
+<section id="s5" class="slide" data-num="5 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L04</span><div class="slide-title">権限モードは 6 つ。見張りの度合いに合わせて選ぶ</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>モード</th><th>切り替え・特徴</th></tr></thead><tbody><tr><th>Manual・Accept edits・Plan・Auto</th><td>shift-tab で切り替える</td></tr><tr><th>Auto</th><td>別の分類器モデルが実行前にレビューする。見るのは意図で、正しさではない</td></tr><tr><th>Don&#x27;t ask</th><td>起動時に有効にする。承認する人がいない実行向け</td></tr><tr><th>Bypass permissions</th><td>隔離されたコンテナか仮想マシンの中でだけ実行する</td></tr></tbody></table></div><div class="slide-point">Auto には、テストを実行する stop フックを足す</div></section>
+<section id="s6" class="slide" data-num="6 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L05</span><div class="slide-title">フック：イベント・マッチャー・コマンドで、必ず実行させる</div></div><p class="slide-lead">設定は .claude/settings.json。いつ・何に・何をするか、の 3 部品</p><div class="slide-divider"></div><ul class="points"><li><strong>ブロック</strong>：終了コード 2 でブロックする。終了コード 1 では通ってしまう</li><li><strong>細かい応答</strong>：PreToolUse では JSON の permissionDecision（allow・deny・ask）と updatedInput も使える</li><li><strong>落とし穴</strong>：失敗したフックは通常ブロックしない。実際にコマンドを実行させて確かめる</li><li><strong>文脈の追加</strong>：compact マッチャーつきの SessionStart で、圧縮後に情報を戻せる</li></ul></div><div class="slide-point">フックが働いたことは、動かして確かめるまで信用しない</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>updatedInput は入力オブジェクト全体を置き換えるため、変更しないフィールドも含める必要がある。</p></aside></section>
+<section id="s7" class="slide" data-num="7 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L06・L07</span><div class="slide-title">繰り返しの作業は、スケジュールタスク・ヘッドレス・GitHub Actions へ</div></div><div class="slide-divider"></div><ul class="points"><li><strong>クラウドスケジュールタスク</strong>：プロンプト・リポジトリ・コネクタ・トリガーをまとめ、Anthropic のインフラで実行する。リサーチプレビューで、最短 1 時間に 1 回</li><li><strong>ヘッドレス</strong>：-p で対話 UI なしに実行し、JSON スキーマで構造化出力を受け取る。--bare は CI の依存を減らし、Agent SDK は自分の製品に組み込む</li><li><strong>使い分け</strong>：PR のコメントにはコードレビュー、CI での作業には GitHub Action</li><li><strong>制限</strong>：--max-turns、--allowedTools、--permission-mode dontAsk で、各ジョブに必要なものだけを与える</li></ul></div><div class="slide-point">まずは、クラウドスケジュールタスクから始める</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>コードレビューは Team または Enterprise プランが必要で、コメントを付けるだけ。判断と修正は人に委ねられる（L07）。</p></aside></section>
+<section id="s8" class="slide" data-num="8 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L08</span><div class="slide-title">無人の実行は、見ていなかった分だけ検証する</div></div><p class="slide-lead">きれいな説明文は、きれいなコードの証明にはならない</p><div class="slide-divider"></div><ul class="points"><li><strong>順序</strong>：要約からでなく差分から。/code-review を実行し、次に git diff を自分で読む</li><li><strong>ゲート</strong>：テストを実行し、失敗でターンの終了を拒否する stop フックと、編集ごとに lint・型チェックをする post-tool-use フック</li><li><strong>第二の意見</strong>：作り方の記憶を持たない新しいセッションかサブエージェントに、変更をレビューさせる</li></ul></div><div class="slide-point">実行に与えた自由に比例して、検証を真剣にする</div></section>
+<section id="s9" class="slide" data-num="9 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L09</span><div class="slide-title">プラグイン：動く設定を、1 つにして共有する</div></div><div class="slide-divider"></div><ul class="points"><li><strong>中身</strong>：Skills・サブエージェント・フック・MCP サーバー設定などを束ねた、1 つのインストール可能な単位</li><li><strong>使う側</strong>：/plugin install とマーケットプレイス。自分の権限でコードが動くので、先に詳細を読む。フックは自分のものと積み重なる</li><li><strong>作る側</strong>：.claude の要素をプラグインのフォルダへ移す。フックは hooks/hooks.json に置き、パスを CLAUDE_PLUGIN_ROOT の下にする</li><li><strong>試す</strong>：claude --plugin-dir で試す。マニフェストは任意で、必須は name だけ</li></ul></div><div class="slide-point">掲載されていることは、信頼できることと同じではない</div></section>
+<section id="s10" class="slide" data-num="10 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">任せる前に確かめる 4 つ</div></div><div class="slide-divider"></div><ol class="summary-list"><li><strong>範囲</strong>：始める前にプランモードで計画を読み、作業の範囲を決める</li><li><strong>置き場所</strong>：慣習は CLAUDE.md、手順はスキル、絶対のルールはフックに置く</li><li><strong>見張りの度合い</strong>：権限モードを作業に合わせる。無人なら Don&#x27;t ask か、Auto と stop フックの組み合わせにする</li><li><strong>検証</strong>：終わったら差分から読み、テストをフックでゲートにして、第二のレビュアーに見せる</li></ol></div></section>
+<section id="s11" class="slide" data-num="11 / 11"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-code-in-action" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">表紙（README）</a><span class="src-note"> — 9 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li><li><a href="#" target="_blank" rel="noreferrer">Q&amp;A</a><span class="src-note"> — 内容の確認のための質問と回答</span></li></ul></div></section>
+<div id="slide-counter">1 / 11</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
 <div id="overview-grid" class="overview-grid" role="group" aria-label="スライド一覧" hidden></div>
@@ -3602,6 +3615,7 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
+      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3613,8 +3627,8 @@ html[data-mode='present'] .app-header .app-logo {
   </div>
 </div>
 <script>
-const DECK_TITLE = "実践 Claude Code（解説スライド）";
-const DECK_MD = "---\ntitle: 実践 Claude Code（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# 実践 Claude Code\nsubtitle: 長い作業の操縦・指示・権限・自動化・プラグイン（取得日 2026-12-02）\nbadges: [コース, 製品を学ぶ]\n---\n<!-- slide: points -->\n## このコースで学ぶこと\n- **操縦**：計画を立て、コンテキスト圧縮と巻き戻しで進路を直す\n- **指示**：CLAUDE.md はガイダンス、絶対のルールはフック\n- **権限と自動化**：確認の回数を決め、無人の結果を差分で確かめる\n- **配布**：設定をプラグインにまとめてチームに配る\n> 機能の名前や条件は版と契約で変わる。取得時点の記載\n---\n<!-- slide: points -->\n## L01 長い作業を操縦する\n- **計画**：プランモードで、ソースを編集せずに調査して計画を出す\n- **圧縮**：/compact には、残す内容の指示を添える\n- **巻き戻し**：Rewind で、チェックポイントに戻る\n---\n<!-- slide: points -->\n## L02・L03 指示と検証\n- **CLAUDE.md**：強制ではなくガイダンス。具体的で検証できる文にする\n- **検証スキル**：テスト・差分・緩めの有無を、手順として固定する\n- **置き場所**：慣習は CLAUDE.md、手順はスキル、絶対のルールはフック\n---\n<!-- slide: points -->\n## L04 権限モード\n- **manual**：読み取りだけ自由。ほかは確認する\n- **auto**：分類器が意図を見る。正しさは見ない\n- **don't ask**：承認者がいない無人のパイプラインに向く\n---\n<!-- slide: points -->\n## L05 フック\n- **3 つの部分**：イベント、マッチャー、コマンド\n- **ブロック**：アクションの前のフックで、終了コード 2 で止める\n- **JSON**：allow・deny・ask を返し、updatedInput で書き換える\n> 失敗したフックは、通常ブロックしない\n---\n<!-- slide: points -->\n## L06・L07 自動化と GitHub 連携\n- **クラウド**：スケジュールタスクは既定の選択肢。リサーチプレビュー\n- **ヘッドレス**：-p で 1 回実行し、JSON で結果を受け取る\n- **レビューと Action**：コメントはコードレビュー、作業は Action\n---\n<!-- slide: points -->\n## L08・L09 検証とプラグイン\n- **無人の結果**：要約ではなく差分から読み、テストが走ったかを確かめる\n- **プラグイン**：スキル・エージェント・フック・MCP の設定を 1 単位にまとめる\n> プラグインは自分の権限でコードを実行する。導入の前に読む\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-code-in-action) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 9 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
+const DECK_TITLE = "実践Claude Code（解説スライド）";
+const DECK_MD = "---\ntitle: 実践Claude Code（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# 実践Claude Code\nsubtitle: 見ていない時間を、仕組みで埋める（取得日 2026-12-02）\nbadges: [コース, 製品を学ぶ]\n---\n<!-- slide: points -->\n## このコースの地図：任せる範囲を広げる 9 レッスン\nlead: 長時間・無人の実行を Claude Code に任せるための、操縦・指示・自動化・検証の手順\n- **操作する（L01）**：先に計画を読み、実行中は /compact・Rewind・Goal・Loop・worktree で操縦する\n- **設定する（L02〜L05）**：CLAUDE.md、検証スキル、権限モード、フックで、守らせたいことの置き場所を決める\n- **自動化する（L06・L07）**：スケジュールタスク、ヘッドレス、GitHub Actions に繰り返しを任せる\n- **検証して共有する（L08・L09）**：無人の結果は差分から確かめ、動く設定はプラグインにする\npoint: 任せる範囲を広げるほど、守らせる仕組みと確かめる手順を先に置く\nnote: モジュールの区切り（作業を操作する・Claudeを設定する・繰り返しの作業を自動化する・検証して共有する）は、Academy のカタログによる。コースの本文には無い。\n---\n<!-- slide: steps, layout: grid -->\nbadge: L01\n## 長時間のセッションを、計画 → 操縦 → 自律で進める\nlead: 習慣は 2 つ。始める前に作業の範囲を決めることと、実行中に操縦すること\n```steps\nstyle: cards\nitems:\n  - icon: \"🗺️\"\n    title: 計画\n    desc: プランモードで調査し、計画を読む\n  - icon: \"🧭\"\n    title: 操縦\n    desc: /compact に指示を添え、Rewind で戻る\n  - icon: \"🔁\"\n    title: 自律\n    desc: Goal は完了条件まで、Loop は外部をポーリング\n  - icon: \"🌳\"\n    title: 並行\n    desc: worktree で作業を分ける\n    tone: outline\n```\npoint: 計画は流し読みしない。コマンドの後に書いた内容が、要約に残るものを決める\n---\n<!-- slide: table -->\nbadge: L02・L03・L05\n## 守らせたいことの置き場所は、強制の強さで決める\n| 置き場所 | 性質 | 向く内容 |\n|---|---|---|\n| CLAUDE.md | ガイダンス。強制ではなく、長いほど従う可能性が下がる | 常に適用する慣習 |\n| スキル | タスク別の手順。完了時に自動で発動する | 検証など、手順のあるもの |\n| フック | 実際に実行されるコード | 飛ばせないルール |\npoint: 飛ばすことが許容できないルールは、従うかどうかに委ねず、フックにする\nnote: CLAUDE.md は Managed policy・User・Project・Local の 4 か所がすべて読み込まれる。import は整理のためで、読み込み量は減らない（L02）。\n---\n<!-- slide: table -->\nbadge: L04\n## 権限モードは 6 つ。見張りの度合いに合わせて選ぶ\n| モード | 切り替え・特徴 |\n|---|---|\n| Manual・Accept edits・Plan・Auto | shift-tab で切り替える |\n| Auto | 別の分類器モデルが実行前にレビューする。見るのは意図で、正しさではない |\n| Don't ask | 起動時に有効にする。承認する人がいない実行向け |\n| Bypass permissions | 隔離されたコンテナか仮想マシンの中でだけ実行する |\npoint: Auto には、テストを実行する stop フックを足す\n---\n<!-- slide: points -->\nbadge: L05\n## フック：イベント・マッチャー・コマンドで、必ず実行させる\nlead: 設定は .claude/settings.json。いつ・何に・何をするか、の 3 部品\n- **ブロック**：終了コード 2 でブロックする。終了コード 1 では通ってしまう\n- **細かい応答**：PreToolUse では JSON の permissionDecision（allow・deny・ask）と updatedInput も使える\n- **落とし穴**：失敗したフックは通常ブロックしない。実際にコマンドを実行させて確かめる\n- **文脈の追加**：compact マッチャーつきの SessionStart で、圧縮後に情報を戻せる\npoint: フックが働いたことは、動かして確かめるまで信用しない\nnote: updatedInput は入力オブジェクト全体を置き換えるため、変更しないフィールドも含める必要がある。\n---\n<!-- slide: points -->\nbadge: L06・L07\n## 繰り返しの作業は、スケジュールタスク・ヘッドレス・GitHub Actions へ\n- **クラウドスケジュールタスク**：プロンプト・リポジトリ・コネクタ・トリガーをまとめ、Anthropic のインフラで実行する。リサーチプレビューで、最短 1 時間に 1 回\n- **ヘッドレス**：-p で対話 UI なしに実行し、JSON スキーマで構造化出力を受け取る。--bare は CI の依存を減らし、Agent SDK は自分の製品に組み込む\n- **使い分け**：PR のコメントにはコードレビュー、CI での作業には GitHub Action\n- **制限**：--max-turns、--allowedTools、--permission-mode dontAsk で、各ジョブに必要なものだけを与える\npoint: まずは、クラウドスケジュールタスクから始める\nnote: コードレビューは Team または Enterprise プランが必要で、コメントを付けるだけ。判断と修正は人に委ねられる（L07）。\n---\n<!-- slide: points -->\nbadge: L08\n## 無人の実行は、見ていなかった分だけ検証する\nlead: きれいな説明文は、きれいなコードの証明にはならない\n- **順序**：要約からでなく差分から。/code-review を実行し、次に git diff を自分で読む\n- **ゲート**：テストを実行し、失敗でターンの終了を拒否する stop フックと、編集ごとに lint・型チェックをする post-tool-use フック\n- **第二の意見**：作り方の記憶を持たない新しいセッションかサブエージェントに、変更をレビューさせる\npoint: 実行に与えた自由に比例して、検証を真剣にする\n---\n<!-- slide: points -->\nbadge: L09\n## プラグイン：動く設定を、1 つにして共有する\n- **中身**：Skills・サブエージェント・フック・MCP サーバー設定などを束ねた、1 つのインストール可能な単位\n- **使う側**：/plugin install とマーケットプレイス。自分の権限でコードが動くので、先に詳細を読む。フックは自分のものと積み重なる\n- **作る側**：.claude の要素をプラグインのフォルダへ移す。フックは hooks/hooks.json に置き、パスを CLAUDE_PLUGIN_ROOT の下にする\n- **試す**：claude --plugin-dir で試す。マニフェストは任意で、必須は name だけ\npoint: 掲載されていることは、信頼できることと同じではない\n---\n<!-- slide: summary -->\n## 任せる前に確かめる 4 つ\n1. **範囲**：始める前にプランモードで計画を読み、作業の範囲を決める\n2. **置き場所**：慣習は CLAUDE.md、手順はスキル、絶対のルールはフックに置く\n3. **見張りの度合い**：権限モードを作業に合わせる。無人なら Don't ask か、Auto と stop フックの組み合わせにする\n4. **検証**：終わったら差分から読み、テストをフックでゲートにして、第二のレビュアーに見せる\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-code-in-action) — 取得日 2026-12-02\n- [表紙（README）](../README.md) — 9 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3894,6 +3908,67 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
+
+
+/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
+var notesOpen = false;
+function currentNotesHtml() {
+  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
+  return aside ? aside.innerHTML : '';
+}
+function refreshNotes() {
+  var btn = document.getElementById('notes-toggle');
+  var pop = document.getElementById('notes-popup');
+  if (!btn || !pop) return;
+  var hero = (currentView === 'hero');
+  var html = currentNotesHtml();
+  btn.classList.toggle('is-empty', !html);
+  btn.setAttribute('aria-expanded', String(hero && notesOpen));
+  pop.hidden = !(hero && notesOpen);
+  if (pop.hidden) return;
+  var body = document.getElementById('notes-body');
+  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
+  body.scrollTop = 0;
+  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
+  document.getElementById('notes-prev').disabled = (cur === 0);
+  document.getElementById('notes-next').disabled = (cur === total - 1);
+}
+function toggleNotes() {
+  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
+  if (currentView !== 'hero') {
+    notesOpen = true;
+    currentView = 'hero';
+    applyView();
+    return;
+  }
+  notesOpen = !notesOpen;
+  refreshNotes();
+}
+function closeNotes() {
+  notesOpen = false;
+  refreshNotes();
+}
+var baseUpdate = update;
+update = function () { baseUpdate(); refreshNotes(); };
+var baseApplyView = applyView;
+applyView = function () { baseApplyView(); refreshNotes(); };
+(function () {
+  var pop = document.getElementById('notes-popup');
+  if (pop) {
+    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
+    pop.addEventListener('mousedown', function (e) {
+      if (e.target.closest('button')) e.preventDefault();
+    });
+  }
+})();
+document.addEventListener('keydown', function (e) {
+  var t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
+  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
+});
+refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */
