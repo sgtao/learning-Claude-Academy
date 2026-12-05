@@ -6,31 +6,33 @@
 - `source_format`: html
 - `retrieved_at`: 2026-12-02
 - `profile`: article
-- `content_type`: 学習・ビジネス
+- `content_type`: 技術・ハウツー
 
 -----
 [toTop](#totoppage)
 ## セクション
-- 1 : L01 どのモデルをいつ使うか（when-to-use-what-model）
-- 2 : L02 実用最小限の評価（eval）を構築する（build-a-minimum-viable-eval）
-- 3 : L03 モデルをアップグレードする前にプロンプトを反復改善する（iterate-the-prompt-before-you-upgrade-the-model）
-- 4 : L04 本番環境でのEval：CI、バッチ処理、ドリフト（evals-in-production）
+入力の見出しによる区切りです。
+
+- 1 : [L01 どのモデルをいつ使うか（when-to-use-what-model）](https://academy.claude.com/ja/courses/introduction-to-evals)
+- 2 : [L02 実用最小限の評価（eval）を構築する（build-a-minimum-viable-eval）](https://academy.claude.com/ja/courses/introduction-to-evals)
+- 3 : [L03 モデルをアップグレードする前にプロンプトを反復改善する（iterate-the-prompt-before-you-upgrade-the-model）](https://academy.claude.com/ja/courses/introduction-to-evals)
+- 4 : [L04 本番環境でのEval：CI、バッチ処理、ドリフト（evals-in-production）](https://academy.claude.com/ja/courses/introduction-to-evals)
 
 -----
 [toTop](#totoppage)
 ## 概要
-モデルを推測ではなく測って選び、評価（eval）を小さく作り、プロンプトを直してからモデルを上げ、本番でも評価を回し続けるまでの 4 レッスンのコースです。例は架空の会社 Meridian の、プロジェクトレポートから 3 つのフィールドを抽出するプロンプトです。
+Claudeのモデルとプロンプトを、勘ではなく評価（eval）で測って決めるコースです。例は架空の会社Meridianで、月50件のプロジェクトレポートから3つのフィールドを抽出するプロンプトを扱います。L01は精度の下限と完了タスクあたりのコストでモデルを選び、L02はコード・LLM判定者・人の3つの採点方法で小さなevalを作り、L03はモデルを上げる前に失敗を読んでプロンプトを直し、L04はプルリクエストごとのスモークeval、Batch API、夜間の本番採点でドリフトを見張ります。画像の中身は読めていません。
 
 -----
 [toTop](#totoppage)
 ## 生成AIの総括
-### 測り、直し、本番でも測り続ける
+### 測ってから決め、直してから上げ、公開後も測り続ける
 - 横断分析：
-  - 選び方：精度の下限で候補を絞り、完了タスクあたりのコストで比べる。
-  - 作り方：本番に似たケースを小さく作り、採点は、コード・判定者・人に分ける。
-  - 直し方：モデルを上げる前に、失敗を種類とフィールドで読み、プロンプトを直す。
-  - 運用：プルリクエストで止め、バッチで全量を回し、夜に本番を少量採点する。
-- 一言まとめ：評価は、モデルを選ぶ前と変えた後と、本番の間で繰り返し使う測定の仕組みである。
+  - 決める順番：精度の下限を先に決めてからコストを見る（L01）。モデルを上げる前にプロンプトを直す（L03）。【補足】どちらも、高い選択肢より先に、安く確かめられるものを試す順番、という整理です。
+  - 採点の分担：正確に確かめられる欄はコード、文章は判定者、判断に委ねられるものは人（L02）。夜間の本番採点でも、判定者に人の目を足します（L04）。
+  - 人が先に書く答え：期待される答えは実行前に人が書き、判定者には見せません（L02）。本番の失敗も、人が期待される答えを書いてケースに加えます（L04）。
+  - 変化への備え：プロンプトの変更はスモークevalが止め、実際の入力の変化は夜間採点が見つけます。変更後は、直した列以外の列も確かめます（L03、L04）。
+- 一言まとめ：evalは、モデル選び、プロンプト修正、公開後の運用のすべてで、判断を意見から数値に置き換える仕組みである。
 
 -----
 [toTop](#totoppage)
