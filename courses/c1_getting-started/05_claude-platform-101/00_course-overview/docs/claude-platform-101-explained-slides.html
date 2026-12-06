@@ -3543,6 +3543,17 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
+  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
+    <div class="notes-header">
+      <span class="notes-title" aria-hidden="true">🗒️</span>
+      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
+      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
+      <span id="notes-page" class="notes-page"></span>
+      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
+    </div>
+    <div id="notes-body" class="notes-body"></div>
+  </div>
+  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3573,17 +3584,18 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 10"><div class="slide-inner"><h1>Claude Platform 101</h1><p class="subtitle">API からエージェントまで、Claude を製品に組み込む（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">API で構築する</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースで学ぶこと</div></div><div class="slide-divider"></div><ul class="points"><li><strong>三つの層</strong>：プリミティブ、インフラストラクチャ、コントロール</li><li><strong>基本</strong>：messages.create、モデルの選び方、エージェントループ</li><li><strong>拡張</strong>：ツール、思考、組み込みツール、Skills、MCP、コンテキスト</li><li><strong>任せ方</strong>：Managed Agents と、Claude Code での構築</li></ul><p class="note">コード例のモデル名や料金は版で変わる。実行前に公式の一覧で確かめる</p></div></section>
-<section id="s3" class="slide" data-num="3 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L01・L02 はじめの一歩</div></div><div class="slide-divider"></div><ul class="points"><li><strong>構成</strong>：REST API、SDK、CLI、コンソール</li><li><strong>最初の呼び出し</strong>：model、max_tokens、messages を渡す</li><li><strong>応答</strong>：content はブロックの配列</li></ul></div></section>
-<section id="s4" class="slide" data-num="4 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L03 モデルの選び方</div></div><div class="slide-divider"></div><ul class="points"><li><strong>四つのティア</strong>：Fable、Opus、Sonnet、Haiku</li><li><strong>進め方</strong>：評価を作り、Haiku から試し、足りなければ上げる</li><li><strong>測る</strong>：response.usage で入力と出力のトークン数を見る</li></ul></div></section>
-<section id="s5" class="slide" data-num="5 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L04・L05 エージェントループとツール</div></div><div class="slide-divider"></div><ul class="points"><li><strong>ループ</strong>：stop_reason が tool_use の間、ツールを実行して結果を返す</li><li><strong>ツール</strong>：利用者のコードが実行する。description が判断の手がかり</li><li><strong>省く</strong>：ツールランナーが、ループとスキーマの手書きを減らす</li></ul></div></section>
-<section id="s6" class="slide" data-num="6 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L06・L07 思考と組み込みツール</div></div><div class="slide-divider"></div><ul class="points"><li><strong>思考</strong>：難しい問題に使う。effort で深さを決める</li><li><strong>サーバーツール</strong>：ウェブ検索やコード実行を、Anthropic が実行する</li><li><strong>確かめる</strong>：検索で得た内容も、真実とは限らない</li></ul></div></section>
-<section id="s7" class="slide" data-num="7 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L08・L09 Skills と MCP</div></div><div class="slide-divider"></div><ul class="points"><li><strong>Skills</strong>：自分の手順を、SKILL.md のフォルダにまとめる</li><li><strong>MCP</strong>：サービス提供者が保守する統合に接続する</li><li><strong>使い分け</strong>：自分のデータはツール、手順は Skills、外部は MCP</li></ul></div></section>
-<section id="s8" class="slide" data-num="8 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L10 コンテキスト管理</div></div><div class="slide-divider"></div><ul class="points"><li><strong>中身</strong>：システムプロンプト、履歴、ツール定義と結果など</li><li><strong>四つのパターン</strong>：ジャストインタイム、圧縮、キャッシング、メモリ</li></ul><p class="note">ウィンドウが満杯になると、リクエストは失敗する</p></div></section>
-<section id="s9" class="slide" data-num="9 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L11・L12 Managed Agents</div></div><div class="slide-divider"></div><ul class="points"><li><strong>仕組み</strong>：エージェントループを Anthropic のインフラで実行する</li><li><strong>四つの基本</strong>：Agent、Environment、Session、Events</li><li><strong>確認</strong>：ルーブリックと独立したグレーダーで完了を判定する</li></ul></div></section>
-<section id="s10" class="slide" data-num="10 / 10"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-platform-101" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 13 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
-<div id="slide-counter">1 / 10</div>
+<section id="s1" class="slide active" data-num="1 / 11"><div class="slide-inner"><h1>Claude Platform 101</h1><p class="subtitle">messages.create から Managed Agents まで、Claudeを自分の製品の一部にする（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">Claude Platform</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースの地図：1回の呼び出しからエージェントへ</div></div><p class="slide-lead">L02 の messages.create のパターンの上に、ここから先のすべてが構築されていきます</p><div class="slide-divider"></div><ul class="points"><li><strong>L01〜L03</strong>：Claude Platformとは？、はじめてのAPI呼び出し、適切なモデルを選ぶ</li><li><strong>L04〜L06</strong>：エージェントループ、ツール使用、思考</li><li><strong>L07〜L10</strong>：組み込みツール、Skills、MCP、コンテキスト管理</li><li><strong>L11・L12</strong>：Managed Agents と、最初の Managed Agent</li><li><strong>L13</strong>：Claude Codeで構築する</li></ul></div><div class="slide-point">ループとツールはあなたが所有します。推論はClaudeが所有します（L04）</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>モジュールの区切りは Academy のカタログによる。コースの本文には無い。クイズと修了バッジは本文なし。</p></aside></section>
+<section id="s3" class="slide" data-num="3 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L01</span><div class="slide-title">Claude Platform の3つの層</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>層</th><th>中身</th><th>役割</th></tr></thead><tbody><tr><th>プリミティブ</th><td>Messages API、ツール使用、ファイル、ウェブ検索、コード実行、MCPサーバー、Skills</td><td>実際にコードから呼び出す要素</td></tr><tr><th>インフラストラクチャ</th><td>managed agent、リトライ、キュー、可観測性</td><td>エージェント型システムを構築・スケールする</td></tr><tr><th>コントロール</th><td>ダッシュボード、評価</td><td>本番環境で運用する</td></tr></tbody></table></div><div class="slide-point">プリミティブで構築し、インフラストラクチャでスケールし、コントロールで運用する</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>例は、ヘルプデスクアプリの「Claudeで返信を下書き」ボタン。クライアントを定義する、チケットを取得する、messages.create を呼び出す、レスポンスをボタンに返してレンダリングする、の4段。</p></aside></section>
+<section id="s4" class="slide" data-num="4 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L02・L03</span><div class="slide-title">はじめてのAPI呼び出しと、適切なモデル</div></div><p class="slide-lead">messages.create に model、max tokensの上限、messages を指定する</p><div class="slide-divider"></div><ul class="points"><li><strong>APIキー</strong>：<code>.env.local</code> に <code>ANTHROPIC_API_KEY=</code> を書き、<code>.gitignore</code> に追加する</li><li><strong>レスポンス</strong>：<code>content</code> はブロックの配列。ループして各ブロックの <code>type</code> を確認する</li><li><strong>4つのモデルティア</strong>：Fable、Opus、Sonnet、Haiku</li><li><strong>評価</strong>：実際のワークロードから抽出した代表的な例を20〜30個用意し、Haiku から順に試す</li></ul></div><div class="slide-point">適切なモデルとは、実際に出荷してもよいと思える出力を返す、最も安いモデルのことです</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p><code>response.usage</code> は入力トークン数と出力トークン数を報告し、請求額の根拠になる。最近のモデルはデフォルトで思考を行い、思考トークンは max_tokens にカウントされる。</p></aside></section>
+<section id="s5" class="slide" data-num="5 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L04</span><div class="slide-title">エージェントループの仕組み</div></div><p class="slide-lead">エージェントとは、ループの中にいるClaudeのことです</p><div class="slide-divider"></div><div class="steps-flow steps-cards"><div class="steps-item"><div class="steps-title">送信</div><div class="steps-desc">ツールを利用可能にした状態でClaudeにメッセージを送信する</div></div><div class="steps-item"><div class="steps-title">応答</div><div class="steps-desc">最終的な回答か、ツールの使用リクエスト</div></div><div class="steps-item"><div class="steps-title">実行</div><div class="steps-desc">あなたのコードがそのツールを実行する</div></div><div class="steps-item"><div class="steps-title">送り返す</div><div class="steps-desc">結果をClaudeに送り返す</div></div><div class="steps-item steps-item--outline"><div class="steps-title">繰り返す</div><div class="steps-desc">stop reason が tool_use である限り繰り返す</div></div></div></div><div class="slide-point">end_turn はClaudeが完了したことを意味し、それ以外の停止理由でもループは終了します</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>それ以外の停止理由の分岐を省略すると、max_tokens で打ち切られた応答のたびに同じリクエストを再送し、そのたびに料金が発生する。</p></aside></section>
+<section id="s6" class="slide" data-num="6 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L05・L06</span><div class="slide-title">ツール使用と思考</div></div><p class="slide-lead">Claudeはツールを実行するのではなく、あなたのコードが実行する</p><div class="slide-divider"></div><ul class="points"><li><strong>ツール</strong>：name、description、input schema を持つJSONスキーマ。<code>tools</code> 配列で渡す</li><li><strong>description</strong>：あいまいな説明は、エージェントが誤動作する最大の原因</li><li><strong>ツールランナー</strong>：ツール使用/ツール結果のループ全体を内部で処理する（ベータ版）</li><li><strong>思考</strong>：Opus 5 ではアダプティブ思考がデフォルトで有効。深さは <code>output_config</code> の effort で調整する</li></ul></div><div class="slide-point">トレードオフの多い難しい問題には思考を使い、単純な問題には使用を控える</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>effort のレベルは low、medium、high（デフォルト）、xhigh、max。推論の要約を確認するには &quot;display&quot;: &quot;summarized&quot; を追加する。</p></aside></section>
+<section id="s7" class="slide" data-num="7 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L07・L08・L09</span><div class="slide-title">組み込みツール、Skills、MCP</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>機能</th><th>何をするか</th><th>誰のものか</th></tr></thead><tbody><tr><th>サーバーツール</th><td>ウェブ検索、コード実行、ウェブフェッチ</td><td>Anthropicが実行する</td></tr><tr><th>ツール</th><td>Claudeをあなたの内部システムに接続する</td><td>自分のもの（メンテナンスもあなたの責任）</td></tr><tr><th>Skills</th><td>Claudeに手順を教える（SKILL.md）</td><td>自分のプロセス</td></tr><tr><th>MCP</th><td>Claudeをサードパーティのサービスに接続する</td><td>他の誰かのもの（サービス提供者が保守）</td></tr></tbody></table></div><div class="slide-point">ツールは自分のもの、Skillsは自分のプロセス、そしてMCPは他の誰かのもの</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>サーバーツールはエージェントループが不要で、結果は同じレスポンスの中に返る。Skills は起動時には名前と説明だけが読み込まれる。MCP は default_config と configs で使うツールを絞り込める。</p></aside></section>
+<section id="s8" class="slide" data-num="8 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L10</span><div class="slide-title">コンテキスト管理の4つのパターン</div></div><p class="slide-lead">目標はすべてを詰め込むことではなく、適切なものを詰め込むこと</p><div class="slide-divider"></div><ul class="points"><li><strong>ジャストインタイムコンテキスト</strong>：今必要なものを読み込み、残りはツールに取得させる</li><li><strong>サーバーサイド圧縮</strong>：<code>context_management</code> キーを追加すると、APIが古いターンを自動的に要約する</li><li><strong>プロンプトキャッシング</strong>：リクエストの安定した部分をマークし、呼び出し間で再利用する</li><li><strong>メモリツール</strong>：Claudeはツール呼び出しを介してメモリディレクトリの読み書きを行う</li></ul></div><div class="slide-point">各パターンは異なる障害モードに対応します：コスト、ウィンドウサイズ、ステートレス性</div></section>
+<section id="s9" class="slide" data-num="9 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L11・L12</span><div class="slide-title">Managed Agents：ループを Anthropic に委任する</div></div><p class="slide-lead">while ループを実行しているのではありません。イベントを送信し、イベントを読み取っているのです</p><div class="slide-divider"></div><div class="steps-flow steps-cards"><div class="steps-item"><div class="steps-title">Agent</div><div class="steps-desc">モデル、システムプロンプト、ツールセット。多くの実行にわたって再利用可能</div></div><div class="steps-item"><div class="steps-title">Environment</div><div class="steps-desc">エージェントが実行される場所。クラウドかセルフホストか、ネットワーク設定</div></div><div class="steps-item"><div class="steps-title">Session</div><div class="steps-desc">特定の Environment 内でのエージェントの単一の実行</div></div><div class="steps-item steps-item--outline"><div class="steps-title">Events</div><div class="steps-desc">出入りするメッセージ。キックオフの前に Event ストリームを開く</div></div></div></div><div class="slide-point">完全な制御が必要な場合は、手動のループを選んでください</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>L11 の例は、Kanbanボード（ルーブリックとグレーダー）、SaaSツールの価格の追跡（メモリストア）、監視スタックのアラート（マルチエージェント連携と権限ポリシー）。</p></aside></section>
+<section id="s10" class="slide" data-num="10 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">学んだあとに確かめる 5 つ</div></div><div class="slide-divider"></div><ol class="summary-list"><li><strong>呼び出し</strong>：<code>messages.create</code> の model、max_tokens、system、messages を指定できるか</li><li><strong>ループ</strong>：停止理由で分岐し、それ以外の停止理由でもループを抜けるか</li><li><strong>拡張</strong>：自分のデータにはツール、自分のプロセスにはSkills、サードパーティのサービスにはMCP を選べるか</li><li><strong>Managed Agents</strong>：Agent、Environment、Session を作り、キックオフの前に Event ストリームを開けるか</li><li><strong>Claude Code</strong>：ファイルをスタブ化し、Claude Codeに渡して、差分をレビューできるか（L13）</li></ol></div></section>
+<section id="s11" class="slide" data-num="11 / 11"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-platform-101" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">表紙（README）</a><span class="src-note"> — 13 レッスンの要点</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li><li><a href="#" target="_blank" rel="noreferrer">Q&amp;A</a><span class="src-note"> — 内容の確認のための質問と回答</span></li></ul></div></section>
+<div id="slide-counter">1 / 11</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
 <div id="overview-grid" class="overview-grid" role="group" aria-label="スライド一覧" hidden></div>
@@ -3603,6 +3615,7 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
+      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3615,7 +3628,7 @@ html[data-mode='present'] .app-header .app-logo {
 </div>
 <script>
 const DECK_TITLE = "Claude Platform 101（解説スライド）";
-const DECK_MD = "---\ntitle: Claude Platform 101（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Claude Platform 101\nsubtitle: API からエージェントまで、Claude を製品に組み込む（取得日 2026-12-02）\nbadges: [コース, API で構築する]\n---\n<!-- slide: points -->\n## このコースで学ぶこと\n- **三つの層**：プリミティブ、インフラストラクチャ、コントロール\n- **基本**：messages.create、モデルの選び方、エージェントループ\n- **拡張**：ツール、思考、組み込みツール、Skills、MCP、コンテキスト\n- **任せ方**：Managed Agents と、Claude Code での構築\n> コード例のモデル名や料金は版で変わる。実行前に公式の一覧で確かめる\n---\n<!-- slide: points -->\n## L01・L02 はじめの一歩\n- **構成**：REST API、SDK、CLI、コンソール\n- **最初の呼び出し**：model、max_tokens、messages を渡す\n- **応答**：content はブロックの配列\n---\n<!-- slide: points -->\n## L03 モデルの選び方\n- **四つのティア**：Fable、Opus、Sonnet、Haiku\n- **進め方**：評価を作り、Haiku から試し、足りなければ上げる\n- **測る**：response.usage で入力と出力のトークン数を見る\n---\n<!-- slide: points -->\n## L04・L05 エージェントループとツール\n- **ループ**：stop_reason が tool_use の間、ツールを実行して結果を返す\n- **ツール**：利用者のコードが実行する。description が判断の手がかり\n- **省く**：ツールランナーが、ループとスキーマの手書きを減らす\n---\n<!-- slide: points -->\n## L06・L07 思考と組み込みツール\n- **思考**：難しい問題に使う。effort で深さを決める\n- **サーバーツール**：ウェブ検索やコード実行を、Anthropic が実行する\n- **確かめる**：検索で得た内容も、真実とは限らない\n---\n<!-- slide: points -->\n## L08・L09 Skills と MCP\n- **Skills**：自分の手順を、SKILL.md のフォルダにまとめる\n- **MCP**：サービス提供者が保守する統合に接続する\n- **使い分け**：自分のデータはツール、手順は Skills、外部は MCP\n---\n<!-- slide: points -->\n## L10 コンテキスト管理\n- **中身**：システムプロンプト、履歴、ツール定義と結果など\n- **四つのパターン**：ジャストインタイム、圧縮、キャッシング、メモリ\n> ウィンドウが満杯になると、リクエストは失敗する\n---\n<!-- slide: points -->\n## L11・L12 Managed Agents\n- **仕組み**：エージェントループを Anthropic のインフラで実行する\n- **四つの基本**：Agent、Environment、Session、Events\n- **確認**：ルーブリックと独立したグレーダーで完了を判定する\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-platform-101) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 13 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
+const DECK_MD = "---\ntitle: Claude Platform 101（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Claude Platform 101\nsubtitle: messages.create から Managed Agents まで、Claudeを自分の製品の一部にする（取得日 2026-12-02）\nbadges: [コース, Claude Platform]\n---\n<!-- slide: points -->\n## このコースの地図：1回の呼び出しからエージェントへ\nlead: L02 の messages.create のパターンの上に、ここから先のすべてが構築されていきます\n- **L01〜L03**：Claude Platformとは？、はじめてのAPI呼び出し、適切なモデルを選ぶ\n- **L04〜L06**：エージェントループ、ツール使用、思考\n- **L07〜L10**：組み込みツール、Skills、MCP、コンテキスト管理\n- **L11・L12**：Managed Agents と、最初の Managed Agent\n- **L13**：Claude Codeで構築する\npoint: ループとツールはあなたが所有します。推論はClaudeが所有します（L04）\nnote: モジュールの区切りは Academy のカタログによる。コースの本文には無い。クイズと修了バッジは本文なし。\n---\n<!-- slide: table -->\nbadge: L01\n## Claude Platform の3つの層\n| 層 | 中身 | 役割 |\n|---|---|---|\n| プリミティブ | Messages API、ツール使用、ファイル、ウェブ検索、コード実行、MCPサーバー、Skills | 実際にコードから呼び出す要素 |\n| インフラストラクチャ | managed agent、リトライ、キュー、可観測性 | エージェント型システムを構築・スケールする |\n| コントロール | ダッシュボード、評価 | 本番環境で運用する |\npoint: プリミティブで構築し、インフラストラクチャでスケールし、コントロールで運用する\nnote: 例は、ヘルプデスクアプリの「Claudeで返信を下書き」ボタン。クライアントを定義する、チケットを取得する、messages.create を呼び出す、レスポンスをボタンに返してレンダリングする、の4段。\n---\n<!-- slide: points -->\nbadge: L02・L03\n## はじめてのAPI呼び出しと、適切なモデル\nlead: messages.create に model、max tokensの上限、messages を指定する\n- **APIキー**：`.env.local` に `ANTHROPIC_API_KEY=` を書き、`.gitignore` に追加する\n- **レスポンス**：`content` はブロックの配列。ループして各ブロックの `type` を確認する\n- **4つのモデルティア**：Fable、Opus、Sonnet、Haiku\n- **評価**：実際のワークロードから抽出した代表的な例を20〜30個用意し、Haiku から順に試す\npoint: 適切なモデルとは、実際に出荷してもよいと思える出力を返す、最も安いモデルのことです\nnote: `response.usage` は入力トークン数と出力トークン数を報告し、請求額の根拠になる。最近のモデルはデフォルトで思考を行い、思考トークンは max_tokens にカウントされる。\n---\n<!-- slide: steps -->\nbadge: L04\n## エージェントループの仕組み\nlead: エージェントとは、ループの中にいるClaudeのことです\n```steps\nstyle: cards\nitems:\n  - title: 送信\n    desc: ツールを利用可能にした状態でClaudeにメッセージを送信する\n  - title: 応答\n    desc: 最終的な回答か、ツールの使用リクエスト\n  - title: 実行\n    desc: あなたのコードがそのツールを実行する\n  - title: 送り返す\n    desc: 結果をClaudeに送り返す\n  - title: 繰り返す\n    desc: stop reason が tool_use である限り繰り返す\n    tone: outline\n```\npoint: end_turn はClaudeが完了したことを意味し、それ以外の停止理由でもループは終了します\nnote: それ以外の停止理由の分岐を省略すると、max_tokens で打ち切られた応答のたびに同じリクエストを再送し、そのたびに料金が発生する。\n---\n<!-- slide: points -->\nbadge: L05・L06\n## ツール使用と思考\nlead: Claudeはツールを実行するのではなく、あなたのコードが実行する\n- **ツール**：name、description、input schema を持つJSONスキーマ。`tools` 配列で渡す\n- **description**：あいまいな説明は、エージェントが誤動作する最大の原因\n- **ツールランナー**：ツール使用/ツール結果のループ全体を内部で処理する（ベータ版）\n- **思考**：Opus 5 ではアダプティブ思考がデフォルトで有効。深さは `output_config` の effort で調整する\npoint: トレードオフの多い難しい問題には思考を使い、単純な問題には使用を控える\nnote: effort のレベルは low、medium、high（デフォルト）、xhigh、max。推論の要約を確認するには \"display\": \"summarized\" を追加する。\n---\n<!-- slide: table -->\nbadge: L07・L08・L09\n## 組み込みツール、Skills、MCP\n| 機能 | 何をするか | 誰のものか |\n|---|---|---|\n| サーバーツール | ウェブ検索、コード実行、ウェブフェッチ | Anthropicが実行する |\n| ツール | Claudeをあなたの内部システムに接続する | 自分のもの（メンテナンスもあなたの責任） |\n| Skills | Claudeに手順を教える（SKILL.md） | 自分のプロセス |\n| MCP | Claudeをサードパーティのサービスに接続する | 他の誰かのもの（サービス提供者が保守） |\npoint: ツールは自分のもの、Skillsは自分のプロセス、そしてMCPは他の誰かのもの\nnote: サーバーツールはエージェントループが不要で、結果は同じレスポンスの中に返る。Skills は起動時には名前と説明だけが読み込まれる。MCP は default_config と configs で使うツールを絞り込める。\n---\n<!-- slide: points -->\nbadge: L10\n## コンテキスト管理の4つのパターン\nlead: 目標はすべてを詰め込むことではなく、適切なものを詰め込むこと\n- **ジャストインタイムコンテキスト**：今必要なものを読み込み、残りはツールに取得させる\n- **サーバーサイド圧縮**：`context_management` キーを追加すると、APIが古いターンを自動的に要約する\n- **プロンプトキャッシング**：リクエストの安定した部分をマークし、呼び出し間で再利用する\n- **メモリツール**：Claudeはツール呼び出しを介してメモリディレクトリの読み書きを行う\npoint: 各パターンは異なる障害モードに対応します：コスト、ウィンドウサイズ、ステートレス性\n---\n<!-- slide: steps -->\nbadge: L11・L12\n## Managed Agents：ループを Anthropic に委任する\nlead: while ループを実行しているのではありません。イベントを送信し、イベントを読み取っているのです\n```steps\nstyle: cards\nitems:\n  - title: Agent\n    desc: モデル、システムプロンプト、ツールセット。多くの実行にわたって再利用可能\n  - title: Environment\n    desc: エージェントが実行される場所。クラウドかセルフホストか、ネットワーク設定\n  - title: Session\n    desc: 特定の Environment 内でのエージェントの単一の実行\n  - title: Events\n    desc: 出入りするメッセージ。キックオフの前に Event ストリームを開く\n    tone: outline\n```\npoint: 完全な制御が必要な場合は、手動のループを選んでください\nnote: L11 の例は、Kanbanボード（ルーブリックとグレーダー）、SaaSツールの価格の追跡（メモリストア）、監視スタックのアラート（マルチエージェント連携と権限ポリシー）。\n---\n<!-- slide: summary -->\n## 学んだあとに確かめる 5 つ\n1. **呼び出し**：`messages.create` の model、max_tokens、system、messages を指定できるか\n2. **ループ**：停止理由で分岐し、それ以外の停止理由でもループを抜けるか\n3. **拡張**：自分のデータにはツール、自分のプロセスにはSkills、サードパーティのサービスにはMCP を選べるか\n4. **Managed Agents**：Agent、Environment、Session を作り、キックオフの前に Event ストリームを開けるか\n5. **Claude Code**：ファイルをスタブ化し、Claude Codeに渡して、差分をレビューできるか（L13）\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-platform-101) — 取得日 2026-12-02\n- [表紙（README）](../README.md) — 13 レッスンの要点\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3895,6 +3908,67 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
+
+
+/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
+var notesOpen = false;
+function currentNotesHtml() {
+  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
+  return aside ? aside.innerHTML : '';
+}
+function refreshNotes() {
+  var btn = document.getElementById('notes-toggle');
+  var pop = document.getElementById('notes-popup');
+  if (!btn || !pop) return;
+  var hero = (currentView === 'hero');
+  var html = currentNotesHtml();
+  btn.classList.toggle('is-empty', !html);
+  btn.setAttribute('aria-expanded', String(hero && notesOpen));
+  pop.hidden = !(hero && notesOpen);
+  if (pop.hidden) return;
+  var body = document.getElementById('notes-body');
+  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
+  body.scrollTop = 0;
+  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
+  document.getElementById('notes-prev').disabled = (cur === 0);
+  document.getElementById('notes-next').disabled = (cur === total - 1);
+}
+function toggleNotes() {
+  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
+  if (currentView !== 'hero') {
+    notesOpen = true;
+    currentView = 'hero';
+    applyView();
+    return;
+  }
+  notesOpen = !notesOpen;
+  refreshNotes();
+}
+function closeNotes() {
+  notesOpen = false;
+  refreshNotes();
+}
+var baseUpdate = update;
+update = function () { baseUpdate(); refreshNotes(); };
+var baseApplyView = applyView;
+applyView = function () { baseApplyView(); refreshNotes(); };
+(function () {
+  var pop = document.getElementById('notes-popup');
+  if (pop) {
+    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
+    pop.addEventListener('mousedown', function (e) {
+      if (e.target.closest('button')) e.preventDefault();
+    });
+  }
+})();
+document.addEventListener('keydown', function (e) {
+  var t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
+  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
+});
+refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */
