@@ -11,6 +11,8 @@
 | `check_index.py` | 台帳と索引の検査（状態の値・完了の条件・台帳に無いページ・索引と `steps/README.md` の古さ） | 毎回の最後 |
 | `check_numbers.py <ページ>` | スライド（`docs/`）の数字が原本か解説メモにあるか | ページを作ったとき |
 | `check_links.py [フォルダ]` | Markdown の相対リンク切れ | 毎回の最後 |
+| `check_all.py` | 全 `test_*.py`、索引・リンク・コース・概要・プロンプトの検査、「完了」の全ページの `page_status`。1 つでも不合格なら終了コード 1（手元でだけ通る）。判定の検査は `test_check_all.py` | 一括の変更の後 |
+| `check_prompts.py [フォルダ]` | LLM 用プロンプト：原本への依存、知識の字数と全体の上限、生成モデル、「範囲外の例」の語が原本に無いか、コードの行と括弧。検査の検査は `test_prompts.py` | プロンプトを作り直したあと |
 | `page_status.py <ページ>` | 1 ページ分の検査結果（JSON） | 調べたいとき |
 | `add_page.py <URL>` | 日本語版の URL 1 つを、取得・薄い判定・台帳への追加まで行う（止まる条件は 4 通り） | 台帳に無い新しいページを足すとき |
 | `page_readme.py <ID>` / `--all` | 解説メモがあるページ：「## 本文」の行を原本へのリンクだけにし、01_source.md に toTop の区切りを置き、解説メモ 5 本の冒頭リンクをそろえ（`toTopPage`＝`../README.md`、`toREADME`＝`./README.md`）、表紙の最後に「解説資料」（スライド HTML・原稿 MD へのリンク）を足し（「状態と関連資料」は置かない）。コース表紙（courses の 00_course-overview）は、一覧の見出しを「## レッスン一覧」、紹介文を「Claude Academy の該当レッスンです。」にする、一覧の各行のリンク先は `courses/lessons.csv` の各レッスンの URL にする（検査は test_lesson_list.py）。検査の結果は画面に出す（ファイルには書かない。何度でも同じ結果）。解説メモが無いページ：README が無いときだけ作る（`--force` で作り直す） | ページを作ったあと |
