@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude Enterprise の展開（解説スライド）</title>
+<title>Claude Enterpriseを自信を持って導入する（解説スライド）</title>
 <style>/* ==== theme-vars.css ==== */
 /* theme-vars.css
  * ライト/ダークテーマ × カラーパレットのCSS変数定義。
@@ -3543,6 +3543,17 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
+  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
+    <div class="notes-header">
+      <span class="notes-title" aria-hidden="true">🗒️</span>
+      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
+      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
+      <span id="notes-page" class="notes-page"></span>
+      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
+    </div>
+    <div id="notes-body" class="notes-body"></div>
+  </div>
+  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3573,17 +3584,18 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 10"><div class="slide-inner"><h1>Claude Enterprise の展開</h1><p class="subtitle">五つの決定で、自信を持って会社に広げる（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">製品を学ぶ</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースで学ぶこと</div></div><div class="slide-divider"></div><ul class="points"><li><strong>五つの決定</strong>：構造、アクセス、ガバナンス、支出、可視性</li><li><strong>順序</strong>：前の決定が、後の決定の範囲を決める</li><li><strong>オーナー</strong>：決定ごとに、誰が決めるかを指名する</li></ul><p class="note">例の会社 Pluto は架空。プランや画面は版と契約で変わる</p></div></section>
-<section id="s3" class="slide" data-num="3 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L01・L02・L03 土台を作る</div></div><div class="slide-divider"></div><ul class="points"><li><strong>目標</strong>：成功の姿と、会社の制約を先に書く</li><li><strong>オーナー</strong>：決定ごとに、責任者と関係者を指名する</li><li><strong>前提</strong>：ドメイン、IdP、SSO、プロビジョニング、Owner の割り当て</li></ul><p class="note">ドメインクレームは元に戻せない。前提を満たしてから有効にする</p></div></section>
-<section id="s4" class="slide" data-num="4 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L04・L05 組織とグループ</div></div><div class="slide-divider"></div><ul class="points"><li><strong>組織の数</strong>：契約、アイデンティティ、データ分離の境界で決める</li><li><strong>グループ</strong>：名前の付いたメンバーの集まり。IdP から同期する</li><li><strong>和集合</strong>：複数のグループの権限は、すべてのロールの和集合になる</li></ul></div></section>
-<section id="s5" class="slide" data-num="5 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L06・L07 サーフェスとコネクタ</div></div><div class="slide-divider"></div><ul class="points"><li><strong>サーフェス</strong>：組織のトグルが上限で、ロールで付与する</li><li><strong>既定モデル</strong>：組織またはロールごとに、費用と適合性で決める</li><li><strong>コネクタ</strong>：組織、ロール、メンバーの三つのゲートを通る</li></ul></div></section>
-<section id="s6" class="slide" data-num="6 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L08・L09 ガバナンスと上限</div></div><div class="slide-divider"></div><ul class="points"><li><strong>カスタマイズ</strong>：Skills、プロジェクト、組織の指示の統制</li><li><strong>配布</strong>：オーナーの配布、共有、グループ共有、公開の四つの統制</li><li><strong>上限</strong>：組織全体、グループ、メンバーの三つの層</li></ul></div></section>
-<section id="s7" class="slide" data-num="7 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L10・L11 支出と可視性</div></div><div class="slide-divider"></div><ul class="points"><li><strong>消費</strong>：人数だけでなく、消費量で請求額が決まる</li><li><strong>分析</strong>：ダッシュボード、チャット、API を使い分けて見直す</li><li><strong>記録</strong>：Compliance API、監査ログ、保持期間の違いを理解する</li></ul></div></section>
-<section id="s8" class="slide" data-num="8 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L12・L13 導入と決定のつながり</div></div><div class="slide-divider"></div><ul class="points"><li><strong>広がり</strong>：アクティブメンバー、週次で戻る人</li><li><strong>深さ</strong>：チャット、スキルやプロジェクト、コネクタの利用</li><li><strong>つながり</strong>：構造が最初に来て、ほかの決定はグループに紐づく</li></ul></div></section>
-<section id="s9" class="slide" data-num="9 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L14 新しい製品が登場したとき</div></div><div class="slide-divider"></div><ul class="points"><li><strong>三つの問い</strong>：誰が使えるか、何を伴うか、リスクを動かすか</li><li><strong>例</strong>：Claude Tag は、チャンネルの範囲と既定の利用者を決める</li></ul><p class="note">新しい製品は、同じ五つの決定で扱い直す</p></div></section>
-<section id="s10" class="slide" data-num="10 / 10"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 14 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
-<div id="slide-counter">1 / 10</div>
+<section id="s1" class="slide active" data-num="1 / 11"><div class="slide-inner"><h1>Claude Enterpriseを自信を持って導入する</h1><p class="subtitle">ロールアウトを形作る5つの決定（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">Claude Enterprise</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L01・L02</span><div class="slide-title">5つの決定事項を、この順序で決める</div></div><p class="slide-lead">それぞれが後続の決定事項の範囲を定める</p><div class="slide-divider"></div><ul class="points"><li><strong>構造とアイデンティティ（L04・L05）</strong>：いくつの組織を運用し、その中にどのグループを置くか</li><li><strong>アクセス（L06・L07）</strong>：各グループにどのサーフェス（メンバーがClaudeを利用する場所）とコネクタを与えるか</li><li><strong>ガバナンス（L08）</strong>：誰がカスタマイズを作成・共有できるか</li><li><strong>支出（L09・L10）</strong>：上限はどこに設定し、エスカレーションは誰が担うか</li><li><strong>可視性（L11・L12）</strong>：何を測定でき、データはどのくらいの期間保持されるか</li></ul></div><div class="slide-point">5つのうち2つは通常、あなた以外の人物が担当する（支出は予算をコミットする人、可視性はデータリスクに責任を持つ人）</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>このコースは管理者、具体的にはOwnerのために書かれている。判断力に焦点を当て、操作手順そのものは扱わない。コースは短いクイズで締めくくられる（クイズの本文は無い）。</p></aside></section>
+<section id="s3" class="slide" data-num="3 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L01</span><div class="slide-title">特に注意が必要な4つの設定</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>設定</th><th>扱うレッスン</th><th>注意する理由</th></tr></thead><tbody><tr><th>ドメインクレーム</th><td>L03</td><td>一度有効にすると元に戻せない</td></tr><tr><th>組織トポロジー</th><td>L04</td><td>後から統合・分割すると、影響を受けるすべてのメンバーを再プロビジョニングする</td></tr><tr><th>グループ構造</th><td>L05</td><td>稼働中のIdPグループとロールのマッピングを変更すると、対象のすべてのメンバーのアクセス権が変わる</td></tr><tr><th>データ保持</th><td>L11</td><td>より短い期間のもとで既に削除された会話は永久に失われる</td></tr></tbody></table></div><div class="slide-point">設定から始めるのではなく、最初に会社が本当に達成したいこと（成功の姿と制約）を見極める</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>Plutoは架空の例企業。目標は、四半期末までに5つの事業部門すべてが日常業務でClaudeを利用すること（各部門の週次アクティブ利用率で測定）と、Payments &amp; Trustからのセキュリティエスカレーションを一件も発生させないこと。</p></aside></section>
+<section id="s4" class="slide" data-num="4 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L03</span><div class="slide-title">最初の決定の前に、前提条件とドメインクレームを確かめる</div></div><p class="slide-lead">グループが同期されている場合、メンバーシップはIDプロバイダーで、権限は組織設定で変更する</p><div class="slide-divider"></div><ul class="points"><li><strong>ロックアウト対策の保険</strong>：少なくとも2名のメンバーに、グループ経由ではなく直接Ownerロールを割り当てる</li><li><strong>グループのセットアップをブロックする3つ</strong>：ドメインの検証、IDプロバイダー接続とシングルサインオンの強制、プロビジョニングアプリ</li><li><strong>並行して進められる</strong>：グループの命名規則。請求責任者は支出に関する決定まで不要</li><li><strong>ドメインクレーム</strong>：任意で、元に戻せない。30日間の移行ウィンドウの後、元の個人アカウントは無効化される</li></ul></div><div class="slide-point">「組織作成を制限する」は、ドメインをクレームしない場合でも有効にする価値がある</div></section>
+<section id="s5" class="slide" data-num="5 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L04・L05</span><div class="slide-title">組織は1つ、分けるのはグループとロールで</div></div><p class="slide-lead">組織とは、メンバー、グループ、設定、データを囲む境界</p><div class="slide-divider"></div><ul class="points"><li><strong>組織を複数にする場合</strong>：別個の契約、統合できない異なるIDプロバイダー、規制または契約によるデータの隔離</li><li><strong>分割の理由にならない</strong>：特定の部門に対する個別の支出上限、コネクタ設定、より厳格な方針</li><li><strong>和集合ルール</strong>：より狭いグループがより広いグループの付与を取り消すことはできない</li><li><strong>グループのパターン</strong>：組織図を反映する／リスクで階層化する／ハイブリッドアプローチ</li></ul></div><div class="slide-point">後から2つ目の組織を追加する方が、統合しすぎた1つの組織を後から分割するよりもコストが低い</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>Plutoは組織を1つにし、ハイブリッドパターンのグループに専用のpayments-engグループを加えた。</p></aside></section>
+<section id="s6" class="slide" data-num="6 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L06・L07</span><div class="slide-title">サーフェスは2つの層、コネクタは3つのゲート</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>ゲート</th><th>制御する内容</th><th>設定者</th></tr></thead><tbody><tr><th>組織ゲート</th><td>コネクタが組織内でそもそも利用可能かどうか</td><td>OwnerまたはPrimary Owner</td></tr><tr><th>ロールゲート</th><td>グループのロールにコネクタが含まれているかどうか</td><td>OwnerまたはPrimary Owner</td></tr><tr><th>メンバーゲート</th><td>このメンバーが自分のアカウントを接続し、Claudeが本人として動作することを許可しているかどうか</td><td>メンバー本人</td></tr></tbody></table></div><div class="slide-point">Claudeは接続先サービスにおけるメンバー本人の権限を引き継ぐ。書き込みアクセスはデータリスクオーナーの承認を検討する</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>サーフェスは、組織全体のトグル（上限）とロールへの付与の両方が許可している必要がある。サーフェスを後から付与するのは簡単で、コストがかかるのは取り上げる場合。</p></aside></section>
+<section id="s7" class="slide" data-num="7 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L08</span><div class="slide-title">カスタマイズの3つの方針</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>方針</th><th>選ぶべき場面</th><th>設定</th></tr></thead><tbody><tr><th>オープンな構築・レビュー済みの拡散</th><td>自由に実験・構築してほしく、審査できるCoEやチャンピオングループがある</td><td>Skillの共有オン、公開を「レビュー必須」</td></tr><tr><th>集中管理型</th><td>人員を配置した中央チームがすでにツールの作成・拡大方法を所有している</td><td>Skillの共有オフ、公開を「オフ」、Ownerによるプロビジョニングのみ</td></tr><tr><th>完全オープン型</th><td>小規模または高信頼の組織</td><td>すべての共有オン、公開を「オープン」</td></tr></tbody></table></div><div class="slide-point">緩めるのは自由、締めるのは慎重に。ライブラリからSkillを削除すると元に戻せない</div></section>
+<section id="s8" class="slide" data-num="8 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L09・L10</span><div class="slide-title">支出：上限は3つのレベル、増額の前に設定を見直す</div></div><p class="slide-lead">メンバーが上限に達すると、使用が一時停止される</p><div class="slide-divider"></div><ul class="points"><li><strong>3つのレベル</strong>：組織全体の上限／グループ上限／メンバー単位の上書き設定</li><li><strong>グループ上限</strong>：このグループの一人のメンバーが典型的にどれだけ必要とするか</li><li><strong>上限の前に支出を動かす設定</strong>：モデルのデフォルトとエフォートレベル、組織指示、カスタマイズ、メンバーのエージェント型利用の習慣</li><li><strong>3つの習慣</strong>：すべての増額を疑う／繰り返しの増額も疑う／一定の頻度で、両方向から上限をレビューする</li></ul></div><div class="slide-point">上限はどれも必須ではなく、上限を設定しなかったレベルは単純に無制限になる</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>Plutoは2か月目、Platformの増額リクエストを受け、定型的なプルリクエストの要約を実行する最も高性能なモデルが原因と分かったため、Platformのメンバーが持つEngineeringロールのデフォルトモデルを引き下げ、上限はそのままにした。</p></aside></section>
+<section id="s9" class="slide" data-num="9 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L11・L12</span><div class="slide-title">可視性：記録は先に、数値は診断として読む</div></div><p class="slide-lead">3つの要素：Compliance API、OpenTelemetry、保持期間</p><div class="slide-divider"></div><ul class="points"><li><strong>先に設定する</strong>：最初のアクセスから記録を有効にする日までの間は、後から埋められない空白が残る</li><li><strong>保持期間</strong>：最短のカスタム期間は30日。ゼロ保持のオプションはない</li><li><strong>広がり</strong>：アクティブメンバー数（グループ別）、週次で戻ってくるメンバー</li><li><strong>深さ</strong>：アクティブメンバー1人あたりのチャット数、利用中のスキルおよび／またはプロジェクト、コネクタの利用</li></ul></div><div class="slide-point">これらは証明ではなく診断として読み取る</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>Plutoでは4週間が経過した時点で、Opsだけがメンバーの約10パーセントのアクティブなまま横ばいだった。対処は設定変更ではなく有効化だった。</p></aside></section>
+<section id="s10" class="slide" data-num="10 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">キックオフの前と、新しい製品が登場したとき</div></div><div class="slide-divider"></div><ol class="summary-list"><li><strong>元に戻しにくい設定を見直す（L13）</strong>：ドメインの所有権確認、組織の数、グループマッピング、保持期間</li><li><strong>未解決の項目を片付ける（L13）</strong>：障害、解消するために何が必要か、決定期限</li><li><strong>計画の順序を決める（L13）</strong>：構造、アクセス、ガバナンス、支出、可視性、その後グループ単位で本番稼働</li><li><strong>新しい製品の3つの質問（L14）</strong>：誰がそれを使えるようにするか？／それは何を伴うか？／それはリスクを動かすか？</li></ol></div></section>
+<section id="s11" class="slide" data-num="11 / 11"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">表紙（README）</a><span class="src-note"> — コースの概要と、生成AIの総括</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li><li><a href="#" target="_blank" rel="noreferrer">Q&amp;A</a><span class="src-note"> — 内容の確認のための質問と回答</span></li></ul></div></section>
+<div id="slide-counter">1 / 11</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
 <div id="overview-grid" class="overview-grid" role="group" aria-label="スライド一覧" hidden></div>
@@ -3603,6 +3615,7 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
+      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3614,8 +3627,8 @@ html[data-mode='present'] .app-header .app-logo {
   </div>
 </div>
 <script>
-const DECK_TITLE = "Claude Enterprise の展開（解説スライド）";
-const DECK_MD = "---\ntitle: Claude Enterprise の展開（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Claude Enterprise の展開\nsubtitle: 五つの決定で、自信を持って会社に広げる（取得日 2026-12-02）\nbadges: [コース, 製品を学ぶ]\n---\n<!-- slide: points -->\n## このコースで学ぶこと\n- **五つの決定**：構造、アクセス、ガバナンス、支出、可視性\n- **順序**：前の決定が、後の決定の範囲を決める\n- **オーナー**：決定ごとに、誰が決めるかを指名する\n> 例の会社 Pluto は架空。プランや画面は版と契約で変わる\n---\n<!-- slide: points -->\n## L01・L02・L03 土台を作る\n- **目標**：成功の姿と、会社の制約を先に書く\n- **オーナー**：決定ごとに、責任者と関係者を指名する\n- **前提**：ドメイン、IdP、SSO、プロビジョニング、Owner の割り当て\n> ドメインクレームは元に戻せない。前提を満たしてから有効にする\n---\n<!-- slide: points -->\n## L04・L05 組織とグループ\n- **組織の数**：契約、アイデンティティ、データ分離の境界で決める\n- **グループ**：名前の付いたメンバーの集まり。IdP から同期する\n- **和集合**：複数のグループの権限は、すべてのロールの和集合になる\n---\n<!-- slide: points -->\n## L06・L07 サーフェスとコネクタ\n- **サーフェス**：組織のトグルが上限で、ロールで付与する\n- **既定モデル**：組織またはロールごとに、費用と適合性で決める\n- **コネクタ**：組織、ロール、メンバーの三つのゲートを通る\n---\n<!-- slide: points -->\n## L08・L09 ガバナンスと上限\n- **カスタマイズ**：Skills、プロジェクト、組織の指示の統制\n- **配布**：オーナーの配布、共有、グループ共有、公開の四つの統制\n- **上限**：組織全体、グループ、メンバーの三つの層\n---\n<!-- slide: points -->\n## L10・L11 支出と可視性\n- **消費**：人数だけでなく、消費量で請求額が決まる\n- **分析**：ダッシュボード、チャット、API を使い分けて見直す\n- **記録**：Compliance API、監査ログ、保持期間の違いを理解する\n---\n<!-- slide: points -->\n## L12・L13 導入と決定のつながり\n- **広がり**：アクティブメンバー、週次で戻る人\n- **深さ**：チャット、スキルやプロジェクト、コネクタの利用\n- **つながり**：構造が最初に来て、ほかの決定はグループに紐づく\n---\n<!-- slide: points -->\n## L14 新しい製品が登場したとき\n- **三つの問い**：誰が使えるか、何を伴うか、リスクを動かすか\n- **例**：Claude Tag は、チャンネルの範囲と既定の利用者を決める\n> 新しい製品は、同じ五つの決定で扱い直す\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 14 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
+const DECK_TITLE = "Claude Enterpriseを自信を持って導入する（解説スライド）";
+const DECK_MD = "---\ntitle: Claude Enterpriseを自信を持って導入する（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Claude Enterpriseを自信を持って導入する\nsubtitle: ロールアウトを形作る5つの決定（取得日 2026-12-02）\nbadges: [コース, Claude Enterprise]\n---\n<!-- slide: points -->\nbadge: L01・L02\n## 5つの決定事項を、この順序で決める\nlead: それぞれが後続の決定事項の範囲を定める\n- **構造とアイデンティティ（L04・L05）**：いくつの組織を運用し、その中にどのグループを置くか\n- **アクセス（L06・L07）**：各グループにどのサーフェス（メンバーがClaudeを利用する場所）とコネクタを与えるか\n- **ガバナンス（L08）**：誰がカスタマイズを作成・共有できるか\n- **支出（L09・L10）**：上限はどこに設定し、エスカレーションは誰が担うか\n- **可視性（L11・L12）**：何を測定でき、データはどのくらいの期間保持されるか\npoint: 5つのうち2つは通常、あなた以外の人物が担当する（支出は予算をコミットする人、可視性はデータリスクに責任を持つ人）\nnote: このコースは管理者、具体的にはOwnerのために書かれている。判断力に焦点を当て、操作手順そのものは扱わない。コースは短いクイズで締めくくられる（クイズの本文は無い）。\n---\n<!-- slide: table -->\nbadge: L01\n## 特に注意が必要な4つの設定\n| 設定 | 扱うレッスン | 注意する理由 |\n|---|---|---|\n| ドメインクレーム | L03 | 一度有効にすると元に戻せない |\n| 組織トポロジー | L04 | 後から統合・分割すると、影響を受けるすべてのメンバーを再プロビジョニングする |\n| グループ構造 | L05 | 稼働中のIdPグループとロールのマッピングを変更すると、対象のすべてのメンバーのアクセス権が変わる |\n| データ保持 | L11 | より短い期間のもとで既に削除された会話は永久に失われる |\npoint: 設定から始めるのではなく、最初に会社が本当に達成したいこと（成功の姿と制約）を見極める\nnote: Plutoは架空の例企業。目標は、四半期末までに5つの事業部門すべてが日常業務でClaudeを利用すること（各部門の週次アクティブ利用率で測定）と、Payments & Trustからのセキュリティエスカレーションを一件も発生させないこと。\n---\n<!-- slide: points -->\nbadge: L03\n## 最初の決定の前に、前提条件とドメインクレームを確かめる\nlead: グループが同期されている場合、メンバーシップはIDプロバイダーで、権限は組織設定で変更する\n- **ロックアウト対策の保険**：少なくとも2名のメンバーに、グループ経由ではなく直接Ownerロールを割り当てる\n- **グループのセットアップをブロックする3つ**：ドメインの検証、IDプロバイダー接続とシングルサインオンの強制、プロビジョニングアプリ\n- **並行して進められる**：グループの命名規則。請求責任者は支出に関する決定まで不要\n- **ドメインクレーム**：任意で、元に戻せない。30日間の移行ウィンドウの後、元の個人アカウントは無効化される\npoint: 「組織作成を制限する」は、ドメインをクレームしない場合でも有効にする価値がある\n---\n<!-- slide: points -->\nbadge: L04・L05\n## 組織は1つ、分けるのはグループとロールで\nlead: 組織とは、メンバー、グループ、設定、データを囲む境界\n- **組織を複数にする場合**：別個の契約、統合できない異なるIDプロバイダー、規制または契約によるデータの隔離\n- **分割の理由にならない**：特定の部門に対する個別の支出上限、コネクタ設定、より厳格な方針\n- **和集合ルール**：より狭いグループがより広いグループの付与を取り消すことはできない\n- **グループのパターン**：組織図を反映する／リスクで階層化する／ハイブリッドアプローチ\npoint: 後から2つ目の組織を追加する方が、統合しすぎた1つの組織を後から分割するよりもコストが低い\nnote: Plutoは組織を1つにし、ハイブリッドパターンのグループに専用のpayments-engグループを加えた。\n---\n<!-- slide: table -->\nbadge: L06・L07\n## サーフェスは2つの層、コネクタは3つのゲート\n| ゲート | 制御する内容 | 設定者 |\n|---|---|---|\n| 組織ゲート | コネクタが組織内でそもそも利用可能かどうか | OwnerまたはPrimary Owner |\n| ロールゲート | グループのロールにコネクタが含まれているかどうか | OwnerまたはPrimary Owner |\n| メンバーゲート | このメンバーが自分のアカウントを接続し、Claudeが本人として動作することを許可しているかどうか | メンバー本人 |\npoint: Claudeは接続先サービスにおけるメンバー本人の権限を引き継ぐ。書き込みアクセスはデータリスクオーナーの承認を検討する\nnote: サーフェスは、組織全体のトグル（上限）とロールへの付与の両方が許可している必要がある。サーフェスを後から付与するのは簡単で、コストがかかるのは取り上げる場合。\n---\n<!-- slide: table -->\nbadge: L08\n## カスタマイズの3つの方針\n| 方針 | 選ぶべき場面 | 設定 |\n|---|---|---|\n| オープンな構築・レビュー済みの拡散 | 自由に実験・構築してほしく、審査できるCoEやチャンピオングループがある | Skillの共有オン、公開を「レビュー必須」 |\n| 集中管理型 | 人員を配置した中央チームがすでにツールの作成・拡大方法を所有している | Skillの共有オフ、公開を「オフ」、Ownerによるプロビジョニングのみ |\n| 完全オープン型 | 小規模または高信頼の組織 | すべての共有オン、公開を「オープン」 |\npoint: 緩めるのは自由、締めるのは慎重に。ライブラリからSkillを削除すると元に戻せない\n---\n<!-- slide: points -->\nbadge: L09・L10\n## 支出：上限は3つのレベル、増額の前に設定を見直す\nlead: メンバーが上限に達すると、使用が一時停止される\n- **3つのレベル**：組織全体の上限／グループ上限／メンバー単位の上書き設定\n- **グループ上限**：このグループの一人のメンバーが典型的にどれだけ必要とするか\n- **上限の前に支出を動かす設定**：モデルのデフォルトとエフォートレベル、組織指示、カスタマイズ、メンバーのエージェント型利用の習慣\n- **3つの習慣**：すべての増額を疑う／繰り返しの増額も疑う／一定の頻度で、両方向から上限をレビューする\npoint: 上限はどれも必須ではなく、上限を設定しなかったレベルは単純に無制限になる\nnote: Plutoは2か月目、Platformの増額リクエストを受け、定型的なプルリクエストの要約を実行する最も高性能なモデルが原因と分かったため、Platformのメンバーが持つEngineeringロールのデフォルトモデルを引き下げ、上限はそのままにした。\n---\n<!-- slide: points -->\nbadge: L11・L12\n## 可視性：記録は先に、数値は診断として読む\nlead: 3つの要素：Compliance API、OpenTelemetry、保持期間\n- **先に設定する**：最初のアクセスから記録を有効にする日までの間は、後から埋められない空白が残る\n- **保持期間**：最短のカスタム期間は30日。ゼロ保持のオプションはない\n- **広がり**：アクティブメンバー数（グループ別）、週次で戻ってくるメンバー\n- **深さ**：アクティブメンバー1人あたりのチャット数、利用中のスキルおよび／またはプロジェクト、コネクタの利用\npoint: これらは証明ではなく診断として読み取る\nnote: Plutoでは4週間が経過した時点で、Opsだけがメンバーの約10パーセントのアクティブなまま横ばいだった。対処は設定変更ではなく有効化だった。\n---\n<!-- slide: summary -->\n## キックオフの前と、新しい製品が登場したとき\n1. **元に戻しにくい設定を見直す（L13）**：ドメインの所有権確認、組織の数、グループマッピング、保持期間\n2. **未解決の項目を片付ける（L13）**：障害、解消するために何が必要か、決定期限\n3. **計画の順序を決める（L13）**：構造、アクセス、ガバナンス、支出、可視性、その後グループ単位で本番稼働\n4. **新しい製品の3つの質問（L14）**：誰がそれを使えるようにするか？／それは何を伴うか？／それはリスクを動かすか？\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence) — 取得日 2026-12-02\n- [表紙（README）](../README.md) — コースの概要と、生成AIの総括\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3895,6 +3908,67 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
+
+
+/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
+var notesOpen = false;
+function currentNotesHtml() {
+  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
+  return aside ? aside.innerHTML : '';
+}
+function refreshNotes() {
+  var btn = document.getElementById('notes-toggle');
+  var pop = document.getElementById('notes-popup');
+  if (!btn || !pop) return;
+  var hero = (currentView === 'hero');
+  var html = currentNotesHtml();
+  btn.classList.toggle('is-empty', !html);
+  btn.setAttribute('aria-expanded', String(hero && notesOpen));
+  pop.hidden = !(hero && notesOpen);
+  if (pop.hidden) return;
+  var body = document.getElementById('notes-body');
+  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
+  body.scrollTop = 0;
+  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
+  document.getElementById('notes-prev').disabled = (cur === 0);
+  document.getElementById('notes-next').disabled = (cur === total - 1);
+}
+function toggleNotes() {
+  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
+  if (currentView !== 'hero') {
+    notesOpen = true;
+    currentView = 'hero';
+    applyView();
+    return;
+  }
+  notesOpen = !notesOpen;
+  refreshNotes();
+}
+function closeNotes() {
+  notesOpen = false;
+  refreshNotes();
+}
+var baseUpdate = update;
+update = function () { baseUpdate(); refreshNotes(); };
+var baseApplyView = applyView;
+applyView = function () { baseApplyView(); refreshNotes(); };
+(function () {
+  var pop = document.getElementById('notes-popup');
+  if (pop) {
+    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
+    pop.addEventListener('mousedown', function (e) {
+      if (e.target.closest('button')) e.preventDefault();
+    });
+  }
+})();
+document.addEventListener('keydown', function (e) {
+  var t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
+  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
+});
+refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */
