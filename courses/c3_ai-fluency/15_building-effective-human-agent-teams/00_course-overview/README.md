@@ -13,11 +13,11 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : L01 マルチプレイヤーAIが重要な理由（why-multiplayer-ai-matters）
-- 2 : L02 マルチプレイヤーエージェントは従来のAIツールとどう違うのか?（how-multiplayer-agents-differ）
-- 3 : L03 優れたヒューマン・エージェントチームとはどのようなものか（what-a-strong-team-looks-like）
-- 4 : L04 組織のチェックリスト（organizational-checklist）
-- 5 : L05 始めるための実践的な方法（practical-ways-to-get-started）
+- 1 : [L01 マルチプレイヤーAIが重要な理由（why-multiplayer-ai-matters）](https://academy.claude.com/ja/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters)
+- 2 : [L02 マルチプレイヤーエージェントは従来のAIツールとどう違うのか?（how-multiplayer-agents-differ）](https://academy.claude.com/ja/courses/building-effective-human-agent-teams/how-multiplayer-agents-differ)
+- 3 : [L03 優れたヒューマン・エージェントチームとはどのようなものか（what-a-strong-team-looks-like）](https://academy.claude.com/ja/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like)
+- 4 : [L04 組織のチェックリスト（organizational-checklist）](https://academy.claude.com/ja/courses/building-effective-human-agent-teams/organizational-checklist)
+- 5 : [L05 始めるための実践的な方法（practical-ways-to-get-started）](https://academy.claude.com/ja/courses/building-effective-human-agent-teams/practical-ways-to-get-started)
 
 -----
 [toTop](#totoppage)

@@ -13,19 +13,19 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 Claude Platformとは？（what-is-the-claude-platform）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 2 : [L02 はじめてのAPI呼び出し（your-first-api-call）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 3 : [L03 適切なモデルを選ぶ（choosing-the-right-model）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 4 : [L04 エージェントループの仕組み（the-agent-loop-explained）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 5 : [L05 ツール使用とは?（what-is-tool-use）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 6 : [L06 思考とは何か？（what-is-thinking）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 7 : [L07 組み込みツール（built-in-tools）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 8 : [L08 Skills（skills）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 9 : [L09 MCP（mcp）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 10 : [L10 コンテキスト管理（context-management）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 11 : [L11 Managed Agentsとは?（what-are-managed-agents）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 12 : [L12 最初の Managed Agent を構築する（building-your-first-managed-agent）](https://academy.claude.com/ja/courses/claude-platform-101)
-- 13 : [L13 Claude Codeで構築する（building-with-claude-code）](https://academy.claude.com/ja/courses/claude-platform-101)
+- 1 : [L01 Claude Platformとは？（what-is-the-claude-platform）](https://academy.claude.com/ja/courses/claude-platform-101/what-is-the-claude-platform)
+- 2 : [L02 はじめてのAPI呼び出し（your-first-api-call）](https://academy.claude.com/ja/courses/claude-platform-101/your-first-api-call)
+- 3 : [L03 適切なモデルを選ぶ（choosing-the-right-model）](https://academy.claude.com/ja/courses/claude-platform-101/choosing-the-right-model)
+- 4 : [L04 エージェントループの仕組み（the-agent-loop-explained）](https://academy.claude.com/ja/courses/claude-platform-101/the-agent-loop-explained)
+- 5 : [L05 ツール使用とは?（what-is-tool-use）](https://academy.claude.com/ja/courses/claude-platform-101/what-is-tool-use)
+- 6 : [L06 思考とは何か？（what-is-thinking）](https://academy.claude.com/ja/courses/claude-platform-101/what-is-thinking)
+- 7 : [L07 組み込みツール（built-in-tools）](https://academy.claude.com/ja/courses/claude-platform-101/built-in-tools)
+- 8 : [L08 Skills（skills）](https://academy.claude.com/ja/courses/claude-platform-101/skills)
+- 9 : [L09 MCP（mcp）](https://academy.claude.com/ja/courses/claude-platform-101/mcp)
+- 10 : [L10 コンテキスト管理（context-management）](https://academy.claude.com/ja/courses/claude-platform-101/context-management)
+- 11 : [L11 Managed Agentsとは?（what-are-managed-agents）](https://academy.claude.com/ja/courses/claude-platform-101/what-are-managed-agents)
+- 12 : [L12 最初の Managed Agent を構築する（building-your-first-managed-agent）](https://academy.claude.com/ja/courses/claude-platform-101/building-your-first-managed-agent)
+- 13 : [L13 Claude Codeで構築する（building-with-claude-code）](https://academy.claude.com/ja/courses/claude-platform-101/building-with-claude-code)
 
 -----
 [toTop](#totoppage)

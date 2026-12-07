@@ -13,14 +13,14 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 中小企業のためのAI活用力（ai-fluency-for-small-businesses）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
-- 2 : [L02 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
-- 3 : [L03 AIの能力と限界（ai-capabilities-and-limits）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
-- 4 : [L04 AIによる改善（researching-with-ai）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
-- 5 : [L05 透明なAI利用（using-data-with-ai）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
-- 6 : [L06 すべてを統合する（tying-it-all-together）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
-- 7 : [L07 ヒューマン・イン・ザ・ループ（human-in-the-loop）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
-- 8 : [L08 まとめと今後の展望（closure-and-looking-forward）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
+- 1 : [L01 中小企業のためのAI活用力（ai-fluency-for-small-businesses）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/ai-fluency-for-small-businesses)
+- 2 : [L02 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/the-4d-framework)
+- 3 : [L03 AIの能力と限界（ai-capabilities-and-limits）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/ai-capabilities-and-limits)
+- 4 : [L04 AIによる改善（researching-with-ai）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/researching-with-ai)
+- 5 : [L05 透明なAI利用（using-data-with-ai）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/using-data-with-ai)
+- 6 : [L06 すべてを統合する（tying-it-all-together）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/tying-it-all-together)
+- 7 : [L07 ヒューマン・イン・ザ・ループ（human-in-the-loop）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/human-in-the-loop)
+- 8 : [L08 まとめと今後の展望（closure-and-looking-forward）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses/closure-and-looking-forward)
 
 -----
 [toTop](#totoppage)

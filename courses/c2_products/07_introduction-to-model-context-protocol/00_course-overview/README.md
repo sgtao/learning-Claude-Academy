@@ -13,16 +13,16 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 MCPの紹介（introducing-mcp）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
-- 2 : [L02 MCPクライアント（mcp-clients）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
-- 3 : [L03 MCPでツールを定義する（defining-tools-with-mcp）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
-- 4 : [L04 サーバーインスペクター（the-server-inspector）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
-- 5 : [L05 クライアントの実装（implementing-a-client）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
-- 6 : [L06 リソースの定義（defining-resources）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
-- 7 : [L07 リソースへのアクセス（accessing-resources）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
-- 8 : [L08 プロンプトを定義する（defining-prompts）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
-- 9 : [L09 クライアントでのプロンプト（prompts-in-the-client）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
-- 10 : [L10 MCPの振り返り（mcp-review）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
+- 1 : [L01 MCPの紹介（introducing-mcp）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/introducing-mcp)
+- 2 : [L02 MCPクライアント（mcp-clients）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/mcp-clients)
+- 3 : [L03 MCPでツールを定義する（defining-tools-with-mcp）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/defining-tools-with-mcp)
+- 4 : [L04 サーバーインスペクター（the-server-inspector）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/the-server-inspector)
+- 5 : [L05 クライアントの実装（implementing-a-client）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/implementing-a-client)
+- 6 : [L06 リソースの定義（defining-resources）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/defining-resources)
+- 7 : [L07 リソースへのアクセス（accessing-resources）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/accessing-resources)
+- 8 : [L08 プロンプトを定義する（defining-prompts）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/defining-prompts)
+- 9 : [L09 クライアントでのプロンプト（prompts-in-the-client）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/prompts-in-the-client)
+- 10 : [L10 MCPの振り返り（mcp-review）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol/mcp-review)
 
 -----
 [toTop](#totoppage)

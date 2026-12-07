@@ -151,7 +151,7 @@ class CourseCoverTests(unittest.TestCase):
         if not (ROOT / self.PAGE / "README.md").is_file():
             self.skipTest("ページが無い")
         td = tempfile.TemporaryDirectory(); self.addCleanup(td.cleanup)
-        page = Path(td.name) / "p"
+        page = Path(td.name) / self.PAGE          # コース表紙と判定される階層に写す
         shutil.copytree(ROOT / self.PAGE, page, ignore=shutil.ignore_patterns(".work", "00_lessons"))
         _, rows = read_ledger()
         row = next(r for r in rows if r["page_dir"] == self.PAGE)

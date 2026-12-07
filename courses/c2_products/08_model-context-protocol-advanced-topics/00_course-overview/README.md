@@ -13,17 +13,17 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 サンプリング（sampling）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 2 : [L02 サンプリングウォークスルー（sampling-walkthrough）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 3 : [L03 ログと進捗通知（log-and-progress-notifications）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 4 : [L04 通知のウォークスルー（notifications-walkthrough）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 5 : [L05 Roots（roots）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 6 : [L06 Rootsウォークスルー（roots-walkthrough）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 7 : [L07 JSONメッセージタイプ（json-message-types）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 8 : [L08 STDIOトランスポート（the-stdio-transport）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 9 : [L09 StreamableHTTPトランスポート（the-streamablehttp-transport）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 10 : [L10 StreamableHTTPを徹底解説（streamablehttp-in-depth）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
-- 11 : [L11 状態とStreamableHTTPトランスポート（state-and-the-streamablehttp-transport）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
+- 1 : [L01 サンプリング（sampling）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/sampling)
+- 2 : [L02 サンプリングウォークスルー（sampling-walkthrough）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/sampling-walkthrough)
+- 3 : [L03 ログと進捗通知（log-and-progress-notifications）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/log-and-progress-notifications)
+- 4 : [L04 通知のウォークスルー（notifications-walkthrough）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/notifications-walkthrough)
+- 5 : [L05 Roots（roots）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/roots)
+- 6 : [L06 Rootsウォークスルー（roots-walkthrough）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/roots-walkthrough)
+- 7 : [L07 JSONメッセージタイプ（json-message-types）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/json-message-types)
+- 8 : [L08 STDIOトランスポート（the-stdio-transport）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/the-stdio-transport)
+- 9 : [L09 StreamableHTTPトランスポート（the-streamablehttp-transport）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/the-streamablehttp-transport)
+- 10 : [L10 StreamableHTTPを徹底解説（streamablehttp-in-depth）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/streamablehttp-in-depth)
+- 11 : [L11 状態とStreamableHTTPトランスポート（state-and-the-streamablehttp-transport）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics/state-and-the-streamablehttp-transport)
 
 -----
 [toTop](#totoppage)

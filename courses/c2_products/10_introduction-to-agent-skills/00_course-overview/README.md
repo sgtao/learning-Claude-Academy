@@ -13,12 +13,12 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 Skillsとは？（what-are-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
-- 2 : [L02 最初のスキルを作成する（creating-your-first-skill）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
-- 3 : [L03 設定と複数ファイルスキル（configuration-and-multi-file-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
-- 4 : [L04 Skillsとその他のClaude Code機能の比較（skills-vs-other-claude-code-features）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
-- 5 : [L05 スキルを共有する（sharing-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
-- 6 : [L06 スキルのトラブルシューティング（troubleshooting-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
+- 1 : [L01 Skillsとは？（what-are-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills/what-are-skills)
+- 2 : [L02 最初のスキルを作成する（creating-your-first-skill）](https://academy.claude.com/ja/courses/introduction-to-agent-skills/creating-your-first-skill)
+- 3 : [L03 設定と複数ファイルスキル（configuration-and-multi-file-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
+- 4 : [L04 Skillsとその他のClaude Code機能の比較（skills-vs-other-claude-code-features）](https://academy.claude.com/ja/courses/introduction-to-agent-skills/skills-vs-other-claude-code-features)
+- 5 : [L05 スキルを共有する（sharing-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills/sharing-skills)
+- 6 : [L06 スキルのトラブルシューティング（troubleshooting-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills/troubleshooting-skills)
 
 -----
 [toTop](#totoppage)

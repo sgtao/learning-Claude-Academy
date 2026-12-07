@@ -25,6 +25,7 @@ from common import (ROOT, read_ledger, today, has_memo, slide_mds, slide_htmls, 
                     LESSONS_HEADING, LESSONS_INTRO)
 from page_status import page_status
 import source_nav
+from course_intake import course_id_from_paths, read_lessons_csv
 
 STATUS_START, STATUS_END = "<!-- page-status:start -->", "<!-- page-status:end -->"
 SEP = "-----\n[toTop](#totoppage)"
@@ -197,6 +198,31 @@ def normalize_lesson_list(text, page):
     return LESSON_LIST_RE.sub(f"{LESSONS_HEADING}\n{LESSONS_INTRO}\n\n", text, count=1)
 
 
+# 一覧の 1 行：「- 1 : [題名（slug）](URL)」か、リンクの無い「- 1 : 題名（slug）」
+LESSON_ITEM_RE = re.compile(r"(?m)^(- \d+ : )\[?([^\n]*（([a-z0-9-]+)）)(?:\]\([^)\n]*\))?$")
+
+
+def normalize_lesson_links(text, page):
+    """コース表紙の「レッスン一覧」の各行のリンク先を、courses/lessons.csv の各レッスンの URL にする。
+    直すのは一覧の節の中の、末尾が（slug）で lessons.csv にある行だけ。ほかのページは変えない。"""
+    page = Path(page).resolve()
+    if page.name != "00_course-overview" or page.parent.parent.parent.name != "courses":
+        return text
+    cid = course_id_from_paths(page.parent.parent.name, page.parent.name)
+    urls = {x["slug"]: x["url"] for x in read_lessons_csv() if x["course_id"] == cid}
+    head, mark, rest = text.partition(f"\n{LESSONS_HEADING}\n") if not text.startswith(LESSONS_HEADING + "\n") \
+        else ("", LESSONS_HEADING + "\n", text[len(LESSONS_HEADING) + 1:])
+    if not mark:
+        return text
+    body, sep, tail = rest.partition("\n-----")
+    body = LESSON_ITEM_RE.sub(lambda m: f"{m.group(1)}[{m.group(2)}]({urls[m.group(3)]})" if m.group(3) in urls else m.group(0), body)
+    for line in body.split("\n"):                      # 直せない行は黙って残さず、画面に出す
+        m = LESSON_ITEM_RE.match(line)
+        if re.match(r"- \d+ : ", line) and not (m and m.group(3) in urls):
+            print(f"[warn] {cid}: lessons.csv の URL を付けられない行：{line}")
+    return head + mark + body + sep + tail
+
+
 def apply_source_nav(page):
     """01_source.md の本文に toTop の区切りを置く（assemble.py は置かない）。置いたら True。印が無いなど置けなければ画面に出す。"""
     f = Path(page) / "01_source.md"
@@ -222,7 +248,7 @@ def update_cover(r, page):
     normalize_nav(page)                                # 5 本の冒頭リンク
     f = page / "README.md"
     new = apply_cover_sections(normalize_section_links(normalize_source_link(f.read_text(encoding="utf-8"), r), r), slides_block(page))
-    f.write_text(normalize_lesson_list(new, page), encoding="utf-8")
+    f.write_text(normalize_lesson_links(normalize_lesson_list(new, page), page), encoding="utf-8")
     apply_source_nav(page)                             # 01_source.md の toTop の区切り
     return st
 

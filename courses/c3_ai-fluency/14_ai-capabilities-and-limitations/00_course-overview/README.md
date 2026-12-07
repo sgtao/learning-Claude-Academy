@@ -13,19 +13,19 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 AIの能力と限界の概要（intro-to-ai-capabilities-and-limitations）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 2 : [L02 AIが意味すること（what-we-mean-by-ai）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 3 : [L03 AIが個性を獲得する仕組み（how-ai-gets-its-character）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 4 : [L04 次トークン予測（next-token-prediction）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 5 : [L05 試してみよう：次トークン予測（try-it-out）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 6 : [L06 知識（knowledge）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 7 : [L07 試してみる：知識（try-it-out-31vzkl2dgi907）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 8 : [L08 ワーキングメモリ（working-memory）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 9 : [L09 実際に試してみる：ワーキングメモリ（try-it-out-q7hdjm9twcbt）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 10 : [L10 ステアラビリティ（steerability）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 11 : [L11 試してみよう：ステアラビリティ（try-it-out-y02xgkpa6wa7）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 12 : [L12 特性が衝突するとき（when-properties-collide）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
-- 13 : [L13 次のステップ（next-steps）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
+- 1 : [L01 AIの能力と限界の概要（intro-to-ai-capabilities-and-limitations）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations)
+- 2 : [L02 AIが意味すること（what-we-mean-by-ai）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/what-we-mean-by-ai)
+- 3 : [L03 AIが個性を獲得する仕組み（how-ai-gets-its-character）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/how-ai-gets-its-character)
+- 4 : [L04 次トークン予測（next-token-prediction）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/next-token-prediction)
+- 5 : [L05 試してみよう：次トークン予測（try-it-out）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/try-it-out)
+- 6 : [L06 知識（knowledge）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/knowledge)
+- 7 : [L07 試してみる：知識（try-it-out-31vzkl2dgi907）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/try-it-out-31vzkl2dgi907)
+- 8 : [L08 ワーキングメモリ（working-memory）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/working-memory)
+- 9 : [L09 実際に試してみる：ワーキングメモリ（try-it-out-q7hdjm9twcbt）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/try-it-out-q7hdjm9twcbt)
+- 10 : [L10 ステアラビリティ（steerability）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/steerability)
+- 11 : [L11 試してみよう：ステアラビリティ（try-it-out-y02xgkpa6wa7）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/try-it-out-y02xgkpa6wa7)
+- 12 : [L12 特性が衝突するとき（when-properties-collide）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/when-properties-collide)
+- 13 : [L13 次のステップ（next-steps）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations/next-steps)
 
 -----
 [toTop](#totoppage)

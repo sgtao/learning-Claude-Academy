@@ -13,10 +13,10 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : L01 はじめに：学習者からトレーナーへ（introduction-from-learner-to-trainer）
-- 2 : L02 キットの使い方（how-to-use-the-kit）
-- 3 : L03 デッキとファシリテーターガイド（deck-and-facilitator-guide）
-- 4 : L04 学習者用ワークブック（learner-workbook）
+- 1 : [L01 はじめに：学習者からトレーナーへ（introduction-from-learner-to-trainer）](https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)
+- 2 : [L02 キットの使い方（how-to-use-the-kit）](https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer/how-to-use-the-kit)
+- 3 : [L03 デッキとファシリテーターガイド（deck-and-facilitator-guide）](https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer/deck-and-facilitator-guide)
+- 4 : [L04 学習者用ワークブック（learner-workbook）](https://academy.claude.com/ja/courses/ai-fluency-for-pk-12-train-the-trainer/learner-workbook)
 
 -----
 [toTop](#totoppage)

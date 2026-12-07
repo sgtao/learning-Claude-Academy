@@ -13,16 +13,16 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 このコースの制作について（how-this-course-was-made）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
-- 2 : [L02 教育者のためのAI Fluencyへようこそ（welcome-to-ai-fluency-for-k-12-educators）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
-- 3 : [L03 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
-- 4 : [L04 探索しよう！（explore）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
-- 5 : [L05 AIの能力と限界（ai-capabilities-and-limitations）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
-- 6 : [L06 質の高いAI出力を作成する（creating-high-quality-ai-outputs-in-your-teaching-practice）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
-- 7 : [L07 倫理と責任あるAI利用（ethics-responsible-use）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
-- 8 : [L08 AIの憲法、教育法、そしてあなた（ai-s-constitution-pedagogy-and-you）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
-- 9 : [L09 すべてをまとめる（tying-it-all-together）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
-- 10 : [L10 締めくくりと発展（closure-and-enrichment）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
+- 1 : [L01 このコースの制作について（how-this-course-was-made）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/how-this-course-was-made)
+- 2 : [L02 教育者のためのAI Fluencyへようこそ（welcome-to-ai-fluency-for-k-12-educators）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/welcome-to-ai-fluency-for-k-12-educators)
+- 3 : [L03 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/the-4d-framework)
+- 4 : [L04 探索しよう！（explore）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/explore)
+- 5 : [L05 AIの能力と限界（ai-capabilities-and-limitations）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations)
+- 6 : [L06 質の高いAI出力を作成する（creating-high-quality-ai-outputs-in-your-teaching-practice）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/creating-high-quality-ai-outputs-in-your-teaching-practice)
+- 7 : [L07 倫理と責任あるAI利用（ethics-responsible-use）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/ethics-responsible-use)
+- 8 : [L08 AIの憲法、教育法、そしてあなた（ai-s-constitution-pedagogy-and-you）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you)
+- 9 : [L09 すべてをまとめる（tying-it-all-together）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/tying-it-all-together)
+- 10 : [L10 締めくくりと発展（closure-and-enrichment）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators/closure-and-enrichment)
 
 -----
 [toTop](#totoppage)

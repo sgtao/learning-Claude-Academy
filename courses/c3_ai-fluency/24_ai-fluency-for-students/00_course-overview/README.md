@@ -13,11 +13,11 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : L01 学生のためのAI活用力へようこそ（welcome-to-ai-fluency-for-students）
-- 2 : L02 AI活用力フレームワーク（ai-fluency-framework）
-- 3 : L03 学習パートナーとしてのAI（ai-as-a-learning-partner）
-- 4 : L04 キャリアプランニングにおけるAI（ai-in-career-planning）
-- 5 : L05 ループの中の人間であること（being-the-human-in-the-loop）
+- 1 : [L01 学生のためのAI活用力へようこそ（welcome-to-ai-fluency-for-students）](https://academy.claude.com/ja/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)
+- 2 : [L02 AI活用力フレームワーク（ai-fluency-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-students/ai-fluency-framework)
+- 3 : [L03 学習パートナーとしてのAI（ai-as-a-learning-partner）](https://academy.claude.com/ja/courses/ai-fluency-for-students/ai-as-a-learning-partner)
+- 4 : [L04 キャリアプランニングにおけるAI（ai-in-career-planning）](https://academy.claude.com/ja/courses/ai-fluency-for-students/ai-in-career-planning)
+- 5 : [L05 ループの中の人間であること（being-the-human-in-the-loop）](https://academy.claude.com/ja/courses/ai-fluency-for-students/being-the-human-in-the-loop)
 
 -----
 [toTop](#totoppage)

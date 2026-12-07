@@ -13,15 +13,15 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 Claudeが選ぶツールを作成する（creating-tools-that-claude-picks）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
-- 2 : [L02 厳格なツール使用：自分自身の呼び出しを拒否するのをやめる（strict-tool-use）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
-- 3 : [L03 並列ツール呼び出し：レイテンシを削減する（parallel-tool-calling）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
-- 4 : [L04 ツール呼び出しのストリーミング: 固まったスピナーとはもうお別れ（streaming-tool-calls）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
-- 5 : [L05 コード実行：Claudeが自ら書いたコードを実行する（code-execution）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
-- 6 : [L06 ウェブ検索: 信頼できるサイトからの回答（web-search）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
-- 7 : [L07 コンピューター操作: APIなしでデスクトップソフトウェアを自動化する（computer-use）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
-- 8 : [L08 ツール多用型ワークフローのコストを削減する（cut-the-cost-of-tool-heavy-workflows）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
-- 9 : [L09 自分のツールの修正を始めましょう（next-steps）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
+- 1 : [L01 Claudeが選ぶツールを作成する（creating-tools-that-claude-picks）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/creating-tools-that-claude-picks)
+- 2 : [L02 厳格なツール使用：自分自身の呼び出しを拒否するのをやめる（strict-tool-use）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/strict-tool-use)
+- 3 : [L03 並列ツール呼び出し：レイテンシを削減する（parallel-tool-calling）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/parallel-tool-calling)
+- 4 : [L04 ツール呼び出しのストリーミング: 固まったスピナーとはもうお別れ（streaming-tool-calls）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/streaming-tool-calls)
+- 5 : [L05 コード実行：Claudeが自ら書いたコードを実行する（code-execution）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/code-execution)
+- 6 : [L06 ウェブ検索: 信頼できるサイトからの回答（web-search）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/web-search)
+- 7 : [L07 コンピューター操作: APIなしでデスクトップソフトウェアを自動化する（computer-use）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/computer-use)
+- 8 : [L08 ツール多用型ワークフローのコストを削減する（cut-the-cost-of-tool-heavy-workflows）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/cut-the-cost-of-tool-heavy-workflows)
+- 9 : [L09 自分のツールの修正を始めましょう（next-steps）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api/next-steps)
 
 -----
 [toTop](#totoppage)

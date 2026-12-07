@@ -13,15 +13,15 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 ビルダーのためのAI活用力へようこそ（ai-fluency-for-builders）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
-- 2 : [L02 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
-- 3 : [L03 AIの能力と限界（ai-capabilities-and-limitations）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
-- 4 : [L04 委任力とビルダーのツールキット（delegation-the-builder-s-toolkit）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
-- 5 : [L05 記述力と優れたものづくり（description-building-great-things）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
-- 6 : [L06 コードのための評価力（discernment-for-code）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
-- 7 : [L07 ユーザー体験のための評価力（discernment-for-user-experience）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
-- 8 : [L08 自分が作ったものに責任を持つ（stand-behind-what-you-build）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
-- 9 : [L09 まとめと今後の展望（closure-looking-forward）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
+- 1 : [L01 ビルダーのためのAI活用力へようこそ（ai-fluency-for-builders）](https://academy.claude.com/ja/courses/ai-fluency-for-builders/ai-fluency-for-builders)
+- 2 : [L02 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-builders/the-4d-framework)
+- 3 : [L03 AIの能力と限界（ai-capabilities-and-limitations）](https://academy.claude.com/ja/courses/ai-fluency-for-builders/ai-capabilities-and-limitations)
+- 4 : [L04 委任力とビルダーのツールキット（delegation-the-builder-s-toolkit）](https://academy.claude.com/ja/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit)
+- 5 : [L05 記述力と優れたものづくり（description-building-great-things）](https://academy.claude.com/ja/courses/ai-fluency-for-builders/description-building-great-things)
+- 6 : [L06 コードのための評価力（discernment-for-code）](https://academy.claude.com/ja/courses/ai-fluency-for-builders/discernment-for-code)
+- 7 : [L07 ユーザー体験のための評価力（discernment-for-user-experience）](https://academy.claude.com/ja/courses/ai-fluency-for-builders/discernment-for-user-experience)
+- 8 : [L08 自分が作ったものに責任を持つ（stand-behind-what-you-build）](https://academy.claude.com/ja/courses/ai-fluency-for-builders/stand-behind-what-you-build)
+- 9 : [L09 まとめと今後の展望（closure-looking-forward）](https://academy.claude.com/ja/courses/ai-fluency-for-builders/closure-looking-forward)
 
 -----
 [toTop](#totoppage)

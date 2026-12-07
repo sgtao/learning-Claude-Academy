@@ -13,10 +13,10 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 どのモデルをいつ使うか（when-to-use-what-model）](https://academy.claude.com/ja/courses/introduction-to-evals)
-- 2 : [L02 実用最小限の評価（eval）を構築する（build-a-minimum-viable-eval）](https://academy.claude.com/ja/courses/introduction-to-evals)
-- 3 : [L03 モデルをアップグレードする前にプロンプトを反復改善する（iterate-the-prompt-before-you-upgrade-the-model）](https://academy.claude.com/ja/courses/introduction-to-evals)
-- 4 : [L04 本番環境でのEval：CI、バッチ処理、ドリフト（evals-in-production）](https://academy.claude.com/ja/courses/introduction-to-evals)
+- 1 : [L01 どのモデルをいつ使うか（when-to-use-what-model）](https://academy.claude.com/ja/courses/introduction-to-evals/when-to-use-what-model)
+- 2 : [L02 実用最小限の評価（eval）を構築する（build-a-minimum-viable-eval）](https://academy.claude.com/ja/courses/introduction-to-evals/build-a-minimum-viable-eval)
+- 3 : [L03 モデルをアップグレードする前にプロンプトを反復改善する（iterate-the-prompt-before-you-upgrade-the-model）](https://academy.claude.com/ja/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model)
+- 4 : [L04 本番環境でのEval：CI、バッチ処理、ドリフト（evals-in-production）](https://academy.claude.com/ja/courses/introduction-to-evals/evals-in-production)
 
 -----
 [toTop](#totoppage)

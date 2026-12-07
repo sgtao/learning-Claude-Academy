@@ -13,13 +13,13 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 ウェルカムとAI Fluencyの教え方へのアプローチ（welcome-approaches-to-teaching-ai-fluency）](https://academy.claude.com/ja/courses/teaching-ai-fluency)
-- 2 : [L02 デリゲーション・ディリジェンスループ（the-delegation-diligence-loop）](https://academy.claude.com/ja/courses/teaching-ai-fluency)
-- 3 : [L03 記述-洞察ループ（the-description-discernment-loop）](https://academy.claude.com/ja/courses/teaching-ai-fluency)
-- 4 : [L04 4Dをどのように評価するか？（how-do-we-assess-the-4ds）](https://academy.claude.com/ja/courses/teaching-ai-fluency)
-- 5 : [L05 AI Fluencyのための課題設計（designing-assignments-for-ai-fluency）](https://academy.claude.com/ja/courses/teaching-ai-fluency)
-- 6 : [L06 AIの影響とあなたの専門分野（ai-s-impact-and-your-discipline）](https://academy.claude.com/ja/courses/teaching-ai-fluency)
-- 7 : [L07 専門分野の知見をAI活用力に応用する（applying-discipline-expertise-to-ai-fluency）](https://academy.claude.com/ja/courses/teaching-ai-fluency)
+- 1 : [L01 ウェルカムとAI Fluencyの教え方へのアプローチ（welcome-approaches-to-teaching-ai-fluency）](https://academy.claude.com/ja/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)
+- 2 : [L02 デリゲーション・ディリジェンスループ（the-delegation-diligence-loop）](https://academy.claude.com/ja/courses/teaching-ai-fluency/the-delegation-diligence-loop)
+- 3 : [L03 記述-洞察ループ（the-description-discernment-loop）](https://academy.claude.com/ja/courses/teaching-ai-fluency/the-description-discernment-loop)
+- 4 : [L04 4Dをどのように評価するか？（how-do-we-assess-the-4ds）](https://academy.claude.com/ja/courses/teaching-ai-fluency/how-do-we-assess-the-4ds)
+- 5 : [L05 AI Fluencyのための課題設計（designing-assignments-for-ai-fluency）](https://academy.claude.com/ja/courses/teaching-ai-fluency/designing-assignments-for-ai-fluency)
+- 6 : [L06 AIの影響とあなたの専門分野（ai-s-impact-and-your-discipline）](https://academy.claude.com/ja/courses/teaching-ai-fluency/ai-s-impact-and-your-discipline)
+- 7 : [L07 専門分野の知見をAI活用力に応用する（applying-discipline-expertise-to-ai-fluency）](https://academy.claude.com/ja/courses/teaching-ai-fluency/applying-discipline-expertise-to-ai-fluency)
 
 -----
 [toTop](#totoppage)

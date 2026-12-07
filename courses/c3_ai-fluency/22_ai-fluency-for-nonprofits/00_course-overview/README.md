@@ -13,15 +13,15 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : L01 非営利団体向けAI Fluencyへようこそ（welcome-to-ai-fluency-for-nonprofits）
-- 2 : L02 4Dフレームワーク（the-4d-framework）
-- 3 : L03 AIを使ったリサーチ（researching-with-ai）
-- 4 : L04 AIを使った文章作成（writing-with-ai）
-- 5 : L05 プライバシーとデータの理解（understanding-privacy-and-data）
-- 6 : L06 AIによるデータ分析（data-analysis-with-ai）
-- 7 : L07 ワークフロー拡張（workflow-augmentation）
-- 8 : L08 統合（integration）
-- 9 : L09 次のステップ（next-steps）
+- 1 : [L01 非営利団体向けAI Fluencyへようこそ（welcome-to-ai-fluency-for-nonprofits）](https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/welcome-to-ai-fluency-for-nonprofits)
+- 2 : [L02 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/the-4d-framework)
+- 3 : [L03 AIを使ったリサーチ（researching-with-ai）](https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/researching-with-ai)
+- 4 : [L04 AIを使った文章作成（writing-with-ai）](https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/writing-with-ai)
+- 5 : [L05 プライバシーとデータの理解（understanding-privacy-and-data）](https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/understanding-privacy-and-data)
+- 6 : [L06 AIによるデータ分析（data-analysis-with-ai）](https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/data-analysis-with-ai)
+- 7 : [L07 ワークフロー拡張（workflow-augmentation）](https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/workflow-augmentation)
+- 8 : [L08 統合（integration）](https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/integration)
+- 9 : [L09 次のステップ（next-steps）](https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits/next-steps)
 
 -----
 [toTop](#totoppage)

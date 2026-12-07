@@ -13,10 +13,10 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : L01 教育者向けAI活用力入門（introduction-to-ai-fluency-for-educators）
-- 2 : L02 AI活用力フレームワークレビュー（ai-fluency-framework-review）
-- 3 : L03 AI活用力をコース設計と学習成果に適用する（applying-ai-fluency-to-course-design-and-learning-outcomes）
-- 4 : L04 AI活用力を学習教材と課題に適用する（applying-ai-fluency-to-learning-materials-and-assignments）
+- 1 : [L01 教育者向けAI活用力入門（introduction-to-ai-fluency-for-educators）](https://academy.claude.com/ja/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)
+- 2 : [L02 AI活用力フレームワークレビュー（ai-fluency-framework-review）](https://academy.claude.com/ja/courses/ai-fluency-for-educators/ai-fluency-framework-review)
+- 3 : [L03 AI活用力をコース設計と学習成果に適用する（applying-ai-fluency-to-course-design-and-learning-outcomes）](https://academy.claude.com/ja/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes)
+- 4 : [L04 AI活用力を学習教材と課題に適用する（applying-ai-fluency-to-learning-materials-and-assignments）](https://academy.claude.com/ja/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments)
 
 -----
 [toTop](#totoppage)

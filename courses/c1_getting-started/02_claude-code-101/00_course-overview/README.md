@@ -13,18 +13,18 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 Claude Codeとは？（what-is-claude-code）](https://academy.claude.com/ja/courses/claude-code-101)
-- 2 : [L02 Claude Codeの仕組み（how-claude-code-works）](https://academy.claude.com/ja/courses/claude-code-101)
-- 3 : [L03 Claude Codeのインストール（installing-claude-code）](https://academy.claude.com/ja/courses/claude-code-101)
-- 4 : [L04 初めてのプロンプト（your-first-prompt）](https://academy.claude.com/ja/courses/claude-code-101)
-- 5 : [L05 探索 → 計画 → コーディング → コミットのワークフロー（the-explore-plan-code-commit-workflow）](https://academy.claude.com/ja/courses/claude-code-101)
-- 6 : [L06 コンテキスト管理（context-management）](https://academy.claude.com/ja/courses/claude-code-101)
-- 7 : [L07 コードレビュー（code-review）](https://academy.claude.com/ja/courses/claude-code-101)
-- 8 : [L08 CLAUDE.mdファイル（the-claude-md-file）](https://academy.claude.com/ja/courses/claude-code-101)
-- 9 : [L09 サブエージェント（subagents）](https://academy.claude.com/ja/courses/claude-code-101)
-- 10 : [L10 Skills（skills）](https://academy.claude.com/ja/courses/claude-code-101)
-- 11 : [L11 MCP（mcp）](https://academy.claude.com/ja/courses/claude-code-101)
-- 12 : [L12 フック（hooks）](https://academy.claude.com/ja/courses/claude-code-101)
+- 1 : [L01 Claude Codeとは？（what-is-claude-code）](https://academy.claude.com/ja/courses/claude-code-101/what-is-claude-code)
+- 2 : [L02 Claude Codeの仕組み（how-claude-code-works）](https://academy.claude.com/ja/courses/claude-code-101/how-claude-code-works)
+- 3 : [L03 Claude Codeのインストール（installing-claude-code）](https://academy.claude.com/ja/courses/claude-code-101/installing-claude-code)
+- 4 : [L04 初めてのプロンプト（your-first-prompt）](https://academy.claude.com/ja/courses/claude-code-101/your-first-prompt)
+- 5 : [L05 探索 → 計画 → コーディング → コミットのワークフロー（the-explore-plan-code-commit-workflow）](https://academy.claude.com/ja/courses/claude-code-101/the-explore-plan-code-commit-workflow)
+- 6 : [L06 コンテキスト管理（context-management）](https://academy.claude.com/ja/courses/claude-code-101/context-management)
+- 7 : [L07 コードレビュー（code-review）](https://academy.claude.com/ja/courses/claude-code-101/code-review)
+- 8 : [L08 CLAUDE.mdファイル（the-claude-md-file）](https://academy.claude.com/ja/courses/claude-code-101/the-claude-md-file)
+- 9 : [L09 サブエージェント（subagents）](https://academy.claude.com/ja/courses/claude-code-101/subagents)
+- 10 : [L10 Skills（skills）](https://academy.claude.com/ja/courses/claude-code-101/skills)
+- 11 : [L11 MCP（mcp）](https://academy.claude.com/ja/courses/claude-code-101/mcp)
+- 12 : [L12 フック（hooks）](https://academy.claude.com/ja/courses/claude-code-101/hooks)
 
 -----
 [toTop](#totoppage)

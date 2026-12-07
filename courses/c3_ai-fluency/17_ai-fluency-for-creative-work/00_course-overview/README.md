@@ -13,14 +13,14 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : L01 クリエイティブワークのためのAI活用力へようこそ（welcome-to-ai-fluency-for-creative-work）
-- 2 : L02 創造的価値のレンズ（the-creative-value-lens）
-- 3 : L03 プロダクションレンズ（the-production-lens）
-- 4 : L04 4Dフレームワーク（the-4d-framework）
-- 5 : L05 記述力と評価力（description-and-discernment）
-- 6 : L06 委任力と倫理的責任（delegation-and-diligence）
-- 7 : L07 委任力の結果としてのAIの役割（ai-roles-as-delegation-outcomes）
-- 8 : L08 すべてを統合する（putting-it-all-together）
+- 1 : [L01 クリエイティブワークのためのAI活用力へようこそ（welcome-to-ai-fluency-for-creative-work）](https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work)
+- 2 : [L02 創造的価値のレンズ（the-creative-value-lens）](https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/the-creative-value-lens)
+- 3 : [L03 プロダクションレンズ（the-production-lens）](https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/the-production-lens)
+- 4 : [L04 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/the-4d-framework)
+- 5 : [L05 記述力と評価力（description-and-discernment）](https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/description-and-discernment)
+- 6 : [L06 委任力と倫理的責任（delegation-and-diligence）](https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/delegation-and-diligence)
+- 7 : [L07 委任力の結果としてのAIの役割（ai-roles-as-delegation-outcomes）](https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes)
+- 8 : [L08 すべてを統合する（putting-it-all-together）](https://academy.claude.com/ja/courses/ai-fluency-for-creative-work/putting-it-all-together)
 
 -----
 [toTop](#totoppage)

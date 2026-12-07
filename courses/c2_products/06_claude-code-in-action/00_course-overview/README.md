@@ -13,15 +13,15 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 長時間セッションを操縦する（steering-long-sessions）](https://academy.claude.com/ja/courses/claude-code-in-action)
-- 2 : [L02 Claudeが実際に従うCLAUDE.mdの書き方（a-claude-md-that-follows）](https://academy.claude.com/ja/courses/claude-code-in-action)
-- 3 : [L03 検証スキル（verification-skills）](https://academy.claude.com/ja/courses/claude-code-in-action)
-- 4 : [L04 権限モード（permission-modes）](https://academy.claude.com/ja/courses/claude-code-in-action)
-- 5 : [L05 フック（hooks）](https://academy.claude.com/ja/courses/claude-code-in-action)
-- 6 : [L06 スケジュールタスクとヘッドレス（routines-and-headless）](https://academy.claude.com/ja/courses/claude-code-in-action)
-- 7 : [L07 GitHub Actionsとコードレビュー（github-actions-and-code-review）](https://academy.claude.com/ja/courses/claude-code-in-action)
-- 8 : [L08 信頼する：無人実行の検証（trust-it-verifying-unsupervised-runs）](https://academy.claude.com/ja/courses/claude-code-in-action)
-- 9 : [L09 プラグイン（plugins）](https://academy.claude.com/ja/courses/claude-code-in-action)
+- 1 : [L01 長時間セッションを操縦する（steering-long-sessions）](https://academy.claude.com/ja/courses/claude-code-in-action/steering-long-sessions)
+- 2 : [L02 Claudeが実際に従うCLAUDE.mdの書き方（a-claude-md-that-follows）](https://academy.claude.com/ja/courses/claude-code-in-action/a-claude-md-that-follows)
+- 3 : [L03 検証スキル（verification-skills）](https://academy.claude.com/ja/courses/claude-code-in-action/verification-skills)
+- 4 : [L04 権限モード（permission-modes）](https://academy.claude.com/ja/courses/claude-code-in-action/permission-modes)
+- 5 : [L05 フック（hooks）](https://academy.claude.com/ja/courses/claude-code-in-action/hooks)
+- 6 : [L06 スケジュールタスクとヘッドレス（routines-and-headless）](https://academy.claude.com/ja/courses/claude-code-in-action/routines-and-headless)
+- 7 : [L07 GitHub Actionsとコードレビュー（github-actions-and-code-review）](https://academy.claude.com/ja/courses/claude-code-in-action/github-actions-and-code-review)
+- 8 : [L08 信頼する：無人実行の検証（trust-it-verifying-unsupervised-runs）](https://academy.claude.com/ja/courses/claude-code-in-action/trust-it-verifying-unsupervised-runs)
+- 9 : [L09 プラグイン（plugins）](https://academy.claude.com/ja/courses/claude-code-in-action/plugins)
 
 -----
 [toTop](#totoppage)

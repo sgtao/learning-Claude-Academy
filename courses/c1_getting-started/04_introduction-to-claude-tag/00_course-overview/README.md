@@ -13,17 +13,17 @@
 ## レッスン一覧
 Claude Academy の該当レッスンです。
 
-- 1 : [L01 Claudeをタグ付けしてできることを確認する（tag-claude-and-see-what-happens）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 2 : [L02 DMでのClaude（claude-in-a-dm）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 3 : [L03 パブリックチャンネルでのClaude（claude-in-a-public-channel）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 4 : [L04 プライベートチャンネルでのClaude（claude-in-a-private-channel）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 5 : [L05 作業に適した場所を選ぶ（pick-the-right-place-for-the-work）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 6 : [L06 メモリと指示を通じてClaudeの作業を改善する（refine-claudes-learning-through-feedback）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 7 : [L07 プロアクティビティ: タグ付けなしでClaudeが返信できるようにする（proactivity-let-claude-reply-without-being-tagged）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 8 : [L08 定期的な作業をスケジュールに組み込む（put-recurring-work-on-a-schedule）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 9 : [L09 Claude が取り組めるリクエストを書く（write-a-request-claude-can-work-with）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 10 : [L10 Claudeに任せる範囲を広げる（expand-what-claude-owns）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
-- 11 : [L11 チームの習慣を見直す（review-your-teams-habits）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
+- 1 : [L01 Claudeをタグ付けしてできることを確認する（tag-claude-and-see-what-happens）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/tag-claude-and-see-what-happens)
+- 2 : [L02 DMでのClaude（claude-in-a-dm）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/claude-in-a-dm)
+- 3 : [L03 パブリックチャンネルでのClaude（claude-in-a-public-channel）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/claude-in-a-public-channel)
+- 4 : [L04 プライベートチャンネルでのClaude（claude-in-a-private-channel）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/claude-in-a-private-channel)
+- 5 : [L05 作業に適した場所を選ぶ（pick-the-right-place-for-the-work）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/pick-the-right-place-for-the-work)
+- 6 : [L06 メモリと指示を通じてClaudeの作業を改善する（refine-claudes-learning-through-feedback）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/refine-claudes-learning-through-feedback)
+- 7 : [L07 プロアクティビティ: タグ付けなしでClaudeが返信できるようにする（proactivity-let-claude-reply-without-being-tagged）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/proactivity-let-claude-reply-without-being-tagged)
+- 8 : [L08 定期的な作業をスケジュールに組み込む（put-recurring-work-on-a-schedule）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/put-recurring-work-on-a-schedule)
+- 9 : [L09 Claude が取り組めるリクエストを書く（write-a-request-claude-can-work-with）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/write-a-request-claude-can-work-with)
+- 10 : [L10 Claudeに任せる範囲を広げる（expand-what-claude-owns）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/expand-what-claude-owns)
+- 11 : [L11 チームの習慣を見直す（review-your-teams-habits）](https://academy.claude.com/ja/courses/introduction-to-claude-tag/review-your-teams-habits)
 
 -----
 [toTop](#totoppage)
