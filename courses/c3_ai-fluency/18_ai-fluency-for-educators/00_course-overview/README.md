@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : L01 教育者向けAI活用力入門（introduction-to-ai-fluency-for-educators）
 - 2 : L02 AI活用力フレームワークレビュー（ai-fluency-framework-review）

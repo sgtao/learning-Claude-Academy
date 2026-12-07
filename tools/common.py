@@ -47,6 +47,10 @@ SOURCE_LINK_CHECKER = "[01_source.md](./01_source.md)"
 # 解説資料の節。後ろの区切りは、あってもなくてもよい（版によって違うため）
 SLIDES_BLOCK_RE = re.compile(re.escape(SLIDES_START) + r".*?" + re.escape(SLIDES_END) + r"\n(?:\n?" + re.escape(SEP_LINES) + r")?", re.S)
 
+# コース表紙の一覧の見出しと紹介文（2026-12-08 決定）。check_docs は見出し「## セクション」を必須にするので、検査の写しだけ戻す
+LESSONS_HEADING = "## レッスン一覧"
+LESSONS_INTRO = "Claude Academy の該当レッスンです。"
+LESSONS_RE = re.compile(r"(?m)^" + LESSONS_HEADING + r"$(?=\n" + LESSONS_INTRO + r"$)")
 
 from source_nav import strip_nav as strip_source_nav   # noqa: E402
 
@@ -57,6 +61,7 @@ def checker_view_text(text):
     それ以外は 1 字も変えない（ほかの検査項目は、本物のファイルのまま確かめる）。"""
     t = NAV_RE.sub(NAV_CHECKER, text, count=1)
     t = SOURCE_LINK_RE.sub(SOURCE_LINK_CHECKER, t, count=1)
+    t = LESSONS_RE.sub("## セクション", t, count=1)
     t = strip_source_nav(t)                      # 01_source.md の本文の toTop の区切り（本文のハッシュを照合するため取り除く）
     return SLIDES_BLOCK_RE.sub("", t, count=1)
 

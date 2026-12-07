@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 MCPの紹介（introducing-mcp）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)
 - 2 : [L02 MCPクライアント（mcp-clients）](https://academy.claude.com/ja/courses/introduction-to-model-context-protocol)

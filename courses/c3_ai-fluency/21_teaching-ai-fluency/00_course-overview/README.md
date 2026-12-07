@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 ウェルカムとAI Fluencyの教え方へのアプローチ（welcome-approaches-to-teaching-ai-fluency）](https://academy.claude.com/ja/courses/teaching-ai-fluency)
 - 2 : [L02 デリゲーション・ディリジェンスループ（the-delegation-diligence-loop）](https://academy.claude.com/ja/courses/teaching-ai-fluency)

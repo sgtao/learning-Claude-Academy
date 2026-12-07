@@ -10,8 +10,9 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
+
 - 1 : [L01 Skillsとは？（what-are-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
 - 2 : [L02 最初のスキルを作成する（creating-your-first-skill）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)
 - 3 : [L03 設定と複数ファイルスキル（configuration-and-multi-file-skills）](https://academy.claude.com/ja/courses/introduction-to-agent-skills)

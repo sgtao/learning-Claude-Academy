@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 APIへのアクセス（accessing-the-api）](https://academy.claude.com/ja/courses/building-with-the-claude-api)
 - 2 : [L02 APIキーを取得する（getting-an-api-key）](https://academy.claude.com/ja/courses/building-with-the-claude-api)

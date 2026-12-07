@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです（原本の `## Lnn` の65レッスン）。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 Claudeモデルの概要（overview-of-claude-models）](https://academy.claude.com/ja/courses/claude-with-amazon-bedrock)
 - 2 : [L02 APIへのアクセス（accessing-the-api）](https://academy.claude.com/ja/courses/claude-with-amazon-bedrock)

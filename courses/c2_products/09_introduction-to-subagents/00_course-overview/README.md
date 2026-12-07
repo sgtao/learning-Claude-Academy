@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 サブエージェントとは?（what-are-subagents）](https://academy.claude.com/ja/courses/introduction-to-subagents/what-are-subagents)
 - 2 : [L02 サブエージェントを作成する（creating-a-subagent）](https://academy.claude.com/ja/courses/introduction-to-subagents/creating-a-subagent)

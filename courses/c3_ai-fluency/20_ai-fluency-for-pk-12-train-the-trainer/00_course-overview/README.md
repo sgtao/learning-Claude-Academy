@@ -10,7 +10,9 @@
 
 -----
 [toTop](#totoppage)
-## セクション
+## レッスン一覧
+Claude Academy の該当レッスンです。
+
 - 1 : L01 はじめに：学習者からトレーナーへ（introduction-from-learner-to-trainer）
 - 2 : L02 キットの使い方（how-to-use-the-kit）
 - 3 : L03 デッキとファシリテーターガイド（deck-and-facilitator-guide）

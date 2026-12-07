@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : L01 非営利団体向けAI Fluencyへようこそ（welcome-to-ai-fluency-for-nonprofits）
 - 2 : L02 4Dフレームワーク（the-4d-framework）

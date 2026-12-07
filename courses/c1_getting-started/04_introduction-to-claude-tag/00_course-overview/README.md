@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 Claudeをタグ付けしてできることを確認する（tag-claude-and-see-what-happens）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)
 - 2 : [L02 DMでのClaude（claude-in-a-dm）](https://academy.claude.com/ja/courses/introduction-to-claude-tag)

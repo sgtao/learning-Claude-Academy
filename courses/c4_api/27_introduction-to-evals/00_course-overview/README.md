@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 どのモデルをいつ使うか（when-to-use-what-model）](https://academy.claude.com/ja/courses/introduction-to-evals)
 - 2 : [L02 実用最小限の評価（eval）を構築する（build-a-minimum-viable-eval）](https://academy.claude.com/ja/courses/introduction-to-evals)

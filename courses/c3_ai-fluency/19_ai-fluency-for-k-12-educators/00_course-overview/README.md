@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 このコースの制作について（how-this-course-was-made）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)
 - 2 : [L02 教育者のためのAI Fluencyへようこそ（welcome-to-ai-fluency-for-k-12-educators）](https://academy.claude.com/ja/courses/ai-fluency-for-k-12-educators)

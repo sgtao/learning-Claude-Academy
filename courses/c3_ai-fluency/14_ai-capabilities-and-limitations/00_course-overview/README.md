@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 AIの能力と限界の概要（intro-to-ai-capabilities-and-limitations）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)
 - 2 : [L02 AIが意味すること（what-we-mean-by-ai）](https://academy.claude.com/ja/courses/ai-capabilities-and-limitations)

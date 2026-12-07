@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 Claudeが選ぶツールを作成する（creating-tools-that-claude-picks）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)
 - 2 : [L02 厳格なツール使用：自分自身の呼び出しを拒否するのをやめる（strict-tool-use）](https://academy.claude.com/ja/courses/tool-use-with-the-messages-api)

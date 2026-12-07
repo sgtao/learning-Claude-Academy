@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 5つの決定事項とフレーム（five-decisions-and-the-frame）](https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence)
 - 2 : [L02 オーナーとインテーク（owners-and-intake）](https://academy.claude.com/ja/courses/deploying-claude-enterprise-with-confidence)

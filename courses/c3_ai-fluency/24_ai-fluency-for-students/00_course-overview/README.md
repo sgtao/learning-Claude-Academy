@@ -10,7 +10,9 @@
 
 -----
 [toTop](#totoppage)
-## セクション
+## レッスン一覧
+Claude Academy の該当レッスンです。
+
 - 1 : L01 学生のためのAI活用力へようこそ（welcome-to-ai-fluency-for-students）
 - 2 : L02 AI活用力フレームワーク（ai-fluency-framework）
 - 3 : L03 学習パートナーとしてのAI（ai-as-a-learning-partner）

@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 長時間セッションを操縦する（steering-long-sessions）](https://academy.claude.com/ja/courses/claude-code-in-action)
 - 2 : [L02 Claudeが実際に従うCLAUDE.mdの書き方（a-claude-md-that-follows）](https://academy.claude.com/ja/courses/claude-code-in-action)

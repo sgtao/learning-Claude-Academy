@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 ビルダーのためのAI活用力へようこそ（ai-fluency-for-builders）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)
 - 2 : [L02 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-builders)

@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです（原本の `## Lnn` の66レッスン）。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 APIへのアクセス（accessing-the-api）](https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai)
 - 2 : [L02 Vertex AI セットアップ（vertex-ai-setup）](https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai)

@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 サンプリング（sampling）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)
 - 2 : [L02 サンプリングウォークスルー（sampling-walkthrough）](https://academy.claude.com/ja/courses/model-context-protocol-advanced-topics)

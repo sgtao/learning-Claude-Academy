@@ -21,7 +21,8 @@ import os, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (ROOT, read_ledger, today, has_memo, slide_mds, slide_htmls, MEMO_FILES,
-                    NAV_RE, NAV_NEW, SLIDES_START, SLIDES_END, SEP_LINES, SLIDES_BLOCK_RE)
+                    NAV_RE, NAV_NEW, SLIDES_START, SLIDES_END, SEP_LINES, SLIDES_BLOCK_RE,
+                    LESSONS_HEADING, LESSONS_INTRO)
 from page_status import page_status
 import source_nav
 
@@ -181,6 +182,21 @@ def normalize_section_links(text, r):
     return SECTION_LINK_RE.sub(lambda m: f"{m.group(1)}({r['url']})", text)
 
 
+# 見出しと、その直後の紹介の行（一覧の「- 」でも区切りでもない行と空行）
+# 消すのは見出しと、その下の空行・道具が書く紹介文だけ。ほかの行（一覧、ひな形の印）には触れない
+LESSON_LIST_RE = re.compile(r"(?m)^(?:## セクション|" + LESSONS_HEADING + r")[ \t]*\n"
+                            r"(?:(?:入力の見出しによる区切りです[^\n]*|" + LESSONS_INTRO + r")?[ \t]*\n)*")
+
+
+def normalize_lesson_list(text, page):
+    """コース表紙（courses/<分野>/<コース>/00_course-overview）の一覧の見出しと紹介文をそろえる。
+    ほかのページ（レッスン単位、steps/）と、一覧の項目の行は変えない。"""
+    page = Path(page).resolve()
+    if page.name != "00_course-overview" or page.parent.parent.parent.name != "courses":
+        return text
+    return LESSON_LIST_RE.sub(f"{LESSONS_HEADING}\n{LESSONS_INTRO}\n\n", text, count=1)
+
+
 def apply_source_nav(page):
     """01_source.md の本文に toTop の区切りを置く（assemble.py は置かない）。置いたら True。印が無いなど置けなければ画面に出す。"""
     f = Path(page) / "01_source.md"
@@ -206,7 +222,7 @@ def update_cover(r, page):
     normalize_nav(page)                                # 5 本の冒頭リンク
     f = page / "README.md"
     new = apply_cover_sections(normalize_section_links(normalize_source_link(f.read_text(encoding="utf-8"), r), r), slides_block(page))
-    f.write_text(new, encoding="utf-8")
+    f.write_text(normalize_lesson_list(new, page), encoding="utf-8")
     apply_source_nav(page)                             # 01_source.md の toTop の区切り
     return st
 

@@ -10,7 +10,9 @@
 
 -----
 [toTop](#totoppage)
-## セクション
+## レッスン一覧
+Claude Academy の該当レッスンです。
+
 - 1 : L01 クリエイティブワークのためのAI活用力へようこそ（welcome-to-ai-fluency-for-creative-work）
 - 2 : L02 創造的価値のレンズ（the-creative-value-lens）
 - 3 : L03 プロダクションレンズ（the-production-lens）

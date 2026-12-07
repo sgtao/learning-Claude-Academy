@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 Claude Codeとは？（what-is-claude-code）](https://academy.claude.com/ja/courses/claude-code-101)
 - 2 : [L02 Claude Codeの仕組み（how-claude-code-works）](https://academy.claude.com/ja/courses/claude-code-101)

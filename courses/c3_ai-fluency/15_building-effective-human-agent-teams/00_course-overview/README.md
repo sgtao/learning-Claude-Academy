@@ -10,7 +10,9 @@
 
 -----
 [toTop](#totoppage)
-## セクション
+## レッスン一覧
+Claude Academy の該当レッスンです。
+
 - 1 : L01 マルチプレイヤーAIが重要な理由（why-multiplayer-ai-matters）
 - 2 : L02 マルチプレイヤーエージェントは従来のAIツールとどう違うのか?（how-multiplayer-agents-differ）
 - 3 : L03 優れたヒューマン・エージェントチームとはどのようなものか（what-a-strong-team-looks-like）

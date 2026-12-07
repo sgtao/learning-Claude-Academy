@@ -10,8 +10,8 @@
 
 -----
 [toTop](#totoppage)
-## セクション
-入力の見出しによる区切りです。
+## レッスン一覧
+Claude Academy の該当レッスンです。
 
 - 1 : [L01 中小企業のためのAI活用力（ai-fluency-for-small-businesses）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
 - 2 : [L02 4Dフレームワーク（the-4d-framework）](https://academy.claude.com/ja/courses/ai-fluency-for-small-businesses)
