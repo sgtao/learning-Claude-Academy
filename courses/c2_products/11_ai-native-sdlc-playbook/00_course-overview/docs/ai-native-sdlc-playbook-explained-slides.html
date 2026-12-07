@@ -3543,6 +3543,17 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
+  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
+    <div class="notes-header">
+      <span class="notes-title" aria-hidden="true">🗒️</span>
+      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
+      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
+      <span id="notes-page" class="notes-page"></span>
+      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
+    </div>
+    <div id="notes-body" class="notes-body"></div>
+  </div>
+  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3573,17 +3584,18 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 10"><div class="slide-inner"><h1>AIネイティブSDLCプレイブック</h1><p class="subtitle">意図から運用まで、Claude を開発ライフサイクルに組み込む（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">製品を学ぶ</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このプレイブックで学ぶこと</div></div><div class="slide-divider"></div><ul class="points"><li><strong>六つの段階</strong>：計画・設計・構築・テスト・デプロイ・保守</li><li><strong>文書</strong>：intent.md、spec.md、plan.md を Claude が作り、人が承認する</li><li><strong>安全</strong>：Skill、フック、承認ゲートで、権限と品質を分ける</li></ul><p class="note">判断の責任は、人に残り続ける。例は架空の事例</p></div></section>
-<section id="s3" class="slide" data-num="3 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L01・L02 意図を記録する</div></div><div class="slide-divider"></div><ul class="points"><li><strong>比較</strong>：従来の SDLC と AI ネイティブの違いを、段階ごとに見る</li><li><strong>intent.md</strong>：問題、望む結果、制約、未解決の質問を、Markdown に残す</li><li><strong>確認</strong>：コミットされた intent.md が、判断の証拠になる</li></ul></div></section>
-<section id="s4" class="slide" data-num="4 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L03・L04 仕様と計画</div></div><div class="slide-divider"></div><ul class="points"><li><strong>spec.md</strong>：番号付きの要件と設計。プロダクトオーナーがレビューする</li><li><strong>プランモード</strong>：spec を渡し、計画を問いただして承認する</li><li><strong>plan.md</strong>：承認された計画を残し、PR のレビューで照らし合わせる</li></ul></div></section>
-<section id="s5" class="slide" data-num="5 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L05・L06 規約と組織の知識</div></div><div class="slide-divider"></div><ul class="points"><li><strong>CLAUDE.md</strong>：規約とコマンドを、一ページで書く</li><li><strong>Skills</strong>：ポリシーを手順にする。ただし助言的な制御</li><li><strong>フック</strong>：Skill が守らせたい点を、決定論的に裏付ける</li></ul></div></section>
-<section id="s6" class="slide" data-num="6 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L07・L08 並列作業と検証</div></div><div class="slide-divider"></div><ul class="points"><li><strong>並列セッション</strong>：ワークツリーで、独立したタスクを同時に進める</li><li><strong>フィードバックループ</strong>：テストとビルドで、Claude が自分の作業を確かめる</li><li><strong>禁止</strong>：テストを弱めて通すことを、CLAUDE.md で禁じる</li></ul></div></section>
-<section id="s7" class="slide" data-num="7 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L09・L10 評価とレビュー</div></div><div class="slide-divider"></div><ul class="points"><li><strong>継続的評価</strong>：実際のタスク 20〜50 件を、CI で走らせる</li><li><strong>PR レビュー</strong>：REVIEW.md で観点を決め、指摘だけでは承認しない</li><li><strong>回帰</strong>：本番のインシデントを、評価として残す</li></ul></div></section>
-<section id="s8" class="slide" data-num="8 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L11・L12 承認ゲートとデプロイ</div></div><div class="slide-divider"></div><ul class="points"><li><strong>承認</strong>：フックで、dev は許可、staging は確認、production は承認を求める</li><li><strong>権限</strong>：環境ごとに自律性を分け、エージェントは本番を通過しない</li><li><strong>ロールバック</strong>：最もよく試された経路にする</li></ul></div></section>
-<section id="s9" class="slide" data-num="9 / 10"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">L13・L14 保守と次の一歩</div></div><div class="slide-divider"></div><ul class="points"><li><strong>逸脱</strong>：メトリクスが通常から外れたら、統計で検出して Claude を起動する</li><li><strong>段階</strong>：1σはログ、2σは診断、3σは提案</li><li><strong>次の一歩</strong>：管理者向けの意思決定マップから始める</li></ul></div></section>
-<section id="s10" class="slide" data-num="10 / 10"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/ai-native-sdlc-playbook" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（README）</a><span class="src-note"> — 14 レッスンの要点と注意</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li></ul></div></section>
-<div id="slide-counter">1 / 10</div>
+<section id="s1" class="slide active" data-num="1 / 11"><div class="slide-inner"><h1>AIネイティブSDLCプレイブック</h1><p class="subtitle">計画から保守まで、6つの段階のプレイで Claude を SDLC に組み込む（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">Claude Code</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースの地図：6つの段階と12のプレイ</div></div><p class="slide-lead">判断を要するすべての意思決定について、責任は人間に残り続けます</p><div class="slide-divider"></div><ul class="points"><li><strong>イントロダクション（L01）</strong>：従来のSDLCとAIネイティブSDLC、プレイの依存関係</li><li><strong>ステージ1: 計画（L02）</strong>：intent.mdとして記録する</li><li><strong>ステージ2: 設計（L03）</strong>：要件と設計の仕様書（spec.md）</li><li><strong>ステージ3: ビルド（L04〜L07）</strong>：プランモード、CLAUDE.md、Skills、並列セッションとサブエージェント</li><li><strong>ステージ4: テスト（L08・L09）</strong>：フィードバックループ、CIにおける継続的評価</li><li><strong>ステージ5: デプロイ（L10〜L12）</strong>：PRレビュー、承認ゲートとしてのフック、CI/CD統合</li><li><strong>ステージ6: 保守（L13）・まとめ（L14）</strong>：メトリクスのループを閉じる、リソース</li></ul></div><div class="slide-point">迷ったら、CLAUDE.mdから始めてください（L01）</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>モジュールの名前は Academy のカタログによる。本文ではステージの表記がレッスンによって違う（「ステージ6：維持」「Stage 6: Maintain」など）。カタログでまとめに続く badge の項目は本文なし。</p></aside></section>
+<section id="s3" class="slide" data-num="3 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L01</span><div class="slide-title">従来のSDLCとAIネイティブSDLC</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>段階</th><th>従来のSDLC</th><th>AIネイティブSDLC</th></tr></thead><tbody><tr><th>計画</th><td>要件は委員会によって収集される</td><td>Claudeがペインポイントを統合し、intent.mdとして記録する</td></tr><tr><th>設計</th><td>仕様はアナリストによって書かれ、デザイナーによって解釈される</td><td>要件と設計は、エージェントとの1回の作業セッションに圧縮される</td></tr><tr><th>構築</th><td>テストとコードは手書きされる</td><td>テストとコードはAIによって生成され、組織の知識は CLAUDE.md とSkillsとして維持される</td></tr><tr><th>テスト</th><td>段階の境界でのQAゲート</td><td>実装全体に織り込まれた継続的なeval</td></tr><tr><th>デプロイ</th><td>人間がコードの1行1行をレビューする</td><td>フックが承認ゲートとして機能する</td></tr><tr><th>保守</th><td>人間が本番環境のバグを監視する</td><td>エージェントが稼働中のデプロイを監視する</td></tr></tbody></table></div><div class="slide-point">原本の依存関係のグラフで最上段にある 6 つのプレイには、前提条件がありません（グラフは本文に無い）</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>前提条件の無い6つ：intent.mdとして取得する、プランモード、CLAUDE.md、Skills、フィードバックループ、承認ゲートとしてのフック。</p></aside></section>
+<section id="s4" class="slide" data-num="4 / 11"><div class="slide-inner steps-inner-grid"><div class="slide-title-row"><span class="slide-badge">L02〜L04</span><div class="slide-title">intent.md → spec.md → plan.md</div></div><p class="slide-lead">承認済みのバージョンは、後続のステージが照合できるようにコミットされる</p><div class="slide-divider"></div><div class="steps-flow steps-cards steps-grid"><div class="steps-item"><div class="steps-icon">💡</div><div class="steps-title">intent.md（L02）</div><div class="steps-desc">何が求められているか、なぜ、どのような制約のもとでか。プロダクトオーナーがレビューし、コミットする前に修正する</div></div><div class="steps-item"><div class="steps-icon">📐</div><div class="steps-title">spec.md（L03）</div><div class="steps-desc">Claudeが組織のスキルに導かれて要件と設計の仕様書を作り、懸念事項をフラグ付けする</div></div><div class="steps-item steps-item--outline"><div class="steps-icon">🗺️</div><div class="steps-title">plan.md（L04）</div><div class="steps-desc">プランモードでは、Claudeはコードベースを読み取ることはできても、何も変更できない</div></div></div></div><div class="slide-point">プロダクトオーナーはその仕様書をレビューしますが、自分で書くことはありません（L03）</div></section>
+<section id="s5" class="slide" data-num="5 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L05・L06</span><div class="slide-title">CLAUDE.md と Skills、その背後のフック</div></div><div class="slide-divider"></div><ul class="points"><li><strong>CLAUDE.md</strong>：/init で生成し、1ページ以内に収める。Claudeが同じ間違いを2回したら、その修正を反映する</li><li><strong>Skill</strong>：フロントマターにいつ発動するかを、本文に何をすべきかを記した SKILL.md を含むフォルダ</li><li><strong>フック</strong>：PostToolUse の Edit|Write フックが scripts/check-endpoints.sh を実行する</li><li><strong>PRの必須チェック</strong>：Edit|Write フックはシェルコマンドの書き換えでは発動しないため、同じスクリプトを実行する</li></ul></div><div class="slide-point">Skillは違反をまれにし、フックは違反をほぼ不可能にします</div></section>
+<section id="s6" class="slide" data-num="6 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L07・L08</span><div class="slide-title">並列セッションとフィードバックループ</div></div><div class="slide-divider"></div><ul class="points"><li><strong>並列セッション</strong>：別個のGitワークツリーで個別のタスクに取り組む、もう1つの完全なClaude Codeインスタンス</li><li><strong>サブエージェント</strong>：独自のコンテキスト ウィンドウとツール制限を持つ。.claude/agents/ のMarkdownファイルで定義する</li><li><strong>セッション数</strong>：2つか3つから始めるのが妥当</li><li><strong>フィードバックループ</strong>：テスト、ビルド、スクリーンショットの差分で、Claudeが自分の作業を検証する</li><li><strong>ループの保護</strong>：修正タスク中にテストファイルへの編集をブロックするフック</li></ul></div><div class="slide-point">修正前から存在し、かつエージェントが書き換えられなかったテストこそが、バグが解消された証拠です（L08）</div></section>
+<section id="s7" class="slide" data-num="7 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L09・L10</span><div class="slide-title">継続的評価とPRレビュー</div></div><div class="slide-divider"></div><ul class="points"><li><strong>eval</strong>：最近の作業から20～50件の実際のタスクを、期待される結果とともに収集する</li><li><strong>いつ走るか</strong>：スケジュールに従って、また CLAUDE.md、Skills、hooks への変更があるたびに、CI内で非対話的に</li><li><strong>--bare</strong>：CLAUDE.md、Skills、hooks をスキップするので、このスイートには追加しない</li><li><strong>REVIEW.md</strong>：バグ、セキュリティ、spec.md・plan.md への準拠のパスと、Nit と Important の基準</li><li><strong>人間の承認</strong>：指摘事項だけではPRを承認もブロックもしない</li></ul></div><div class="slide-point">GitHubはボットの承認レビューもその数に含めてしまうため、コードオーナーによるレビューを必須にする（L10）</div></section>
+<section id="s8" class="slide" data-num="8 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L11・L12</span><div class="slide-title">承認ゲートとしてのフック：環境ごとの3段階</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>環境</th><th>release に何が起きるか</th><th>誰が承認するか</th></tr></thead><tbody><tr><th>開発</th><td>フックが許可する</td><td>誰も関与しない</td></tr><tr><th>ステージング</th><td>フックが確認を求めるか、main 上のパイプラインからは許可する</td><td>エンジニア、または承認されたマージ</td></tr><tr><th>本番</th><td>フックが許可しない限り拒否される</td><td>リリースマネージャー（変更チケット経由）</td></tr></tbody></table></div><div class="slide-point">エージェントが本番ゲートまでは行動できるが、それを通過することはできない（L12）</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>非対話的な実行では誰も ask に答えることができないため、Claude Codeは呼び出しを拒否する（L11）。交渉の余地のないフックは管理設定に置く。</p></aside></section>
+<section id="s9" class="slide" data-num="9 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L13</span><div class="slide-title">メトリクスのループを閉じる：コントロールバンドの対応ティア</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>ティア</th><th>月720回の読み取りで、偶然だけで超える回数</th><th>対応</th></tr></thead><tbody><tr><th>1σ</th><td>1日あたり約4回</td><td>ログ記録のみ</td></tr><tr><th>2σ</th><td>月に16回</td><td>診断のためにClaudeを読み取り専用で起動</td></tr><tr><th>3σ</th><td>月に1回</td><td>レビューゲートへのPRを開くか、事前承認済みのランブックを起動</td></tr></tbody></table></div><div class="slide-point">検出は完全に決定的で、モデルは一切関与しません</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>コントロールバンドは、L01 の制御帯域、L12 の制御帯と同じもの。過去30日間の1時間ごとの読み取り値の平均として扱う。ウェスタン・エレクトリック・ルールのドリフトは2σとして数える。エージェントは診断結果を intent.md として書き出す。</p></aside></section>
+<section id="s10" class="slide" data-num="10 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">学んだあとに確かめる 4 つ</div></div><div class="slide-divider"></div><ol class="summary-list"><li><strong>始め方</strong>：迷ったら CLAUDE.md から。リポジトリ、Claude Code、コードベースを熟知したエンジニアが1人</li><li><strong>成果物</strong>：intent.md、spec.md、plan.md をコミットし、後続のステージが照合できるか</li><li><strong>ゲート</strong>：Skillの背後にフックと PR の必須チェックがあり、本番のリリースに人間の承認が残っているか</li><li><strong>ループ</strong>：逸脱が診断され、新しい intent.md としてループに書き戻されるか。そのインシデントに対する eval を追加したか</li></ol></div></section>
+<section id="s11" class="slide" data-num="11 / 11"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/ai-native-sdlc-playbook" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">表紙（README）</a><span class="src-note"> — 14 レッスンのセクションと概要</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li><li><a href="#" target="_blank" rel="noreferrer">Q&amp;A</a><span class="src-note"> — 内容の確認のための質問と回答</span></li></ul></div></section>
+<div id="slide-counter">1 / 11</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
 <div id="overview-grid" class="overview-grid" role="group" aria-label="スライド一覧" hidden></div>
@@ -3603,6 +3615,7 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
+      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3615,7 +3628,7 @@ html[data-mode='present'] .app-header .app-logo {
 </div>
 <script>
 const DECK_TITLE = "AIネイティブSDLCプレイブック（解説スライド）";
-const DECK_MD = "---\ntitle: AIネイティブSDLCプレイブック（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# AIネイティブSDLCプレイブック\nsubtitle: 意図から運用まで、Claude を開発ライフサイクルに組み込む（取得日 2026-12-02）\nbadges: [コース, 製品を学ぶ]\n---\n<!-- slide: points -->\n## このプレイブックで学ぶこと\n- **六つの段階**：計画・設計・構築・テスト・デプロイ・保守\n- **文書**：intent.md、spec.md、plan.md を Claude が作り、人が承認する\n- **安全**：Skill、フック、承認ゲートで、権限と品質を分ける\n> 判断の責任は、人に残り続ける。例は架空の事例\n---\n<!-- slide: points -->\n## L01・L02 意図を記録する\n- **比較**：従来の SDLC と AI ネイティブの違いを、段階ごとに見る\n- **intent.md**：問題、望む結果、制約、未解決の質問を、Markdown に残す\n- **確認**：コミットされた intent.md が、判断の証拠になる\n---\n<!-- slide: points -->\n## L03・L04 仕様と計画\n- **spec.md**：番号付きの要件と設計。プロダクトオーナーがレビューする\n- **プランモード**：spec を渡し、計画を問いただして承認する\n- **plan.md**：承認された計画を残し、PR のレビューで照らし合わせる\n---\n<!-- slide: points -->\n## L05・L06 規約と組織の知識\n- **CLAUDE.md**：規約とコマンドを、一ページで書く\n- **Skills**：ポリシーを手順にする。ただし助言的な制御\n- **フック**：Skill が守らせたい点を、決定論的に裏付ける\n---\n<!-- slide: points -->\n## L07・L08 並列作業と検証\n- **並列セッション**：ワークツリーで、独立したタスクを同時に進める\n- **フィードバックループ**：テストとビルドで、Claude が自分の作業を確かめる\n- **禁止**：テストを弱めて通すことを、CLAUDE.md で禁じる\n---\n<!-- slide: points -->\n## L09・L10 評価とレビュー\n- **継続的評価**：実際のタスク 20〜50 件を、CI で走らせる\n- **PR レビュー**：REVIEW.md で観点を決め、指摘だけでは承認しない\n- **回帰**：本番のインシデントを、評価として残す\n---\n<!-- slide: points -->\n## L11・L12 承認ゲートとデプロイ\n- **承認**：フックで、dev は許可、staging は確認、production は承認を求める\n- **権限**：環境ごとに自律性を分け、エージェントは本番を通過しない\n- **ロールバック**：最もよく試された経路にする\n---\n<!-- slide: points -->\n## L13・L14 保守と次の一歩\n- **逸脱**：メトリクスが通常から外れたら、統計で検出して Claude を起動する\n- **段階**：1σはログ、2σは診断、3σは提案\n- **次の一歩**：管理者向けの意思決定マップから始める\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/ai-native-sdlc-playbook) — 取得日 2026-12-02\n- [解説メモ（README）](../README.md) — 14 レッスンの要点と注意\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n";
+const DECK_MD = "---\ntitle: AIネイティブSDLCプレイブック（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# AIネイティブSDLCプレイブック\nsubtitle: 計画から保守まで、6つの段階のプレイで Claude を SDLC に組み込む（取得日 2026-12-02）\nbadges: [コース, Claude Code]\n---\n<!-- slide: points -->\n## このコースの地図：6つの段階と12のプレイ\nlead: 判断を要するすべての意思決定について、責任は人間に残り続けます\n- **イントロダクション（L01）**：従来のSDLCとAIネイティブSDLC、プレイの依存関係\n- **ステージ1: 計画（L02）**：intent.mdとして記録する\n- **ステージ2: 設計（L03）**：要件と設計の仕様書（spec.md）\n- **ステージ3: ビルド（L04〜L07）**：プランモード、CLAUDE.md、Skills、並列セッションとサブエージェント\n- **ステージ4: テスト（L08・L09）**：フィードバックループ、CIにおける継続的評価\n- **ステージ5: デプロイ（L10〜L12）**：PRレビュー、承認ゲートとしてのフック、CI/CD統合\n- **ステージ6: 保守（L13）・まとめ（L14）**：メトリクスのループを閉じる、リソース\npoint: 迷ったら、CLAUDE.mdから始めてください（L01）\nnote: モジュールの名前は Academy のカタログによる。本文ではステージの表記がレッスンによって違う（「ステージ6：維持」「Stage 6: Maintain」など）。カタログでまとめに続く badge の項目は本文なし。\n---\n<!-- slide: table -->\nbadge: L01\n## 従来のSDLCとAIネイティブSDLC\n| 段階 | 従来のSDLC | AIネイティブSDLC |\n|---|---|---|\n| 計画 | 要件は委員会によって収集される | Claudeがペインポイントを統合し、intent.mdとして記録する |\n| 設計 | 仕様はアナリストによって書かれ、デザイナーによって解釈される | 要件と設計は、エージェントとの1回の作業セッションに圧縮される |\n| 構築 | テストとコードは手書きされる | テストとコードはAIによって生成され、組織の知識は CLAUDE.md とSkillsとして維持される |\n| テスト | 段階の境界でのQAゲート | 実装全体に織り込まれた継続的なeval |\n| デプロイ | 人間がコードの1行1行をレビューする | フックが承認ゲートとして機能する |\n| 保守 | 人間が本番環境のバグを監視する | エージェントが稼働中のデプロイを監視する |\npoint: 原本の依存関係のグラフで最上段にある 6 つのプレイには、前提条件がありません（グラフは本文に無い）\nnote: 前提条件の無い6つ：intent.mdとして取得する、プランモード、CLAUDE.md、Skills、フィードバックループ、承認ゲートとしてのフック。\n---\n<!-- slide: steps, layout: grid -->\nbadge: L02〜L04\n## intent.md → spec.md → plan.md\nlead: 承認済みのバージョンは、後続のステージが照合できるようにコミットされる\n```steps\nstyle: cards\nitems:\n  - icon: \"💡\"\n    title: intent.md（L02）\n    desc: 何が求められているか、なぜ、どのような制約のもとでか。プロダクトオーナーがレビューし、コミットする前に修正する\n  - icon: \"📐\"\n    title: spec.md（L03）\n    desc: Claudeが組織のスキルに導かれて要件と設計の仕様書を作り、懸念事項をフラグ付けする\n  - icon: \"🗺️\"\n    title: plan.md（L04）\n    desc: プランモードでは、Claudeはコードベースを読み取ることはできても、何も変更できない\n    tone: outline\n```\npoint: プロダクトオーナーはその仕様書をレビューしますが、自分で書くことはありません（L03）\n---\n<!-- slide: points -->\nbadge: L05・L06\n## CLAUDE.md と Skills、その背後のフック\n- **CLAUDE.md**：/init で生成し、1ページ以内に収める。Claudeが同じ間違いを2回したら、その修正を反映する\n- **Skill**：フロントマターにいつ発動するかを、本文に何をすべきかを記した SKILL.md を含むフォルダ\n- **フック**：PostToolUse の Edit|Write フックが scripts/check-endpoints.sh を実行する\n- **PRの必須チェック**：Edit|Write フックはシェルコマンドの書き換えでは発動しないため、同じスクリプトを実行する\npoint: Skillは違反をまれにし、フックは違反をほぼ不可能にします\n---\n<!-- slide: points -->\nbadge: L07・L08\n## 並列セッションとフィードバックループ\n- **並列セッション**：別個のGitワークツリーで個別のタスクに取り組む、もう1つの完全なClaude Codeインスタンス\n- **サブエージェント**：独自のコンテキスト ウィンドウとツール制限を持つ。.claude/agents/ のMarkdownファイルで定義する\n- **セッション数**：2つか3つから始めるのが妥当\n- **フィードバックループ**：テスト、ビルド、スクリーンショットの差分で、Claudeが自分の作業を検証する\n- **ループの保護**：修正タスク中にテストファイルへの編集をブロックするフック\npoint: 修正前から存在し、かつエージェントが書き換えられなかったテストこそが、バグが解消された証拠です（L08）\n---\n<!-- slide: points -->\nbadge: L09・L10\n## 継続的評価とPRレビュー\n- **eval**：最近の作業から20～50件の実際のタスクを、期待される結果とともに収集する\n- **いつ走るか**：スケジュールに従って、また CLAUDE.md、Skills、hooks への変更があるたびに、CI内で非対話的に\n- **--bare**：CLAUDE.md、Skills、hooks をスキップするので、このスイートには追加しない\n- **REVIEW.md**：バグ、セキュリティ、spec.md・plan.md への準拠のパスと、Nit と Important の基準\n- **人間の承認**：指摘事項だけではPRを承認もブロックもしない\npoint: GitHubはボットの承認レビューもその数に含めてしまうため、コードオーナーによるレビューを必須にする（L10）\n---\n<!-- slide: table -->\nbadge: L11・L12\n## 承認ゲートとしてのフック：環境ごとの3段階\n| 環境 | release に何が起きるか | 誰が承認するか |\n|---|---|---|\n| 開発 | フックが許可する | 誰も関与しない |\n| ステージング | フックが確認を求めるか、main 上のパイプラインからは許可する | エンジニア、または承認されたマージ |\n| 本番 | フックが許可しない限り拒否される | リリースマネージャー（変更チケット経由） |\npoint: エージェントが本番ゲートまでは行動できるが、それを通過することはできない（L12）\nnote: 非対話的な実行では誰も ask に答えることができないため、Claude Codeは呼び出しを拒否する（L11）。交渉の余地のないフックは管理設定に置く。\n---\n<!-- slide: table -->\nbadge: L13\n## メトリクスのループを閉じる：コントロールバンドの対応ティア\n| ティア | 月720回の読み取りで、偶然だけで超える回数 | 対応 |\n|---|---|---|\n| 1σ | 1日あたり約4回 | ログ記録のみ |\n| 2σ | 月に16回 | 診断のためにClaudeを読み取り専用で起動 |\n| 3σ | 月に1回 | レビューゲートへのPRを開くか、事前承認済みのランブックを起動 |\npoint: 検出は完全に決定的で、モデルは一切関与しません\nnote: コントロールバンドは、L01 の制御帯域、L12 の制御帯と同じもの。過去30日間の1時間ごとの読み取り値の平均として扱う。ウェスタン・エレクトリック・ルールのドリフトは2σとして数える。エージェントは診断結果を intent.md として書き出す。\n---\n<!-- slide: summary -->\n## 学んだあとに確かめる 4 つ\n1. **始め方**：迷ったら CLAUDE.md から。リポジトリ、Claude Code、コードベースを熟知したエンジニアが1人\n2. **成果物**：intent.md、spec.md、plan.md をコミットし、後続のステージが照合できるか\n3. **ゲート**：Skillの背後にフックと PR の必須チェックがあり、本番のリリースに人間の承認が残っているか\n4. **ループ**：逸脱が診断され、新しい intent.md としてループに書き戻されるか。そのインシデントに対する eval を追加したか\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/ai-native-sdlc-playbook) — 取得日 2026-12-02\n- [表紙（README）](../README.md) — 14 レッスンのセクションと概要\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3895,6 +3908,67 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
+
+
+/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
+var notesOpen = false;
+function currentNotesHtml() {
+  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
+  return aside ? aside.innerHTML : '';
+}
+function refreshNotes() {
+  var btn = document.getElementById('notes-toggle');
+  var pop = document.getElementById('notes-popup');
+  if (!btn || !pop) return;
+  var hero = (currentView === 'hero');
+  var html = currentNotesHtml();
+  btn.classList.toggle('is-empty', !html);
+  btn.setAttribute('aria-expanded', String(hero && notesOpen));
+  pop.hidden = !(hero && notesOpen);
+  if (pop.hidden) return;
+  var body = document.getElementById('notes-body');
+  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
+  body.scrollTop = 0;
+  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
+  document.getElementById('notes-prev').disabled = (cur === 0);
+  document.getElementById('notes-next').disabled = (cur === total - 1);
+}
+function toggleNotes() {
+  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
+  if (currentView !== 'hero') {
+    notesOpen = true;
+    currentView = 'hero';
+    applyView();
+    return;
+  }
+  notesOpen = !notesOpen;
+  refreshNotes();
+}
+function closeNotes() {
+  notesOpen = false;
+  refreshNotes();
+}
+var baseUpdate = update;
+update = function () { baseUpdate(); refreshNotes(); };
+var baseApplyView = applyView;
+applyView = function () { baseApplyView(); refreshNotes(); };
+(function () {
+  var pop = document.getElementById('notes-popup');
+  if (pop) {
+    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
+    pop.addEventListener('mousedown', function (e) {
+      if (e.target.closest('button')) e.preventDefault();
+    });
+  }
+})();
+document.addEventListener('keydown', function (e) {
+  var t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
+  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
+});
+refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */
