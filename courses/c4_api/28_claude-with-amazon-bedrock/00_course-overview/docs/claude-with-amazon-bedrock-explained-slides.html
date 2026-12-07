@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amazon BedrockでのClaude</title>
+<title>Amazon BedrockでのClaude（解説スライド）</title>
 <style>/* ==== theme-vars.css ==== */
 /* theme-vars.css
  * ライト/ダークテーマ × カラーパレットのCSS変数定義。
@@ -3543,17 +3543,6 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
-  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
-    <div class="notes-header">
-      <span class="notes-title" aria-hidden="true">🗒️</span>
-      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
-      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
-      <span id="notes-page" class="notes-page"></span>
-      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
-    </div>
-    <div id="notes-body" class="notes-body"></div>
-  </div>
-  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3584,15 +3573,18 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 8"><div class="slide-inner"><h1>Amazon BedrockでのClaude</h1><p class="subtitle">解説スライド（レッスン原本の連結 65 レッスン）</p><div class="badges"><span class="badge">学習・ビジネス</span><span class="badge">入門</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 8"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">基準との違いは、接続の形</div></div><div class="slide-divider"></div><ul class="points"><li><strong>位置づけ</strong>：基準（Claude APIで構築する）と同じ slug は 45 件、違いは 20 件</li><li><strong>接続</strong>：boto3 の Bedrock Runtime Client と <code>converse()</code>。AWS の認証情報が先に必要</li><li><strong>推論プロファイル</strong>：モデルがあるリージョンへ、自動でルーティングする</li><li><strong>system</strong>：text キーの辞書のリスト。会話途中の system ロールは使えない</li></ul></div><div class="slide-point">基準は Anthropic の SDK。Bedrock では呼び出しの形が変わる</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L02・L03・L05。区分は slug の照合による</p></aside></section>
-<section id="s3" class="slide" data-num="3 / 8"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースだけの、出力とツール</div></div><div class="slide-divider"></div><ul class="points"><li><strong>出力の制御</strong>：プリフィルと停止シーケンスを、独立したレッスンで扱う（L08）</li><li><strong>バッチツール</strong>：複数のツール呼び出しを、1 回にまとめる（L29）</li><li><strong>構造化データ</strong>：ツールと <code>toolChoice</code> で取り出す。汎用の <code>to_json</code> も使える（L30・L31）</li><li><strong>テキストエディタ</strong>：スキーマは組み込み、処理は自分で書く（L32）</li></ul></div><div class="slide-point">ツールの形は、Bedrock の <code>toolSpec</code> と <code>toolUseId</code> に合わせる</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L08・L23〜L32</p></aside></section>
-<section id="s4" class="slide" data-num="4 / 8"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">RAG は、検索を重ねて精度を上げる</div></div><div class="slide-divider"></div><ul class="points"><li><strong>基本</strong>：チャンク化、埋め込み、コサイン類似度で、関連するチャンクを探す</li><li><strong>埋め込み</strong>：Bedrock の <code>amazon.titan-embed-text-v2:0</code>（次元 1024）</li><li><strong>ハイブリッド</strong>：BM25 を並行して動かし、RRF でマージする</li><li><strong>追加の工夫</strong>：Claude による ID のリランキングと、コンテキスト取得（L40・L41）</li></ul></div><div class="slide-point">リランキングは、精度が上がる代わりにレイテンシが増える</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L33〜L41。L36 の 0.398 は、計算し直すと約 0.434</p></aside></section>
-<section id="s5" class="slide" data-num="5 / 8"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">モデルの機能は、制限の数字が違う</div></div><div class="slide-divider"></div><ul class="points"><li><strong>拡張思考</strong>：Haiku 4.5 は手動のバジェット。新しいモデルは適応的思考と <code>effort</code></li><li><strong>画像</strong>：最大 20 枚、3.75MB、高さと幅 8000px まで</li><li><strong>PDF と引用</strong>：<code>document</code> で送り、<code>citations</code> を有効にする</li><li><strong>キャッシュ</strong>：<code>cachePoint</code> を置き、最小 4,096 トークン（Haiku 4.5）、有効期間は 5 分</li></ul></div><div class="slide-point">拡張思考は、評価で必要を確かめてから使う</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L42〜L47。基準は画像が最大 600 枚、1 枚 10MB</p></aside></section>
-<section id="s6" class="slide" data-num="6 / 8"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">MCP は、誰が制御するかで使い分ける</div></div><div class="slide-divider"></div><ul class="points"><li><strong>ツール</strong>：Claude が呼ぶ。Claude の能力を広げる</li><li><strong>リソース</strong>：アプリのコードが取得する。UI にデータを取り込む</li><li><strong>プロンプト</strong>：ユーザーが選ぶ。定義済みのワークフローを渡す</li><li><strong>Bedrock 向け</strong>：MCP のツール定義を、Bedrock の形に直す（L53）</li></ul></div><div class="slide-point">MCP の本体は基準と共通。違いは、Bedrock への変換</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L48〜L58</p></aside></section>
-<section id="s7" class="slide" data-num="7 / 8"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">Claude Code とエージェントは、低リスクから</div></div><div class="slide-divider"></div><ul class="points"><li><strong>並列化</strong>：Git worktree で独立したワークスペースを与える（L61）</li><li><strong>自動デバッグ</strong>：GitHub Action が CloudWatch のログから、修正の PR を作る（L62）</li><li><strong>コンピューター操作</strong>：分離した環境で動かし、重要な結果は手動でも確かめる（L63・L64）</li><li><strong>特性</strong>：少数のツール、環境の把握、低リスクの仕事、厳密なテスト（L65）</li></ul></div><div class="slide-point">「まず観察し、それから行動する」が、共通のパターン</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L59〜L65</p></aside></section>
-<section id="s8" class="slide" data-num="8 / 8"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-with-amazon-bedrock" target="_blank" rel="noreferrer">Amazon BedrockでのClaude（コースのページ）</a><span class="src-note"> — 原本（取得日 2026-12-02）</span></li></ul></div></section>
-<div id="slide-counter">1 / 8</div>
+<section id="s1" class="slide active" data-num="1 / 11"><div class="slide-inner"><h1>Amazon BedrockでのClaude</h1><p class="subtitle">boto3 の converse から、ツール使用・RAG・MCP・エージェントまで（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">Amazon Bedrock</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">このコースの地図：9 つのモジュールと 65 レッスン</div></div><p class="slide-lead">コードは Python と boto3。このコースの例は Claude Haiku 4.5</p><div class="slide-divider"></div><ul class="points"><li><strong>コース紹介（L01）</strong>：Opus・Sonnet・Haiku の選び方</li><li><strong>APIの操作（L02〜L09）</strong>：converse と、モデルの出力を制御する</li><li><strong>評価（L10〜L20）</strong>：プロンプト評価とプロンプトエンジニアリング</li><li><strong>ツール使用（L21〜L32）</strong>：toolSpec・toolUse・toolChoice</li><li><strong>RAG・機能（L33〜L47）</strong>：Titan の埋め込み、拡張思考</li><li><strong>MCP・エージェント（L48〜L65）</strong>：MCP、Claude Code</li></ul></div><div class="slide-point">クイズと修了バッジは本文なし。番号は原本のレッスン番号</div></section>
+<section id="s3" class="slide" data-num="3 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L03</span><div class="slide-title">最初のリクエスト：認証・リージョン・推論プロファイル</div></div><p class="slide-lead">必須は Bedrock Runtime Client・Model ID・User Message の 3 つ</p><div class="slide-divider"></div><ul class="points"><li><strong>認証</strong>：AWS CLI を入れ、aws configure などで認証情報を用意する。無いと NoCredentialsError で止まる</li><li><strong>リージョン</strong>：すべてのモデルがすべての AWS リージョンで利用できるわけではない</li><li><strong>推論プロファイル</strong>：モデルが実際にホストされているリージョンへ自動的にルーティングする</li><li><strong>ID の確認</strong>：Bedrock コンソールの「Cross-region inference」。Haiku 4.5 は us.anthropic.claude-haiku-4-5-20251001-v1:0</li></ul></div><div class="slide-point">呼び出しは client.converse(modelId=model_id, messages=[user_message])</div></section>
+<section id="s4" class="slide" data-num="4 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L04〜L08</span><div class="slide-title">設定の置き場所</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>設定</th><th>書き方</th><th>注意</th></tr></thead><tbody><tr><th>会話の履歴</th><td>messages を自分で保持し、毎回全体を送る</td><td>BedrockとClaudeは、いかなるメッセージも保存しない</td></tr><tr><th>システムプロンプト</th><td>system=[{&quot;text&quot;: system_prompt}]</td><td>空の文字列は不可。1 つの messages の途中で変更できない</td></tr><tr><th>Temperature</th><td>inferenceConfig の temperature</td><td>デフォルトは 1.0</td></tr><tr><th>停止シーケンス</th><td>inferenceConfig の stopSequences</td><td>停止シーケンス自体は応答には含まれない</td></tr><tr><th>ストリーミング</th><td>converse_stream と contentBlockDelta</td><td>順序は messageStart から metadata まで</td></tr></tbody></table></div><div class="slide-point">messages に system ロールを入れる機能は、Amazon Bedrock では利用できない（L05）</div></section>
+<section id="s5" class="slide" data-num="5 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L24〜L27</span><div class="slide-title">ツール使用：Claude が要求し、あなたのコードが実行する</div></div><div class="slide-divider"></div><ul class="points"><li><strong>ToolUse パート</strong>：toolUseId・name・input</li><li><strong>toolChoice</strong>：auto（デフォルト）・any・特定のツール</li><li><strong>ツール結果部分</strong>：toolUseId・content・status（&quot;success&quot; または &quot;error&quot;）。実行は try-catch で囲む</li><li><strong>ループ</strong>：stopReason が &quot;tool_use&quot; の間、run_tools の結果をユーザーメッセージで送り返す</li></ul></div><div class="slide-point">送り返すときは、完全なメッセージ履歴と元のツールスキーマを含める（L26）</div></section>
+<section id="s6" class="slide" data-num="6 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L34〜L41</span><div class="slide-title">検索拡張生成：埋め込みと BM25 を融合する</div></div><div class="slide-divider"></div><ul class="points"><li><strong>埋め込み（L35）</strong>：client.invoke_model で amazon.titan-embed-text-v2:0。dimensions は 1024</li><li><strong>BM25（L38）</strong>：INC-2023-Q4-011 のような希少な用語を拾う</li><li><strong>RRF（L39）</strong>：RRF_score(d) = Σ(1 / (k + rank_i(d)))。k は通常は 60</li><li><strong>リランキング（L40）とコンテキスト取得（L41）</strong>：ID だけを返させて並べ替える／保存前に各チャンクへコンテキストを追加する</li></ul></div><div class="slide-point">Titan 埋め込みモデルへのアクセスをリクエストする必要がある場合がある（L35）</div></section>
+<section id="s7" class="slide" data-num="7 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L42〜L47</span><div class="slide-title">Claudeの機能を Bedrock の形で使う</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>機能</th><th>書き方</th><th>数字・条件</th></tr></thead><tbody><tr><th>拡張思考</th><td>additionalModelRequestFields の thinking</td><td>Haiku 4.5 は budget_tokens、最小値は 1024 トークン</td></tr><tr><th>画像</th><td>image に format と source の bytes</td><td>最大 20 枚、3.75MB、8000px</td></tr><tr><th>PDF</th><td>document に format・name・source</td><td>name は拡張子を除いたファイル名</td></tr><tr><th>引用</th><td>document に citations</td><td>enabled を True</td></tr><tr><th>キャッシュ</th><td>cachePoint のパート</td><td>キャッシュは 5 分間。Haiku 4.5 は 4,096 トークン以上</td></tr></tbody></table></div><div class="slide-point">キャッシュポイントより前のコンテンツが完全に同一のときだけ、キャッシュが使われる（L47）</div></section>
+<section id="s8" class="slide" data-num="8 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L48〜L58</span><div class="slide-title">Model Context Protocol</div></div><div class="slide-divider"></div><ul class="points"><li><strong>MCPサーバー</strong>：ツールスキーマと関数をすでに定義済みの状態で提供する</li><li><strong>ツールの定義（L51）</strong>：MCP Python SDK のバージョン 1。mcp[cli]&lt;2 で固定する</li><li><strong>インスペクター（L52）</strong>：mcp dev mcp_server.py。現在はバージョン 2 で Node.js 22.19 以降が必要</li><li><strong>Bedrock への変換（L53）</strong>：core/bedrock.py の to_bedrock_tools</li><li><strong>使い分け（L58）</strong>：ツールはモデル、リソースはアプリ、プロンプトはユーザーが制御する</li></ul></div></section>
+<section id="s9" class="slide" data-num="9 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L59〜L65</span><div class="slide-title">Claude Code とエージェント</div></div><div class="slide-divider"></div><ul class="points"><li><strong>CLAUDE.md（L59）</strong>：/init で作り、自動的に読み込まれる</li><li><strong>MCP サーバーの追加（L60）</strong>：claude mcp add documents uv run main.py</li><li><strong>並列化（L61）</strong>：Git worktree で独立したワークスペースを作り、メインにマージする</li><li><strong>自動デバッグ（L62）</strong>：GitHub Action が過去24時間分の CloudWatch ログから修正し、プルリクエストを作る</li><li><strong>コンピューター操作（L63・L64）</strong>：Claude が直接制御するのでなく、あなたのインフラがツールリクエストを実際の操作に変換する</li></ul></div><div class="slide-point">まず観察し、それから行動する（L65）</div></section>
+<section id="s10" class="slide" data-num="10 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">学んだあとに確かめる 4 つ</div></div><div class="slide-divider"></div><ol class="summary-list"><li><strong>接続</strong>：認証情報、リージョン、推論プロファイル ID がそろっているか</li><li><strong>形</strong>：system・inferenceConfig・toolSpec・toolResult・cachePoint を Bedrock の形で書いたか</li><li><strong>評価</strong>：プロンプトの変更を、評価のスコアで比べたか</li><li><strong>分担</strong>：ツールの実行と結果の返送を、あなたのコードが担っているか</li></ol></div></section>
+<section id="s11" class="slide" data-num="11 / 11"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-with-amazon-bedrock" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">表紙（README）</a><span class="src-note"> — 65 レッスンの要点と、基準コース c4-25 との共通／差分</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li><li><a href="#" target="_blank" rel="noreferrer">Q&amp;A</a><span class="src-note"> — 内容の確認のための質問と回答</span></li></ul></div></section>
+<div id="slide-counter">1 / 11</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
 <div id="overview-grid" class="overview-grid" role="group" aria-label="スライド一覧" hidden></div>
@@ -3612,7 +3604,6 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
-      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3624,8 +3615,8 @@ html[data-mode='present'] .app-header .app-logo {
   </div>
 </div>
 <script>
-const DECK_TITLE = "Amazon BedrockでのClaude";
-const DECK_MD = "---\ntitle: Amazon BedrockでのClaude\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Amazon BedrockでのClaude\nsubtitle: 解説スライド（レッスン原本の連結 65 レッスン）\nbadges: [学習・ビジネス, 入門]\n---\n<!-- slide: points -->\n## 基準との違いは、接続の形\n- **位置づけ**：基準（Claude APIで構築する）と同じ slug は 45 件、違いは 20 件\n- **接続**：boto3 の Bedrock Runtime Client と `converse()`。AWS の認証情報が先に必要\n- **推論プロファイル**：モデルがあるリージョンへ、自動でルーティングする\n- **system**：text キーの辞書のリスト。会話途中の system ロールは使えない\npoint: 基準は Anthropic の SDK。Bedrock では呼び出しの形が変わる\nnote: 出典は L02・L03・L05。区分は slug の照合による\n---\n<!-- slide: points -->\n## このコースだけの、出力とツール\n- **出力の制御**：プリフィルと停止シーケンスを、独立したレッスンで扱う（L08）\n- **バッチツール**：複数のツール呼び出しを、1 回にまとめる（L29）\n- **構造化データ**：ツールと `toolChoice` で取り出す。汎用の `to_json` も使える（L30・L31）\n- **テキストエディタ**：スキーマは組み込み、処理は自分で書く（L32）\npoint: ツールの形は、Bedrock の `toolSpec` と `toolUseId` に合わせる\nnote: 出典は L08・L23〜L32\n---\n<!-- slide: points -->\n## RAG は、検索を重ねて精度を上げる\n- **基本**：チャンク化、埋め込み、コサイン類似度で、関連するチャンクを探す\n- **埋め込み**：Bedrock の `amazon.titan-embed-text-v2:0`（次元 1024）\n- **ハイブリッド**：BM25 を並行して動かし、RRF でマージする\n- **追加の工夫**：Claude による ID のリランキングと、コンテキスト取得（L40・L41）\npoint: リランキングは、精度が上がる代わりにレイテンシが増える\nnote: 出典は L33〜L41。L36 の 0.398 は、計算し直すと約 0.434\n---\n<!-- slide: points -->\n## モデルの機能は、制限の数字が違う\n- **拡張思考**：Haiku 4.5 は手動のバジェット。新しいモデルは適応的思考と `effort`\n- **画像**：最大 20 枚、3.75MB、高さと幅 8000px まで\n- **PDF と引用**：`document` で送り、`citations` を有効にする\n- **キャッシュ**：`cachePoint` を置き、最小 4,096 トークン（Haiku 4.5）、有効期間は 5 分\npoint: 拡張思考は、評価で必要を確かめてから使う\nnote: 出典は L42〜L47。基準は画像が最大 600 枚、1 枚 10MB\n---\n<!-- slide: points -->\n## MCP は、誰が制御するかで使い分ける\n- **ツール**：Claude が呼ぶ。Claude の能力を広げる\n- **リソース**：アプリのコードが取得する。UI にデータを取り込む\n- **プロンプト**：ユーザーが選ぶ。定義済みのワークフローを渡す\n- **Bedrock 向け**：MCP のツール定義を、Bedrock の形に直す（L53）\npoint: MCP の本体は基準と共通。違いは、Bedrock への変換\nnote: 出典は L48〜L58\n---\n<!-- slide: points -->\n## Claude Code とエージェントは、低リスクから\n- **並列化**：Git worktree で独立したワークスペースを与える（L61）\n- **自動デバッグ**：GitHub Action が CloudWatch のログから、修正の PR を作る（L62）\n- **コンピューター操作**：分離した環境で動かし、重要な結果は手動でも確かめる（L63・L64）\n- **特性**：少数のツール、環境の把握、低リスクの仕事、厳密なテスト（L65）\npoint: 「まず観察し、それから行動する」が、共通のパターン\nnote: 出典は L59〜L65\n---\n<!-- slide: sources -->\n## 出典\n- [Amazon BedrockでのClaude（コースのページ）](https://academy.claude.com/ja/courses/claude-with-amazon-bedrock) — 原本（取得日 2026-12-02）\n";
+const DECK_TITLE = "Amazon BedrockでのClaude（解説スライド）";
+const DECK_MD = "---\ntitle: Amazon BedrockでのClaude（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Amazon BedrockでのClaude\nsubtitle: boto3 の converse から、ツール使用・RAG・MCP・エージェントまで（取得日 2026-12-02）\nbadges: [コース, Amazon Bedrock]\n---\n<!-- slide: points -->\n## このコースの地図：9 つのモジュールと 65 レッスン\nlead: コードは Python と boto3。このコースの例は Claude Haiku 4.5\n- **コース紹介（L01）**：Opus・Sonnet・Haiku の選び方\n- **APIの操作（L02〜L09）**：converse と、モデルの出力を制御する\n- **評価（L10〜L20）**：プロンプト評価とプロンプトエンジニアリング\n- **ツール使用（L21〜L32）**：toolSpec・toolUse・toolChoice\n- **RAG・機能（L33〜L47）**：Titan の埋め込み、拡張思考\n- **MCP・エージェント（L48〜L65）**：MCP、Claude Code\npoint: クイズと修了バッジは本文なし。番号は原本のレッスン番号\n---\n<!-- slide: points -->\nbadge: L03\n## 最初のリクエスト：認証・リージョン・推論プロファイル\nlead: 必須は Bedrock Runtime Client・Model ID・User Message の 3 つ\n- **認証**：AWS CLI を入れ、aws configure などで認証情報を用意する。無いと NoCredentialsError で止まる\n- **リージョン**：すべてのモデルがすべての AWS リージョンで利用できるわけではない\n- **推論プロファイル**：モデルが実際にホストされているリージョンへ自動的にルーティングする\n- **ID の確認**：Bedrock コンソールの「Cross-region inference」。Haiku 4.5 は us.anthropic.claude-haiku-4-5-20251001-v1:0\npoint: 呼び出しは client.converse(modelId=model_id, messages=[user_message])\n---\n<!-- slide: table -->\nbadge: L04〜L08\n## 設定の置き場所\n| 設定 | 書き方 | 注意 |\n|---|---|---|\n| 会話の履歴 | messages を自分で保持し、毎回全体を送る | BedrockとClaudeは、いかなるメッセージも保存しない |\n| システムプロンプト | system=[{\"text\": system_prompt}] | 空の文字列は不可。1 つの messages の途中で変更できない |\n| Temperature | inferenceConfig の temperature | デフォルトは 1.0 |\n| 停止シーケンス | inferenceConfig の stopSequences | 停止シーケンス自体は応答には含まれない |\n| ストリーミング | converse_stream と contentBlockDelta | 順序は messageStart から metadata まで |\npoint: messages に system ロールを入れる機能は、Amazon Bedrock では利用できない（L05）\n---\n<!-- slide: points -->\nbadge: L24〜L27\n## ツール使用：Claude が要求し、あなたのコードが実行する\n- **ToolUse パート**：toolUseId・name・input\n- **toolChoice**：auto（デフォルト）・any・特定のツール\n- **ツール結果部分**：toolUseId・content・status（\"success\" または \"error\"）。実行は try-catch で囲む\n- **ループ**：stopReason が \"tool_use\" の間、run_tools の結果をユーザーメッセージで送り返す\npoint: 送り返すときは、完全なメッセージ履歴と元のツールスキーマを含める（L26）\n---\n<!-- slide: points -->\nbadge: L34〜L41\n## 検索拡張生成：埋め込みと BM25 を融合する\n- **埋め込み（L35）**：client.invoke_model で amazon.titan-embed-text-v2:0。dimensions は 1024\n- **BM25（L38）**：INC-2023-Q4-011 のような希少な用語を拾う\n- **RRF（L39）**：RRF_score(d) = Σ(1 / (k + rank_i(d)))。k は通常は 60\n- **リランキング（L40）とコンテキスト取得（L41）**：ID だけを返させて並べ替える／保存前に各チャンクへコンテキストを追加する\npoint: Titan 埋め込みモデルへのアクセスをリクエストする必要がある場合がある（L35）\n---\n<!-- slide: table -->\nbadge: L42〜L47\n## Claudeの機能を Bedrock の形で使う\n| 機能 | 書き方 | 数字・条件 |\n|---|---|---|\n| 拡張思考 | additionalModelRequestFields の thinking | Haiku 4.5 は budget_tokens、最小値は 1024 トークン |\n| 画像 | image に format と source の bytes | 最大 20 枚、3.75MB、8000px |\n| PDF | document に format・name・source | name は拡張子を除いたファイル名 |\n| 引用 | document に citations | enabled を True |\n| キャッシュ | cachePoint のパート | キャッシュは 5 分間。Haiku 4.5 は 4,096 トークン以上 |\npoint: キャッシュポイントより前のコンテンツが完全に同一のときだけ、キャッシュが使われる（L47）\n---\n<!-- slide: points -->\nbadge: L48〜L58\n## Model Context Protocol\n- **MCPサーバー**：ツールスキーマと関数をすでに定義済みの状態で提供する\n- **ツールの定義（L51）**：MCP Python SDK のバージョン 1。mcp[cli]<2 で固定する\n- **インスペクター（L52）**：mcp dev mcp_server.py。現在はバージョン 2 で Node.js 22.19 以降が必要\n- **Bedrock への変換（L53）**：core/bedrock.py の to_bedrock_tools\n- **使い分け（L58）**：ツールはモデル、リソースはアプリ、プロンプトはユーザーが制御する\n---\n<!-- slide: points -->\nbadge: L59〜L65\n## Claude Code とエージェント\n- **CLAUDE.md（L59）**：/init で作り、自動的に読み込まれる\n- **MCP サーバーの追加（L60）**：claude mcp add documents uv run main.py\n- **並列化（L61）**：Git worktree で独立したワークスペースを作り、メインにマージする\n- **自動デバッグ（L62）**：GitHub Action が過去24時間分の CloudWatch ログから修正し、プルリクエストを作る\n- **コンピューター操作（L63・L64）**：Claude が直接制御するのでなく、あなたのインフラがツールリクエストを実際の操作に変換する\npoint: まず観察し、それから行動する（L65）\n---\n<!-- slide: summary -->\n## 学んだあとに確かめる 4 つ\n1. **接続**：認証情報、リージョン、推論プロファイル ID がそろっているか\n2. **形**：system・inferenceConfig・toolSpec・toolResult・cachePoint を Bedrock の形で書いたか\n3. **評価**：プロンプトの変更を、評価のスコアで比べたか\n4. **分担**：ツールの実行と結果の返送を、あなたのコードが担っているか\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-with-amazon-bedrock) — 取得日 2026-12-02\n- [表紙（README）](../README.md) — 65 レッスンの要点と、基準コース c4-25 との共通／差分\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3905,67 +3896,6 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
-
-
-/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
-var notesOpen = false;
-function currentNotesHtml() {
-  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
-  return aside ? aside.innerHTML : '';
-}
-function refreshNotes() {
-  var btn = document.getElementById('notes-toggle');
-  var pop = document.getElementById('notes-popup');
-  if (!btn || !pop) return;
-  var hero = (currentView === 'hero');
-  var html = currentNotesHtml();
-  btn.classList.toggle('is-empty', !html);
-  btn.setAttribute('aria-expanded', String(hero && notesOpen));
-  pop.hidden = !(hero && notesOpen);
-  if (pop.hidden) return;
-  var body = document.getElementById('notes-body');
-  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
-  body.scrollTop = 0;
-  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
-  document.getElementById('notes-prev').disabled = (cur === 0);
-  document.getElementById('notes-next').disabled = (cur === total - 1);
-}
-function toggleNotes() {
-  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
-  if (currentView !== 'hero') {
-    notesOpen = true;
-    currentView = 'hero';
-    applyView();
-    return;
-  }
-  notesOpen = !notesOpen;
-  refreshNotes();
-}
-function closeNotes() {
-  notesOpen = false;
-  refreshNotes();
-}
-var baseUpdate = update;
-update = function () { baseUpdate(); refreshNotes(); };
-var baseApplyView = applyView;
-applyView = function () { baseApplyView(); refreshNotes(); };
-(function () {
-  var pop = document.getElementById('notes-popup');
-  if (pop) {
-    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
-    pop.addEventListener('mousedown', function (e) {
-      if (e.target.closest('button')) e.preventDefault();
-    });
-  }
-})();
-document.addEventListener('keydown', function (e) {
-  var t = e.target;
-  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
-  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
-  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
-  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
-});
-refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */

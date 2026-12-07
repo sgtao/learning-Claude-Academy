@@ -1,67 +1,105 @@
 ---
-title: Amazon BedrockでのClaude
+title: Amazon BedrockでのClaude（解説スライド）
 palette: ocean
 purpose: self-study
 ---
 <!-- slide: title -->
 # Amazon BedrockでのClaude
-subtitle: 解説スライド（レッスン原本の連結 65 レッスン）
-badges: [学習・ビジネス, 入門]
+subtitle: boto3 の converse から、ツール使用・RAG・MCP・エージェントまで（取得日 2026-12-02）
+badges: [コース, Amazon Bedrock]
 ---
 <!-- slide: points -->
-## 基準との違いは、接続の形
-- **位置づけ**：基準（Claude APIで構築する）と同じ slug は 45 件、違いは 20 件
-- **接続**：boto3 の Bedrock Runtime Client と `converse()`。AWS の認証情報が先に必要
-- **推論プロファイル**：モデルがあるリージョンへ、自動でルーティングする
-- **system**：text キーの辞書のリスト。会話途中の system ロールは使えない
-point: 基準は Anthropic の SDK。Bedrock では呼び出しの形が変わる
-note: 出典は L02・L03・L05。区分は slug の照合による
+## このコースの地図：9 つのモジュールと 65 レッスン
+lead: コードは Python と boto3。このコースの例は Claude Haiku 4.5
+- **コース紹介（L01）**：Opus・Sonnet・Haiku の選び方
+- **APIの操作（L02〜L09）**：converse と、モデルの出力を制御する
+- **評価（L10〜L20）**：プロンプト評価とプロンプトエンジニアリング
+- **ツール使用（L21〜L32）**：toolSpec・toolUse・toolChoice
+- **RAG・機能（L33〜L47）**：Titan の埋め込み、拡張思考
+- **MCP・エージェント（L48〜L65）**：MCP、Claude Code
+point: クイズと修了バッジは本文なし。番号は原本のレッスン番号
 ---
 <!-- slide: points -->
-## このコースだけの、出力とツール
-- **出力の制御**：プリフィルと停止シーケンスを、独立したレッスンで扱う（L08）
-- **バッチツール**：複数のツール呼び出しを、1 回にまとめる（L29）
-- **構造化データ**：ツールと `toolChoice` で取り出す。汎用の `to_json` も使える（L30・L31）
-- **テキストエディタ**：スキーマは組み込み、処理は自分で書く（L32）
-point: ツールの形は、Bedrock の `toolSpec` と `toolUseId` に合わせる
-note: 出典は L08・L23〜L32
+badge: L03
+## 最初のリクエスト：認証・リージョン・推論プロファイル
+lead: 必須は Bedrock Runtime Client・Model ID・User Message の 3 つ
+- **認証**：AWS CLI を入れ、aws configure などで認証情報を用意する。無いと NoCredentialsError で止まる
+- **リージョン**：すべてのモデルがすべての AWS リージョンで利用できるわけではない
+- **推論プロファイル**：モデルが実際にホストされているリージョンへ自動的にルーティングする
+- **ID の確認**：Bedrock コンソールの「Cross-region inference」。Haiku 4.5 は us.anthropic.claude-haiku-4-5-20251001-v1:0
+point: 呼び出しは client.converse(modelId=model_id, messages=[user_message])
+---
+<!-- slide: table -->
+badge: L04〜L08
+## 設定の置き場所
+| 設定 | 書き方 | 注意 |
+|---|---|---|
+| 会話の履歴 | messages を自分で保持し、毎回全体を送る | BedrockとClaudeは、いかなるメッセージも保存しない |
+| システムプロンプト | system=[{"text": system_prompt}] | 空の文字列は不可。1 つの messages の途中で変更できない |
+| Temperature | inferenceConfig の temperature | デフォルトは 1.0 |
+| 停止シーケンス | inferenceConfig の stopSequences | 停止シーケンス自体は応答には含まれない |
+| ストリーミング | converse_stream と contentBlockDelta | 順序は messageStart から metadata まで |
+point: messages に system ロールを入れる機能は、Amazon Bedrock では利用できない（L05）
 ---
 <!-- slide: points -->
-## RAG は、検索を重ねて精度を上げる
-- **基本**：チャンク化、埋め込み、コサイン類似度で、関連するチャンクを探す
-- **埋め込み**：Bedrock の `amazon.titan-embed-text-v2:0`（次元 1024）
-- **ハイブリッド**：BM25 を並行して動かし、RRF でマージする
-- **追加の工夫**：Claude による ID のリランキングと、コンテキスト取得（L40・L41）
-point: リランキングは、精度が上がる代わりにレイテンシが増える
-note: 出典は L33〜L41。L36 の 0.398 は、計算し直すと約 0.434
+badge: L24〜L27
+## ツール使用：Claude が要求し、あなたのコードが実行する
+- **ToolUse パート**：toolUseId・name・input
+- **toolChoice**：auto（デフォルト）・any・特定のツール
+- **ツール結果部分**：toolUseId・content・status（"success" または "error"）。実行は try-catch で囲む
+- **ループ**：stopReason が "tool_use" の間、run_tools の結果をユーザーメッセージで送り返す
+point: 送り返すときは、完全なメッセージ履歴と元のツールスキーマを含める（L26）
 ---
 <!-- slide: points -->
-## モデルの機能は、制限の数字が違う
-- **拡張思考**：Haiku 4.5 は手動のバジェット。新しいモデルは適応的思考と `effort`
-- **画像**：最大 20 枚、3.75MB、高さと幅 8000px まで
-- **PDF と引用**：`document` で送り、`citations` を有効にする
-- **キャッシュ**：`cachePoint` を置き、最小 4,096 トークン（Haiku 4.5）、有効期間は 5 分
-point: 拡張思考は、評価で必要を確かめてから使う
-note: 出典は L42〜L47。基準は画像が最大 600 枚、1 枚 10MB
+badge: L34〜L41
+## 検索拡張生成：埋め込みと BM25 を融合する
+- **埋め込み（L35）**：client.invoke_model で amazon.titan-embed-text-v2:0。dimensions は 1024
+- **BM25（L38）**：INC-2023-Q4-011 のような希少な用語を拾う
+- **RRF（L39）**：RRF_score(d) = Σ(1 / (k + rank_i(d)))。k は通常は 60
+- **リランキング（L40）とコンテキスト取得（L41）**：ID だけを返させて並べ替える／保存前に各チャンクへコンテキストを追加する
+point: Titan 埋め込みモデルへのアクセスをリクエストする必要がある場合がある（L35）
+---
+<!-- slide: table -->
+badge: L42〜L47
+## Claudeの機能を Bedrock の形で使う
+| 機能 | 書き方 | 数字・条件 |
+|---|---|---|
+| 拡張思考 | additionalModelRequestFields の thinking | Haiku 4.5 は budget_tokens、最小値は 1024 トークン |
+| 画像 | image に format と source の bytes | 最大 20 枚、3.75MB、8000px |
+| PDF | document に format・name・source | name は拡張子を除いたファイル名 |
+| 引用 | document に citations | enabled を True |
+| キャッシュ | cachePoint のパート | キャッシュは 5 分間。Haiku 4.5 は 4,096 トークン以上 |
+point: キャッシュポイントより前のコンテンツが完全に同一のときだけ、キャッシュが使われる（L47）
 ---
 <!-- slide: points -->
-## MCP は、誰が制御するかで使い分ける
-- **ツール**：Claude が呼ぶ。Claude の能力を広げる
-- **リソース**：アプリのコードが取得する。UI にデータを取り込む
-- **プロンプト**：ユーザーが選ぶ。定義済みのワークフローを渡す
-- **Bedrock 向け**：MCP のツール定義を、Bedrock の形に直す（L53）
-point: MCP の本体は基準と共通。違いは、Bedrock への変換
-note: 出典は L48〜L58
+badge: L48〜L58
+## Model Context Protocol
+- **MCPサーバー**：ツールスキーマと関数をすでに定義済みの状態で提供する
+- **ツールの定義（L51）**：MCP Python SDK のバージョン 1。mcp[cli]<2 で固定する
+- **インスペクター（L52）**：mcp dev mcp_server.py。現在はバージョン 2 で Node.js 22.19 以降が必要
+- **Bedrock への変換（L53）**：core/bedrock.py の to_bedrock_tools
+- **使い分け（L58）**：ツールはモデル、リソースはアプリ、プロンプトはユーザーが制御する
 ---
 <!-- slide: points -->
-## Claude Code とエージェントは、低リスクから
-- **並列化**：Git worktree で独立したワークスペースを与える（L61）
-- **自動デバッグ**：GitHub Action が CloudWatch のログから、修正の PR を作る（L62）
-- **コンピューター操作**：分離した環境で動かし、重要な結果は手動でも確かめる（L63・L64）
-- **特性**：少数のツール、環境の把握、低リスクの仕事、厳密なテスト（L65）
-point: 「まず観察し、それから行動する」が、共通のパターン
-note: 出典は L59〜L65
+badge: L59〜L65
+## Claude Code とエージェント
+- **CLAUDE.md（L59）**：/init で作り、自動的に読み込まれる
+- **MCP サーバーの追加（L60）**：claude mcp add documents uv run main.py
+- **並列化（L61）**：Git worktree で独立したワークスペースを作り、メインにマージする
+- **自動デバッグ（L62）**：GitHub Action が過去24時間分の CloudWatch ログから修正し、プルリクエストを作る
+- **コンピューター操作（L63・L64）**：Claude が直接制御するのでなく、あなたのインフラがツールリクエストを実際の操作に変換する
+point: まず観察し、それから行動する（L65）
+---
+<!-- slide: summary -->
+## 学んだあとに確かめる 4 つ
+1. **接続**：認証情報、リージョン、推論プロファイル ID がそろっているか
+2. **形**：system・inferenceConfig・toolSpec・toolResult・cachePoint を Bedrock の形で書いたか
+3. **評価**：プロンプトの変更を、評価のスコアで比べたか
+4. **分担**：ツールの実行と結果の返送を、あなたのコードが担っているか
 ---
 <!-- slide: sources -->
-## 出典
-- [Amazon BedrockでのClaude（コースのページ）](https://academy.claude.com/ja/courses/claude-with-amazon-bedrock) — 原本（取得日 2026-12-02）
+## 出典と解説メモ
+- [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-with-amazon-bedrock) — 取得日 2026-12-02
+- [表紙（README）](../README.md) — 65 レッスンの要点と、基準コース c4-25 との共通／差分
+- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用
+- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答
