@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Google Cloud上のClaude</title>
+<title>Google Cloud上のClaude（解説スライド）</title>
 <style>/* ==== theme-vars.css ==== */
 /* theme-vars.css
  * ライト/ダークテーマ × カラーパレットのCSS変数定義。
@@ -3543,17 +3543,6 @@ html[data-mode='present'] .app-header .app-logo {
 </head>
 <body data-view="list">
 <div class="control-cluster">
-  <div id="notes-popup" class="notes-popup" role="dialog" aria-label="スピーカーノート" hidden>
-    <div class="notes-header">
-      <span class="notes-title" aria-hidden="true">🗒️</span>
-      <button id="notes-prev" type="button" onclick="navigate(-1)">◀ 前へ</button>
-      <button id="notes-next" type="button" onclick="navigate(1)">次へ ▶</button>
-      <span id="notes-page" class="notes-page"></span>
-      <button id="notes-close" type="button" onclick="closeNotes()" aria-label="ノートを閉じる" title="閉じる（Esc）">✕</button>
-    </div>
-    <div id="notes-body" class="notes-body"></div>
-  </div>
-  <button id="notes-toggle" type="button" onclick="toggleNotes()" title="ノート（N）" aria-label="スピーカーノート" aria-expanded="false">🗒️</button>
   <button id="view-toggle" onclick="toggleView()" title="表示切替（V）">▭</button>
   <button id="grid-toggle" type="button" onclick="toggleGrid()" title="一覧グリッド（G）" aria-label="一覧グリッド" aria-expanded="false">▦</button>
   <button id="strip-toggle" type="button" onclick="toggleStrip()" title="サムネ帯（T）" aria-label="サムネ帯" aria-expanded="false">🎞️</button>
@@ -3584,16 +3573,18 @@ html[data-mode='present'] .app-header .app-logo {
 <div class="slide-scaler">
 <button class="nav-arrow nav-prev" id="btn-prev" onclick="navigate(-1)" hidden>&#8249;</button>
 <button class="nav-arrow nav-next" id="btn-next" onclick="navigate(1)" hidden>&#8250;</button>
-<section id="s1" class="slide active" data-num="1 / 9"><div class="slide-inner"><h1>Google Cloud上のClaude</h1><p class="subtitle">解説スライド（レッスン原本の連結 66 レッスン）</p><div class="badges"><span class="badge">学習・ビジネス</span><span class="badge">中級</span></div></div></section>
-<section id="s2" class="slide" data-num="2 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">基準との違いは、入り口にある</div></div><div class="slide-divider"></div><ul class="points"><li><strong>共通</strong>：66 レッスンのうち 59 は、基準（Claude APIで構築する）と同じ題目</li><li><strong>差分</strong>：Vertex AI セットアップ、モデル出力の制御など 7 レッスン</li><li><strong>入り口</strong>：認証は Google Cloud、呼び出しは <code>AnthropicVertex</code></li></ul></div><div class="slide-point">違いは、準備と呼び出しに集まっている</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L01〜L03 と、基準との対応表</p></aside></section>
-<section id="s3" class="slide" data-num="3 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">呼び出す前に、準備を済ませる</div></div><div class="slide-divider"></div><ul class="points"><li><strong>有効化</strong>：Model Garden で Anthropic のモデルを開き、Enable を押す</li><li><strong>認証</strong>：gcloud でログインし、プロジェクト ID と認証情報を設定する</li><li><strong>呼び出し</strong>：<code>anthropic[vertex]&lt;1</code> と <code>claude-haiku-4-5@20251001</code></li></ul></div><div class="slide-point">クライアントのコードからは、直接呼ばない</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L01（APIへのアクセス）・L02（Vertex AI セットアップ）・L03（リクエストを送る）</p></aside></section>
-<section id="s4" class="slide" data-num="4 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">出力は、測って直す</div></div><div class="slide-divider"></div><ul class="points"><li><strong>制御</strong>：プリフィルとストップシーケンスで、中身だけを受け取る</li><li><strong>評価</strong>：データセットとグレーダーで、平均スコアを出す</li><li><strong>手法</strong>：明確な書き出し、具体的な指示、XML タグ、例の提示</li></ul></div><div class="slide-point">プロンプトは、一つずつ直して同じデータで測る</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L08〜L20</p></aside></section>
-<section id="s5" class="slide" data-num="5 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">ツールは、まとめて使う</div></div><div class="slide-divider"></div><ul class="points"><li><strong>ループ</strong>：stop_reason が tool_use でなくなるまで続ける</li><li><strong>バッチ</strong>：複数の呼び出しを、1 回のバッチツールにまとめる</li><li><strong>構造化</strong>：<code>tool_choice</code> で、ツールの使用を強制する</li></ul></div><div class="slide-point">失敗したときも、結果ブロックを返す</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L25〜L31（独自は L30・L31）</p></aside></section>
-<section id="s6" class="slide" data-num="6 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">検索は、重ねて精度を上げる</div></div><div class="slide-divider"></div><ul class="points"><li><strong>埋め込み</strong>：Vertex AI の <code>text-embedding-005</code> と Google GenAI SDK</li><li><strong>融合</strong>：セマンティック検索と BM25 を、RRF で順位として融合する</li><li><strong>後処理</strong>：リランキングとコンテキストリトリーバル（独自）</li></ul></div><div class="slide-point">精度を上げるほど、コストと時間が増える</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L34〜L42（独自は L41・L42）</p></aside></section>
-<section id="s7" class="slide" data-num="7 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">機能は、必要を確かめて足す</div></div><div class="slide-divider"></div><ul class="points"><li><strong>拡張思考</strong>：評価で基準に届かないときに検討する</li><li><strong>画像と引用</strong>：base64 で送り、引用で根拠を示す</li><li><strong>キャッシュ</strong>：ブレークポイントを足し、usage の数字で確かめる</li></ul></div><div class="slide-point">評価の結果を見てから、機能を足す</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L43〜L48</p></aside></section>
-<section id="s8" class="slide" data-num="8 / 9"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">MCP とエージェントで、構成を選ぶ</div></div><div class="slide-divider"></div><ul class="points"><li><strong>MCP</strong>：ツール・リソース・プロンプトを、制御者で使い分ける（L59 は独自）</li><li><strong>ワークフロー</strong>：並列化・連鎖・ルーティングで、手順を決める</li><li><strong>エージェント</strong>：手順が読めないときだけ、ツールを渡して任せる</li></ul></div><div class="slide-point">可能な限り、ワークフローを先に選ぶ</div><aside class="slide-notes" aria-label="スピーカーノート" hidden=""><p>出典は L49〜L66</p></aside></section>
-<section id="s9" class="slide" data-num="9 / 9"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai" target="_blank" rel="noreferrer">Google Cloud上のClaude（コースのページ）</a><span class="src-note"> — 原本（取得日 2026-12-02）</span></li></ul></div></section>
-<div id="slide-counter">1 / 9</div>
+<section id="s1" class="slide active" data-num="1 / 11"><div class="slide-inner"><h1>Google Cloud上のClaude</h1><p class="subtitle">Vertex AI と AnthropicVertex で、ツール使用・RAG・MCP・エージェントまで（取得日 2026-12-02）</p><div class="badges"><span class="badge">コース</span><span class="badge">Vertex AI</span></div></div></section>
+<section id="s2" class="slide" data-num="2 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">コースの構成（L01〜L66）</div></div><p class="slide-lead">コードは Python。モデルは claude-haiku-4-5@20251001</p><div class="slide-divider"></div><ul class="points"><li><strong>APIでClaudeにアクセスする（L01〜L09）</strong>：Vertex AI セットアップ</li><li><strong>プロンプト評価（L10〜L15）</strong>：グレーダーで採点する</li><li><strong>プロンプトエンジニアリングの手法（L16〜L20）</strong></li><li><strong>Claudeでのツール使用（L21〜L33）</strong>：バッチツール、tool_choice</li><li><strong>検索拡張生成（L34〜L42）</strong>：text-embedding-005</li><li><strong>Claudeの機能・MCP・エージェント（L43〜L66）</strong></li></ul></div><div class="slide-point">クイズと修了バッジは本文なし。番号は原本のレッスン番号</div></section>
+<section id="s3" class="slide" data-num="3 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L02</span><div class="slide-title">Vertex AI セットアップ</div></div><p class="slide-lead">次の動画で Vertex AI にリクエストを送るためのセットアップ</p><div class="slide-divider"></div><ul class="points"><li><strong>ステップ1</strong>：「Model Garden」の「Search models」に「Anthropic」</li><li><strong>ステップ2</strong>：モデル情報ページで「Enable」をクリック</li><li><strong>ステップ3</strong>：gcloud CLI をインストールする</li><li><strong>ステップ4（ログイン）</strong>：gcloud init、gcloud auth login</li><li><strong>ステップ4（プロジェクト）</strong>：gcloud config set project YOUR_PROJECT_ID</li><li><strong>ステップ4（認証情報）</strong>：gcloud auth application-default login</li></ul></div><div class="slide-point">「Enable」ボタンが表示されない場合は、すでにアクセス権がある</div></section>
+<section id="s4" class="slide" data-num="4 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L03</span><div class="slide-title">リクエストを送る</div></div><p class="slide-lead">SDKのインストール、クライアントの作成、最初のAPI呼び出しの実行</p><div class="slide-divider"></div><ul class="points"><li><strong>インストール</strong>：%pip install &quot;anthropic[vertex]&lt;1&quot;</li><li><strong>クライアント</strong>：AnthropicVertex(region=&quot;global&quot;, project_id=...)</li><li><strong>モデル</strong>：&quot;claude-haiku-4-5@20251001&quot;</li><li><strong>プロジェクト ID</strong>：プロジェクトセレクターで確認できる</li></ul></div><div class="slide-point">このモデルとパッケージのバージョンは、コース全体を通してそのまま使用する</div></section>
+<section id="s5" class="slide" data-num="5 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L04〜L09</span><div class="slide-title">会話と出力の制御</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>項目</th><th>書き方</th><th>注意</th></tr></thead><tbody><tr><th>会話履歴</th><td>メッセージのリストを毎回送る</td><td>Claudeは会話履歴を一切保存しない</td></tr><tr><th>システムプロンプト</th><td>system=system_prompt</td><td>system=None は受け付けない</td></tr><tr><th>Temperature</th><td>0から1の間の小数値</td><td>異なる出力を保証するものではない</td></tr><tr><th>ストリーミング</th><td>stream=True</td><td>テキストは ContentBlockDelta</td></tr><tr><th>ストップシーケンス</th><td>stop_sequences=[&quot;5&quot;]</td><td>「1, 2, 3, 4, 」で止まる</td></tr></tbody></table></div><div class="slide-point">プリフィルとストップシーケンスで、説明文なしの JSON を得る（L09）</div></section>
+<section id="s6" class="slide" data-num="6 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L25〜L31</span><div class="slide-title">ツール使用：Claude が要求し、あなたのコードが実行する</div></div><div class="slide-divider"></div><ul class="points"><li><strong>ツール使用ブロック</strong>：位置ではなくタイプで見つける</li><li><strong>ツール結果ブロック</strong>：tool_use_id・content・is_error</li><li><strong>ループ</strong>：stop_reason が &quot;tool_use&quot; でなければ break</li><li><strong>バッチツール（L30）</strong>：batch_tool と run_batch</li><li><strong>tool_choice（L31）</strong>：{&quot;type&quot;: &quot;tool&quot;, &quot;name&quot;: ...} で強制する</li></ul></div><div class="slide-point">ツールが失敗した場合でも、エラー情報を含むツール結果ブロックを返す（L28）</div></section>
+<section id="s7" class="slide" data-num="7 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L36〜L42</span><div class="slide-title">検索拡張生成：埋め込みは Vertex AI で作る</div></div><div class="slide-divider"></div><ul class="points"><li><strong>埋め込み（L36）</strong>：Vertex AIでは text-embedding-005</li><li><strong>SDK（L36）</strong>：pip install google-genai、vertexai=True</li><li><strong>BM25（L39）</strong>：INC-2023-Q4-011 のような用語を拾う</li><li><strong>RRF（L40）</strong>：k は通常は 60。例では 1</li><li><strong>リランキング（L41）とコンテキストリトリーバル（L42）</strong></li></ul></div><div class="slide-point">Claudeは直接埋め込みを生成することはできません（L36）</div></section>
+<section id="s8" class="slide" data-num="8 / 11"><div class="slide-inner top"><div class="slide-title-row"><span class="slide-badge">L43〜L48</span><div class="slide-title">Claudeの機能の数字</div></div><div class="slide-divider"></div><table class="cmp-table"><thead><tr><th>機能</th><th>書き方</th><th>数字・条件</th></tr></thead><tbody><tr><th>拡張思考</th><td>thinking_budget + 3000</td><td>最小値は 1024 トークン</td></tr><tr><th>画像</th><td>base64 の画像ブロック</td><td>最大 100 枚、10MB、1 枚なら 8000px・複数なら 2000px</td></tr><tr><th>引用</th><td>citations を enabled</td><td>PDF とプレーンテキスト</td></tr><tr><th>キャッシュ</th><td>cache_control の ephemeral</td><td>5 分間、Haiku 4.5 は 4,096 トークン以上</td></tr></tbody></table></div><div class="slide-point">ブレークポイントは合計で最大 4 つ。順序はツール、システムプロンプト、メッセージ（L47）</div></section>
+<section id="s9" class="slide" data-num="9 / 11"><div class="slide-inner"><div class="slide-title-row"><span class="slide-badge">L49〜L66</span><div class="slide-title">MCP とエージェント</div></div><div class="slide-divider"></div><ul class="points"><li><strong>MCP（L49）</strong>：ツールの実装を作成し保守する作業を誰が行うか</li><li><strong>バージョン（L52）</strong>：&quot;mcp[cli]&lt;2&quot;。FastMCP を使う</li><li><strong>使い分け（L59）</strong>：ツールは Claude、リソースはアプリケーションコード</li><li><strong>ワークフロー（L61〜L63）</strong>：並列化、チェーン化、ルーティング</li><li><strong>環境検査（L65）</strong>：Claudeは盲目的に動作する</li></ul></div><div class="slide-point">可能な限りワークフローに重点を置き、本当に必要な場合にのみエージェント（L66）</div></section>
+<section id="s10" class="slide" data-num="10 / 11"><div class="slide-inner"><div class="slide-title-row"><div class="slide-title">学んだあとに確かめること</div></div><div class="slide-divider"></div><ol class="summary-list"><li><strong>準備</strong>：Model Garden で有効にし、gcloud で認証したか</li><li><strong>クライアント</strong>：AnthropicVertex に region と project_id を渡したか</li><li><strong>埋め込み</strong>：Vertex AI の text-embedding-005 を使ったか</li><li><strong>評価</strong>：プロンプトの変更を、評価のスコアで比べたか</li></ol></div></section>
+<section id="s11" class="slide" data-num="11 / 11"><div class="slide-inner top"><div class="slide-title-row"><div class="slide-title">出典と解説メモ</div></div><div class="slide-divider"></div><ul class="links"><li><a href="https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai" target="_blank" rel="noreferrer">コースのページ（取得元）</a><span class="src-note"> — 取得日 2026-12-02</span></li><li><a href="#" target="_blank" rel="noreferrer">表紙（README）</a><span class="src-note"> — レッスンの要点と、基準コース c4-25 との共通／差分</span></li><li><a href="#" target="_blank" rel="noreferrer">解説メモ（体系的解説）</a><span class="src-note"> — 各レッスンの根拠の引用</span></li><li><a href="#" target="_blank" rel="noreferrer">Q&amp;A</a><span class="src-note"> — 内容の確認のための質問と回答</span></li></ul></div></section>
+<div id="slide-counter">1 / 11</div>
 </div>
 <div id="thumb-strip" class="thumb-strip" role="toolbar" aria-label="サムネイル帯" hidden></div>
 <div id="overview-grid" class="overview-grid" role="group" aria-label="スライド一覧" hidden></div>
@@ -3613,7 +3604,6 @@ html[data-mode='present'] .app-header .app-logo {
       <tr><th scope="row"><kbd>V</kbd></th><td>一覧表示 ⇄ 1枚表示</td></tr>
       <tr><th scope="row"><kbd>G</kbd></th><td>一覧グリッドを開閉（矢印で選び、Enter で開く）</td></tr>
       <tr><th scope="row"><kbd>T</kbd></th><td>サムネ帯を開閉（画面下部。クリックでそのページへ）</td></tr>
-      <tr><th scope="row"><kbd>N</kbd></th><td>スピーカーノートを開閉</td></tr>
       <tr><th scope="row"><kbd>F</kbd></th><td>全画面表示</td></tr>
       <tr><th scope="row"><kbd>P</kbd></th><td>PDFとして印刷</td></tr>
       <tr><th scope="row"><kbd>Shift+S</kbd></th><td>現在のスライドをPNGで保存</td></tr>
@@ -3625,8 +3615,8 @@ html[data-mode='present'] .app-header .app-logo {
   </div>
 </div>
 <script>
-const DECK_TITLE = "Google Cloud上のClaude";
-const DECK_MD = "---\ntitle: Google Cloud上のClaude\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Google Cloud上のClaude\nsubtitle: 解説スライド（レッスン原本の連結 66 レッスン）\nbadges: [学習・ビジネス, 中級]\n---\n<!-- slide: points -->\n## 基準との違いは、入り口にある\n- **共通**：66 レッスンのうち 59 は、基準（Claude APIで構築する）と同じ題目\n- **差分**：Vertex AI セットアップ、モデル出力の制御など 7 レッスン\n- **入り口**：認証は Google Cloud、呼び出しは `AnthropicVertex`\npoint: 違いは、準備と呼び出しに集まっている\nnote: 出典は L01〜L03 と、基準との対応表\n---\n<!-- slide: points -->\n## 呼び出す前に、準備を済ませる\n- **有効化**：Model Garden で Anthropic のモデルを開き、Enable を押す\n- **認証**：gcloud でログインし、プロジェクト ID と認証情報を設定する\n- **呼び出し**：`anthropic[vertex]<1` と `claude-haiku-4-5@20251001`\npoint: クライアントのコードからは、直接呼ばない\nnote: 出典は L01（APIへのアクセス）・L02（Vertex AI セットアップ）・L03（リクエストを送る）\n---\n<!-- slide: points -->\n## 出力は、測って直す\n- **制御**：プリフィルとストップシーケンスで、中身だけを受け取る\n- **評価**：データセットとグレーダーで、平均スコアを出す\n- **手法**：明確な書き出し、具体的な指示、XML タグ、例の提示\npoint: プロンプトは、一つずつ直して同じデータで測る\nnote: 出典は L08〜L20\n---\n<!-- slide: points -->\n## ツールは、まとめて使う\n- **ループ**：stop_reason が tool_use でなくなるまで続ける\n- **バッチ**：複数の呼び出しを、1 回のバッチツールにまとめる\n- **構造化**：`tool_choice` で、ツールの使用を強制する\npoint: 失敗したときも、結果ブロックを返す\nnote: 出典は L25〜L31（独自は L30・L31）\n---\n<!-- slide: points -->\n## 検索は、重ねて精度を上げる\n- **埋め込み**：Vertex AI の `text-embedding-005` と Google GenAI SDK\n- **融合**：セマンティック検索と BM25 を、RRF で順位として融合する\n- **後処理**：リランキングとコンテキストリトリーバル（独自）\npoint: 精度を上げるほど、コストと時間が増える\nnote: 出典は L34〜L42（独自は L41・L42）\n---\n<!-- slide: points -->\n## 機能は、必要を確かめて足す\n- **拡張思考**：評価で基準に届かないときに検討する\n- **画像と引用**：base64 で送り、引用で根拠を示す\n- **キャッシュ**：ブレークポイントを足し、usage の数字で確かめる\npoint: 評価の結果を見てから、機能を足す\nnote: 出典は L43〜L48\n---\n<!-- slide: points -->\n## MCP とエージェントで、構成を選ぶ\n- **MCP**：ツール・リソース・プロンプトを、制御者で使い分ける（L59 は独自）\n- **ワークフロー**：並列化・連鎖・ルーティングで、手順を決める\n- **エージェント**：手順が読めないときだけ、ツールを渡して任せる\npoint: 可能な限り、ワークフローを先に選ぶ\nnote: 出典は L49〜L66\n---\n<!-- slide: sources -->\n## 出典\n- [Google Cloud上のClaude（コースのページ）](https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai) — 原本（取得日 2026-12-02）\n";
+const DECK_TITLE = "Google Cloud上のClaude（解説スライド）";
+const DECK_MD = "---\ntitle: Google Cloud上のClaude（解説スライド）\npalette: ocean\npurpose: self-study\n---\n<!-- slide: title -->\n# Google Cloud上のClaude\nsubtitle: Vertex AI と AnthropicVertex で、ツール使用・RAG・MCP・エージェントまで（取得日 2026-12-02）\nbadges: [コース, Vertex AI]\n---\n<!-- slide: points -->\n## コースの構成（L01〜L66）\nlead: コードは Python。モデルは claude-haiku-4-5@20251001\n- **APIでClaudeにアクセスする（L01〜L09）**：Vertex AI セットアップ\n- **プロンプト評価（L10〜L15）**：グレーダーで採点する\n- **プロンプトエンジニアリングの手法（L16〜L20）**\n- **Claudeでのツール使用（L21〜L33）**：バッチツール、tool_choice\n- **検索拡張生成（L34〜L42）**：text-embedding-005\n- **Claudeの機能・MCP・エージェント（L43〜L66）**\npoint: クイズと修了バッジは本文なし。番号は原本のレッスン番号\n---\n<!-- slide: points -->\nbadge: L02\n## Vertex AI セットアップ\nlead: 次の動画で Vertex AI にリクエストを送るためのセットアップ\n- **ステップ1**：「Model Garden」の「Search models」に「Anthropic」\n- **ステップ2**：モデル情報ページで「Enable」をクリック\n- **ステップ3**：gcloud CLI をインストールする\n- **ステップ4（ログイン）**：gcloud init、gcloud auth login\n- **ステップ4（プロジェクト）**：gcloud config set project YOUR_PROJECT_ID\n- **ステップ4（認証情報）**：gcloud auth application-default login\npoint: 「Enable」ボタンが表示されない場合は、すでにアクセス権がある\n---\n<!-- slide: points -->\nbadge: L03\n## リクエストを送る\nlead: SDKのインストール、クライアントの作成、最初のAPI呼び出しの実行\n- **インストール**：%pip install \"anthropic[vertex]<1\"\n- **クライアント**：AnthropicVertex(region=\"global\", project_id=...)\n- **モデル**：\"claude-haiku-4-5@20251001\"\n- **プロジェクト ID**：プロジェクトセレクターで確認できる\npoint: このモデルとパッケージのバージョンは、コース全体を通してそのまま使用する\n---\n<!-- slide: table -->\nbadge: L04〜L09\n## 会話と出力の制御\n| 項目 | 書き方 | 注意 |\n|---|---|---|\n| 会話履歴 | メッセージのリストを毎回送る | Claudeは会話履歴を一切保存しない |\n| システムプロンプト | system=system_prompt | system=None は受け付けない |\n| Temperature | 0から1の間の小数値 | 異なる出力を保証するものではない |\n| ストリーミング | stream=True | テキストは ContentBlockDelta |\n| ストップシーケンス | stop_sequences=[\"5\"] | 「1, 2, 3, 4, 」で止まる |\npoint: プリフィルとストップシーケンスで、説明文なしの JSON を得る（L09）\n---\n<!-- slide: points -->\nbadge: L25〜L31\n## ツール使用：Claude が要求し、あなたのコードが実行する\n- **ツール使用ブロック**：位置ではなくタイプで見つける\n- **ツール結果ブロック**：tool_use_id・content・is_error\n- **ループ**：stop_reason が \"tool_use\" でなければ break\n- **バッチツール（L30）**：batch_tool と run_batch\n- **tool_choice（L31）**：{\"type\": \"tool\", \"name\": ...} で強制する\npoint: ツールが失敗した場合でも、エラー情報を含むツール結果ブロックを返す（L28）\n---\n<!-- slide: points -->\nbadge: L36〜L42\n## 検索拡張生成：埋め込みは Vertex AI で作る\n- **埋め込み（L36）**：Vertex AIでは text-embedding-005\n- **SDK（L36）**：pip install google-genai、vertexai=True\n- **BM25（L39）**：INC-2023-Q4-011 のような用語を拾う\n- **RRF（L40）**：k は通常は 60。例では 1\n- **リランキング（L41）とコンテキストリトリーバル（L42）**\npoint: Claudeは直接埋め込みを生成することはできません（L36）\n---\n<!-- slide: table -->\nbadge: L43〜L48\n## Claudeの機能の数字\n| 機能 | 書き方 | 数字・条件 |\n|---|---|---|\n| 拡張思考 | thinking_budget + 3000 | 最小値は 1024 トークン |\n| 画像 | base64 の画像ブロック | 最大 100 枚、10MB、1 枚なら 8000px・複数なら 2000px |\n| 引用 | citations を enabled | PDF とプレーンテキスト |\n| キャッシュ | cache_control の ephemeral | 5 分間、Haiku 4.5 は 4,096 トークン以上 |\npoint: ブレークポイントは合計で最大 4 つ。順序はツール、システムプロンプト、メッセージ（L47）\n---\n<!-- slide: points -->\nbadge: L49〜L66\n## MCP とエージェント\n- **MCP（L49）**：ツールの実装を作成し保守する作業を誰が行うか\n- **バージョン（L52）**：\"mcp[cli]<2\"。FastMCP を使う\n- **使い分け（L59）**：ツールは Claude、リソースはアプリケーションコード\n- **ワークフロー（L61〜L63）**：並列化、チェーン化、ルーティング\n- **環境検査（L65）**：Claudeは盲目的に動作する\npoint: 可能な限りワークフローに重点を置き、本当に必要な場合にのみエージェント（L66）\n---\n<!-- slide: summary -->\n## 学んだあとに確かめること\n1. **準備**：Model Garden で有効にし、gcloud で認証したか\n2. **クライアント**：AnthropicVertex に region と project_id を渡したか\n3. **埋め込み**：Vertex AI の text-embedding-005 を使ったか\n4. **評価**：プロンプトの変更を、評価のスコアで比べたか\n---\n<!-- slide: sources -->\n## 出典と解説メモ\n- [コースのページ（取得元）](https://academy.claude.com/ja/courses/claude-with-google-cloud-s-vertex-ai) — 取得日 2026-12-02\n- [表紙（README）](../README.md) — レッスンの要点と、基準コース c4-25 との共通／差分\n- [解説メモ（体系的解説）](../02_explanation_memo.md) — 各レッスンの根拠の引用\n- [Q&A](../11_question_and_answer.md) — 内容の確認のための質問と回答\n";
 const PALETTES = ['ocean', 'forest', 'sunset', 'plum', 'graphite', 'ruby', 'gold'];
 
 const slides = document.querySelectorAll('.slide');
@@ -3906,67 +3896,6 @@ function saveMd() {
 
 /* ─── 初期化 ─── */
 applyView();
-
-
-/* ─── ノートポップアップ（hero ビュー専用・v0.6.0） ─── */
-var notesOpen = false;
-function currentNotesHtml() {
-  var aside = slides[cur] ? slides[cur].querySelector('.slide-notes') : null;
-  return aside ? aside.innerHTML : '';
-}
-function refreshNotes() {
-  var btn = document.getElementById('notes-toggle');
-  var pop = document.getElementById('notes-popup');
-  if (!btn || !pop) return;
-  var hero = (currentView === 'hero');
-  var html = currentNotesHtml();
-  btn.classList.toggle('is-empty', !html);
-  btn.setAttribute('aria-expanded', String(hero && notesOpen));
-  pop.hidden = !(hero && notesOpen);
-  if (pop.hidden) return;
-  var body = document.getElementById('notes-body');
-  body.innerHTML = html || '<p class="notes-empty">（ノートなし）</p>';
-  body.scrollTop = 0;
-  document.getElementById('notes-page').textContent = (cur + 1) + ' / ' + total;
-  document.getElementById('notes-prev').disabled = (cur === 0);
-  document.getElementById('notes-next').disabled = (cur === total - 1);
-}
-function toggleNotes() {
-  /* list・グリッド中: hero に移って（現在のスライドの）ノートを開く。1回のキー／クリックで届く */
-  if (currentView !== 'hero') {
-    notesOpen = true;
-    currentView = 'hero';
-    applyView();
-    return;
-  }
-  notesOpen = !notesOpen;
-  refreshNotes();
-}
-function closeNotes() {
-  notesOpen = false;
-  refreshNotes();
-}
-var baseUpdate = update;
-update = function () { baseUpdate(); refreshNotes(); };
-var baseApplyView = applyView;
-applyView = function () { baseApplyView(); refreshNotes(); };
-(function () {
-  var pop = document.getElementById('notes-popup');
-  if (pop) {
-    /* ボタンをマウスで押してもフォーカスを奪わない（Space がスライド送りのまま効く） */
-    pop.addEventListener('mousedown', function (e) {
-      if (e.target.closest('button')) e.preventDefault();
-    });
-  }
-})();
-document.addEventListener('keydown', function (e) {
-  var t = e.target;
-  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
-  if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
-  if (!e.shiftKey && (e.key === 'n' || e.key === 'N')) { toggleNotes(); return; }
-  if (e.key === 'Escape' && notesOpen && currentView === 'hero') { closeNotes(); e.preventDefault(); }
-});
-refreshNotes();
 
 
 /* ─── 閲覧UI: サムネ帯・一覧グリッド・ページ指定移動（v0.6.1） ─── */
