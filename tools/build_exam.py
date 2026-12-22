@@ -71,7 +71,7 @@ def parse(md):
 def render(name, md):
     data = {"sets": [{**SETS[name], **parse(md)}]}
     js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    return TEMPLATE.read_text(encoding="utf-8").replace("__TITLE__", f"{SETS[name]['short']} 予想問題クイズ").replace("__DATA__", js)
+    return TEMPLATE.read_text(encoding="utf-8").replace("__TITLE__", f"{SETS[name]['short']} 非公式の予想問題クイズ").replace("__DATA__", js)
 
 
 def main():

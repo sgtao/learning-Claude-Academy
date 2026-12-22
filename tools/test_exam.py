@@ -28,6 +28,15 @@ class ExamTests(unittest.TestCase):
         longest = sum(len(q["options"]["ABCD".index(q["answer"])]) == max(map(len, q["options"])) for q in self.qs)
         self.assertLessEqual(longest, 35, "正解がいちばん長い問題が半分を超える")
 
+    def test_answer_length_is_not_a_clue(self):
+        # 正解より長い選択肢が 1 つ以下（長さが上位 2 位以内）の問題は、偏りがなければ約半分
+        top2 = sum(sum(len(o) > len(q["options"]["ABCD".index(q["answer"])]) for o in q["options"]) < 2 for q in self.qs)
+        self.assertLessEqual(top2, 42, "長い選択肢を選べば当たる問題が 6 割を超える")
+        self.assertGreaterEqual(top2, 21, "短い選択肢を選べば当たる側に偏っている")
+
+    def test_says_unofficial(self):
+        self.assertIn("非公式", self.data["title"])
+
     def test_every_wrong_option_is_explained(self):
         for q in self.qs:
             named = set(re.findall(r"^- ([A-D])：", q["explain"], re.M))
