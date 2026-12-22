@@ -12,6 +12,7 @@ Claude の公式学習ページ（claude.ai/learning、実体は Claude Academy�
 |---|---|
 | 全ページの一覧と、作成の状態 | [00_index.md](./00_index.md)（台帳から作る索引） |
 | 学ぶ順番（5 つのステップ） | [steps/README.md](./steps/README.md)（ステップの一覧）と、下の「フォルダの見方」 |
+| 模擬テスト（認定試験の非公式の予想問題） | [exams/README.md](./exams/README.md) |
 | コース（Academy の 29 コース、分野 c1〜c4） | [courses/README.md](./courses/README.md) |
 | あるページの解説 | `steps/s*/<まとまり>/<ページ>/README.md`（そこから解説メモ・スライドへ） |
 | ページの状態を直す・学習済みにする | [ledger.csv](./ledger.csv)（正本）と [tools/README.md](./tools/README.md) |

@@ -61,6 +61,9 @@ def expected_nav(rel):
     # v0-0-2：courses/<分野>/<NN_コース>/00_course-overview/（と、その中のファイル）。作業ログは .work/ の中
     if parts[0] == "courses" and len(parts) >= 3:
         return ("../README.md", "./README.md")
+    # 模擬テスト：exams/ の一覧と、試験ごとのフォルダ
+    if parts[0] == "exams" and len(parts) in (2, 3):
+        return ("../README.md", "./README.md")
     return None
 
 

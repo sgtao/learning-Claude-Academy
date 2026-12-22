@@ -25,7 +25,7 @@ function rewriteLinks(md) {
         if (/-explained-slides\.md$/.test(href)) {
           c.attrSet('href', `${blob}/${posix.normalize(posix.join(posix.dirname(rel), href))}`)
           c.attrSet('target', '_blank'); c.attrSet('rel', 'noopener')
-        } else if (/-explained-slides\.html$/.test(href)) {
+        } else if (/-explained-slides\.html$|(^|\/)quiz\.html$/.test(href)) {
           c.attrSet('target', '_blank'); c.attrSet('rel', 'noopener')
         }
       }
@@ -54,6 +54,13 @@ function slideHtmls() {
       }
     }
   }
+  // 模擬テストの HTML（exams/<名前>/quiz.html）も、同じように写す
+  if (existsSync(join(ROOT, 'exams'))) {
+    for (const e of readdirSync(join(ROOT, 'exams'), { withFileTypes: true })) {
+      const q = join(ROOT, 'exams', e.name, 'quiz.html')
+      if (e.isDirectory() && existsSync(q)) out.push(q)
+    }
+  }
   return out
 }
 
@@ -65,7 +72,7 @@ const slideDevServer = {
   configureServer(server) {
     server.middlewares.use((req, res, next) => {
       const path = decodeURIComponent((req.url || '').split('?')[0])
-      if (!/^\/(steps\/s\d+_[^/]+|courses\/c\d_[^/]+)\/[^/]+\/[^/]+\/docs\/[^/]+-explained-slides\.html$/.test(path)) return next()
+      if (!/^\/(steps\/s\d+_[^/]+|courses\/c\d_[^/]+)\/[^/]+\/[^/]+\/docs\/[^/]+-explained-slides\.html$/.test(path) && !/^\/exams\/[^/]+\/quiz\.html$/.test(path)) return next()
       const file = resolve(ROOT, '.' + path)
       if (!file.startsWith(ROOT + sep) || !existsSync(file) || !statSync(file).isFile()) return next()
       res.setHeader('Content-Type', 'text/html; charset=utf-8')
@@ -92,7 +99,7 @@ export default defineConfig({
 
   // - スライドの HTML は、ビルドの最後（buildEnd）に写すので、ビルド中はリンク先が無い
   // - 01_sources/ は、このリポジトリの外（親のリポジトリ）を指すリンク
-  ignoreDeadLinks: [/-explained-slides$/, /(^|\/)01_sources\//],
+  ignoreDeadLinks: [/-explained-slides$/, /(^|\/)quiz$/, /(^|\/)01_sources\//],
 
   markdown: { config: rewriteLinks },
   vite: { plugins: [slideDevServer] },
