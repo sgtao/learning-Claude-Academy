@@ -21,6 +21,8 @@
 | `exam_parser.cjs check\|table\|json <questions.md>` | 模擬テストの正本を読むパーサ（画面と検査が同じものを使う）。`check` は書き方の誤りを行番号つきで出す。`table` は正解一覧の表を作る | 問題を直しているとき |
 | `test_exam.py` | 模擬テストの書き方・正解の偏り・解説へのリンク・`quiz.html` が最新か・画面の動作の検査。壊した入力で誤りが出ることも確かめる（Node が要る） | `build_exam.py` を動かしたあと |
 | `test_exam_page.cjs` | 画面の動作の検査（読み込み・写しへの切り替え・リンク・進捗の引き継ぎ）。`test_exam.py` から呼ばれる | ひな形を直したとき |
+| `build_topics.py`（`--check`） | 講義メモの索引 `topics.md` と、CCAO-F の試験ガイド軸の索引 `exams/ccao-f/guide_index.md`（対応は `guide_map.json`）を作る | 解説メモのテーマ見出し、問題の項目番号やリンクを直したあと |
+| `test_topics.py` | 索引が全部の解説メモと 21 項目を載せ、最新で、見出しが実在するかの検査（印が公開用の HTML にあるかは `test_site.py`） | `build_topics.py` を動かしたあと |
 | `test_structure.py` | 構造の移行スクリプト（記録として残す）と、表紙の更新の検査（見本の木と実物の木）。作業ログは作らない | 移行スクリプトや `page_readme.py` を直したとき |
 | `test_source_nav.py` | `source_nav.py` の検査。区切りの位置、コードの中に置かないこと、取り除いて元に戻ること、何度でも同じこと、壊した入力で不合格になること。実物 138 本に区切りがそろっていること、check_docs（本文のハッシュ）が 12 PASS のままであること | 検査を直したあと |
 | `test_regen.py` | 新しいページ（scaffold.py の出力の形）を `page_readme.py` が、このリポジトリの形（「## 本文」の行は原本へのリンクだけ、01_source.md に toTop の区切り）にすること。何度でも同じで、すでに直したページは変えないこと。表紙のセクション一覧の `./01_source.md#…` を参照 URL に直すこと。台帳を LF のまま書くこと | `page_readme.py` を直したあと |

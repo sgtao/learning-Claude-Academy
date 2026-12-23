@@ -53,6 +53,21 @@ class SiteTests(unittest.TestCase):
         html = (self.out / "exams/README.html").read_text(encoding="utf-8")
         self.assertRegex(html, r'<a [^>]*href="[^"]*quiz\.html\?set=ccar-f"[^>]*target="_blank"')
 
+    def test_memo_anchors_exist_in_the_built_pages(self):
+        """索引と問題集の「解説メモ#見出し」の印が、公開用の HTML にあること（check_links.py は # の後を見ない）。"""
+        sources = [ROOT / "topics.md", *(ROOT / "exams").glob("*/*.md")]
+        ids, n = {}, 0
+        for src in sources:
+            for href, slug in re.findall(r"\]\(([^)#]+02_explanation_memo\.md)#([^)]+)\)", src.read_text(encoding="utf-8")):
+                page = (src.parent / href).resolve().relative_to(ROOT.resolve()).with_suffix(".html")
+                if page not in ids:
+                    ids[page] = set(re.findall(r'<h[1-6] id="([^"]+)"', (self.out / page).read_text(encoding="utf-8")))
+                self.assertIn(slug, ids[page], f"{src.name}: {page}")
+                n += 1
+        self.assertGreaterEqual(n, 226)
+        for page in ("topics.html", "exams/ccao-f/guide_index.html"):
+            self.assertTrue((self.out / page).is_file(), page)
+
     def test_working_dirs_and_slide_sources_are_not_published(self):
         for pat in (".work", "intermediate", "00_manifest.json"):
             self.assertEqual([p for p in self.out.rglob("*") if pat in p.name], [], pat)

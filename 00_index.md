@@ -18,6 +18,8 @@
 - [note](#note)
 <!-- toc:end -->
 
+テーマから探すときは、[講義メモの索引（テーマ別）](topics.md)を使います。
+
 -----
 <a id="guide"></a>[toTop](#totoppage)
 ## コース・フォルダの見方

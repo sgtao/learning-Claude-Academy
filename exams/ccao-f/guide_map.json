@@ -1,0 +1,381 @@
+{
+ "guide": {
+  "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
+  "version": "v1.1",
+  "effective": "2026-12-07",
+  "checked": "2026-12-23"
+ },
+ "weights": {
+  "1": 15,
+  "2": 20,
+  "3": 15,
+  "4": 18,
+  "5": 15,
+  "6": 17
+ },
+ "skills": {
+  "1.1": {
+   "summary": "役割・背景・依頼・出力の形をそろえ、Claude が知らない事情を渡して、最初の回答から使える形にする。",
+   "memos": [
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results",
+     "theme": "課題への対処・改善の姿勢・Claudeの評価"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/02_your-first-conversation-with-claude",
+     "theme": "最初の会話の進め方"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
+     "theme": "委任力と記述力"
+    }
+   ]
+  },
+  "1.2": {
+   "summary": "大きな成果物を段階に分け、順番と途中の確認点を決める。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
+     "theme": "委任力と記述力"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects",
+     "theme": "プロジェクト入門（全体）"
+    },
+    {
+     "dir": "steps/s3_roles/03_operations/02_workflow-improvement-planner",
+     "theme": "ワークフロー改善テンプレートの作り方と使い方"
+    }
+   ]
+  },
+  "1.3": {
+   "summary": "うまくいかない出力の原因が指示のどこにあるかを見分け、直すか、やり直すか、方法を変えるかを決める。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
+     "theme": "評価力と記述・評価のループ"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results",
+     "theme": "課題への対処・改善の姿勢・Claudeの評価"
+    },
+    {
+     "dir": "courses/c4_api/27_introduction-to-evals/00_course-overview",
+     "theme": "プロンプトを直してから上げる"
+    }
+   ]
+  },
+  "2.1": {
+   "summary": "出力を要件や原資料と比べて、そのまま使える、直して使う、人が直す、を見分ける。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
+     "theme": "評価力と記述・評価のループ"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results",
+     "theme": "課題への対処・改善の姿勢・Claudeの評価"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
+     "theme": "特性の衝突と調整された信頼"
+    }
+   ]
+  },
+  "2.2": {
+   "summary": "作られた引用や細部、矛盾、偏りを見つけ、使う前に出所を確かめる。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
+     "theme": "次トークン予測と知識"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
+     "theme": "生成AIの基礎と限界"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives",
+     "theme": "リサーチ機能の使いどころと進め方"
+    }
+   ]
+  },
+  "2.3": {
+   "summary": "誤ったときの影響と使い道から、どこまで確かめ、いつ人に引き継ぐかを決める。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
+     "theme": "倫理的責任とまとめ"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
+     "theme": "特性の衝突と調整された信頼"
+    },
+    {
+     "dir": "steps/s3_roles/09_research/03_verify-statistics-from-raw-data",
+     "theme": "生データで論文の統計を検証する"
+    }
+   ]
+  },
+  "2.4": {
+   "summary": "読み手と渡し方に合わせて出力を直し、形式を選ぶ（本文、アーティファクト、表、計算結果、文書）。",
+   "memos": [
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/06_creating-with-artifacts",
+     "theme": "アーティファクトの作り方・直し方・共有の仕方"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills",
+     "theme": "スキルの基本と使い方"
+    },
+    {
+     "dir": "steps/s0_intro/01_claude-ai-learning/01_learning",
+     "theme": "会話で作る スライド・文書・ビジュアル"
+    }
+   ]
+  },
+  "3.1": {
+   "summary": "仕事に合わせて、チャット、プロジェクト、アーティファクト、リサーチ、スキル、コネクタ、メモリを選び、組み合わせる。",
+   "memos": [
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/04_claude-desktop-app-chat-cowork-code",
+     "theme": "Chat・Cowork・Codeの3つの形の使い分け"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects",
+     "theme": "プロジェクト入門（全体）"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills",
+     "theme": "スキルの基本と使い方"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools",
+     "theme": "コネクタの仕組み・接続手順・使い方と安全面"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives",
+     "theme": "リサーチ機能の使いどころと進め方"
+    }
+   ]
+  },
+  "3.2": {
+   "summary": "品質、速さ、費用の条件から、モデルとエフォート（考える深さ）の水準を選ぶ。",
+   "memos": [
+    {
+     "dir": "courses/c4_api/27_introduction-to-evals/00_course-overview",
+     "theme": "測ってモデルを選ぶ"
+    }
+   ],
+   "note": "モデルとエフォートの選び方を、claude.ai の利用者向けにまとめて扱う解説メモは見当たりません。上の講義は、API で評価してモデルを選ぶ話です。公式の [エフォートの選び方](https://academy.claude.com/tutorials/how-to-select-the-right-effort-setting-for-claude-cowork-and-chat) もあわせて読んでください。"
+  },
+  "3.3": {
+   "summary": "長い作業で、やり直す、要約する、プロジェクトに残す、メモリに任せる、を選び、メモリを手入れする。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
+     "theme": "ワーキングメモリとステアラビリティ"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects",
+     "theme": "プロジェクト入門（全体）"
+    },
+    {
+     "dir": "courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview",
+     "theme": "メモリ・指示・自発的な動きによる働き方の形づくり"
+    }
+   ]
+  },
+  "4.1": {
+   "summary": "調査・分析・計画の成果物を、要件の整理から出所つきの調査、まとめまで通す。",
+   "memos": [
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives",
+     "theme": "リサーチ機能の使いどころと進め方"
+    },
+    {
+     "dir": "steps/s3_roles/09_research/02_plan-your-literature-review",
+     "theme": "文献レビューの計画から検証までの流れ"
+    },
+    {
+     "dir": "steps/s3_roles/05_product/03_feedback-synthesis",
+     "theme": "フィードバックを 1 枚の VoC ブリーフにする手順"
+    }
+   ]
+  },
+  "4.2": {
+   "summary": "業務の各段階を、Claude に任せる、人が持つ、人が確かめる、に分け、任せすぎに気づく。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
+     "theme": "委任力と記述力"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview",
+     "theme": "自動化・統合・次のステップ"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview",
+     "theme": "データの共有と業務の自動化"
+    },
+    {
+     "dir": "steps/s3_roles/03_operations/02_workflow-improvement-planner",
+     "theme": "ワークフロー改善テンプレートの作り方と使い方"
+    }
+   ]
+  },
+  "4.3": {
+   "summary": "くり返す仕事を、ほかの人にも渡せて、結果がそろう形にする（プロジェクト、スキル、コネクタ）。",
+   "memos": [
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects",
+     "theme": "プロジェクト入門（全体）"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills",
+     "theme": "スキルの基本と使い方"
+    },
+    {
+     "dir": "steps/s2_tools/01_academy-tutorials/03_teach-claude-your-way-of-working-using-skills",
+     "theme": "Skill で仕事の進め方を渡す"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools",
+     "theme": "コネクタの仕組み・接続手順・使い方と安全面"
+    }
+   ]
+  },
+  "4.4": {
+   "summary": "AI に詳しくない関係者に、できることとできないこと、人が見る点を、大げさにも控えめにもせず伝える。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
+     "theme": "導入と生成AIの前提"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
+     "theme": "特性の衝突と調整された信頼"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/01_what-is-claude",
+     "theme": "Claudeの特徴・得意分野・使える場所"
+    }
+   ]
+  },
+  "5.1": {
+   "summary": "くり返す用途に合わせて、指示、知識の資料、スキル、メモリを使い分けてプロジェクトを作る。",
+   "memos": [
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects",
+     "theme": "プロジェクト入門（全体）"
+    },
+    {
+     "dir": "steps/s3_roles/08_legal/04_organize-your-legal-workflows-using-projects",
+     "theme": "プロジェクトで法務レビューの基準を一元化する"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills",
+     "theme": "スキルの基本と使い方"
+    }
+   ]
+  },
+  "5.2": {
+   "summary": "必要な情報源をつなぎ、アップロードとコネクタを選び、知識を新しく保って雑音を除く。",
+   "memos": [
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools",
+     "theme": "コネクタの仕組み・接続手順・使い方と安全面"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/09_enterprise-search",
+     "theme": "組織の知識を横断検索する機能と使い始め方"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects",
+     "theme": "プロジェクト入門（全体）"
+    }
+   ]
+  },
+  "5.3": {
+   "summary": "毎回守らせたいことを常設の指示に置き、その都度の依頼と分ける。",
+   "memos": [
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects",
+     "theme": "プロジェクト入門（全体）"
+    },
+    {
+     "dir": "steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork",
+     "theme": "Claudeを自分仕様にする道具立て"
+    },
+    {
+     "dir": "courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview",
+     "theme": "メモリ・指示・自発的な動きによる働き方の形づくり"
+    }
+   ]
+  },
+  "5.4": {
+   "summary": "出力の質が落ちた設定を、指示、知識の鮮度、スキル、たまったメモリのどこが原因かで直す。",
+   "memos": [
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects",
+     "theme": "プロジェクト入門（全体）"
+    },
+    {
+     "dir": "courses/c4_api/27_introduction-to-evals/00_course-overview",
+     "theme": "本番で回し続ける"
+    }
+   ],
+   "note": "設定が古くなって質が落ちたときの直し方を、まとめて扱う解説メモは見当たりません。上の講義は、関係する部分だけです。"
+  },
+  "6.1": {
+   "summary": "その使い方が適切か、安全策があればよいか、向かないかを、利用ポリシーや任せる範囲から判断する。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
+     "theme": "倫理的責任とまとめ"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools",
+     "theme": "コネクタの仕組み・接続手順・使い方と安全面"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview",
+     "theme": "AI利用ポリシーと実践"
+    }
+   ]
+  },
+  "6.2": {
+   "summary": "機密や個人の情報を分類し、伏せるか匿名にし、アップロードやメモリの扱いを組織の方針に合わせる。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview",
+     "theme": "プライバシーとデータ分析"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview",
+     "theme": "データの共有と業務の自動化"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools",
+     "theme": "コネクタの仕組み・接続手順・使い方と安全面"
+    }
+   ]
+  },
+  "6.3": {
+   "summary": "使われ方を組織の方針と照らし、偏りや透明性の問題、注意の抜けを見つけて直す。",
+   "memos": [
+    {
+     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
+     "theme": "倫理的責任とまとめ"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview",
+     "theme": "AI利用ポリシーと実践"
+    },
+    {
+     "dir": "courses/c3_ai-fluency/16_ai-fluency-for-builders/00_course-overview",
+     "theme": "責任とまとめ"
+    }
+   ]
+  }
+ }
+}

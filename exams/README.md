@@ -9,6 +9,8 @@
 | CCAR-F（Claude Certified Architect – Foundations） | 30 | [ブラウザで解く](./quiz.html?set=ccar-f)　／　[ccar-f](./ccar-f/README.md) |
 | CCAO-F（Claude Certified Associate – Foundations） | 70 | [ブラウザで解く](./quiz.html?set=ccao-f)　／　[ccao-f](./ccao-f/README.md) |
 
+講義メモを探すときは、テーマの一覧（[講義メモの索引](../topics.md)）か、試験ガイドの項目から引く一覧（[CCAO-F の索引](./ccao-f/guide_index.md)）を使います。
+
 ## 問題を直す・足す・消す
 
 問題の正本は、各フォルダの `questions.md` です。画面（`quiz.html`）は、開くたびに `questions.md` を読みます。
