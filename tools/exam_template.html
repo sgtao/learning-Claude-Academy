@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>__TITLE__</title>
-<meta name="claude:search" content="CCAR-FとCCAO-Fのオリジナル予想問題（30問と70問）を解く4択クイズゲーム。問題集と出題範囲を選び、答えた直後に正誤と解説を確認する。順番・シャッフル・間違い復習の3モードと分野別の成績があり、マウス操作だけで使える。">
 <style>
 :root{--bg:#f4f5f8;--card:#fff;--ink:#1c2230;--sub:#586075;--line:#d8dce6;--accent:#2f55c8;--accent-ink:#fff;--soft:#eaefff;
 --ok:#136c3a;--ok-bg:#e3f5e9;--ng:#b3261e;--ng-bg:#fdeaea;--warn:#8a5a00;--code:#eef0f5;color-scheme:light}
@@ -89,6 +88,8 @@ summary{cursor:pointer;font-weight:700}
 .overlay[hidden]{display:none}
 .dialog{max-width:28rem;width:100%;max-height:90vh;overflow:auto;margin:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.source{display:flex;flex-wrap:wrap;gap:.4rem .8rem;align-items:center;justify-content:space-between;color:var(--sub);font-size:.85rem;margin:.4rem 0}
+.issues summary{color:var(--warn);font-weight:700}
 </style>
 </head>
 <body>
@@ -104,6 +105,8 @@ summary{cursor:pointer;font-weight:700}
   <div class="modes" id="modes"></div>
   <label class="range">出題範囲 <select id="range"></select></label>
   <p class="note" id="nostore" hidden>この環境ではブラウザに保存できないため、ページを閉じると進捗は消えます。</p>
+  <div class="source"><span id="source"></span><span class="group"><button id="openMd">手元の MD を開く</button><button id="closeMd" hidden>公開の問題に戻す</button></span><input type="file" id="mdFile" accept=".md,.markdown,text/markdown,text/plain" hidden></div>
+  <details class="card info issues" id="issuesBox" hidden><summary id="issuesHead"></summary><div id="issues"></div></details>
   <div class="status"><span id="stat"></span><span class="group"><button id="toResult">成績を見る</button><button id="restart"></button><button id="resetAll">この問題集をリセット</button></span></div>
   <div class="bar"><i id="progress"></i></div>
 </header>
@@ -117,22 +120,58 @@ summary{cursor:pointer;font-weight:700}
 <nav class="foot" id="foot"><div class="wrap"><button id="prev">← 前へ</button><button id="skip">未回答へ</button><button id="next" class="primary">次へ →</button></div></nav>
 <div class="overlay" id="overlay" hidden><div class="card dialog" role="dialog" aria-modal="true" aria-labelledby="dlgTitle"><h2 id="dlgTitle"></h2><p id="dlgText"></p><div class="actions"><button id="dlgNo">キャンセル</button><button id="dlgYes" class="primary">実行する</button></div></div></div>
 <script>
-const DATA = __DATA__;
+__PARSER__
+const DATA = __DATA__;   // site：公開サイトの URL、sets：問題集の設定と、questions.md の写し（md）
 const MODES = {order:["順番に解く",""], shuffle:["シャッフル","問題順を入れ替え"], review:["間違い復習",""]};
 const KEYS = "ABCD", PREFS = "exam-quiz-prefs", SIZES = [14,16,18,20,23,26];
 const $ = id => document.getElementById(id);
 const shuffled = a => { a = a.slice(); for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
 const newSession = ids => ({ids, ans:{}, pos:0, result:false});
 let D, Q, ALL, RANGES, S, states = {}, canStore = true, prefs = {size:2, theme:"auto", set:DATA.sets[0].id};
+const ONLINE = location.protocol.startsWith("http"), DEV = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
 
-function useSet(id){
-  D = DATA.sets.find(x => x.id === id);
+/* ---------- questions.md の読み込み ---------- */
+const hash = t => { let h = 5381; for (const c of t) h = (h*33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
+function setExam(set, md, source){               // 読める問題が 1 つもなければ false（今の問題を残す）
+  const exam = parseExam(md);
+  if (!exam.questions.length) return exam;
+  for (const q of exam.questions) q.fp = hash([q.text, ...q.options, q.answer].join("\n"));   // 直した問題の古い回答を捨てるための印
+  Object.assign(set, exam, {source});
+  return null;
+}
+async function fetchMd(set){
+  const r = await fetch(`${set.dir}/questions.md`, {cache:"no-cache", signal:AbortSignal.timeout(8000)});
+  const t = await r.text();
+  if (!r.ok || !/^# 問題編\s*$/m.test(t)) throw new Error("questions.md を読めません");
+  return t;
+}
+async function loadSets(){
+  await Promise.all(DATA.sets.map(async set => {
+    let failed = null;
+    if (ONLINE) try { failed = setExam(set, await fetchMd(set), "live"); if (!failed) return; } catch(e){ /* 下の写しを使う */ }
+    setExam(set, set.md, "copy");
+    if (failed) set.errors = failed.errors;
+  }));
+}
+async function openMd(file){
+  const text = await file.text(), base = DATA.sets.find(x => new RegExp("^# " + x.short, "m").test(text)) || DATA.sets.find(x => x.id === D.id);   // 題の試験のタブで開く
+  const set = {...base, local:file.name}, failed = setExam(set, text, "local");
+  if (failed) { showIssues(failed, `「${file.name}」を開けませんでした。今の問題はそのままです`); return; }
+  set.key = base.key + ":local";      // 公開の問題の進捗と混ぜない
+  LOCAL[set.id] = set; prefs.set = set.id; reload(set.id);
+}
+const LOCAL = {}, setOf = id => LOCAL[id] || DATA.sets.find(x => x.id === id);
+function reload(id){ useSet(id, true); if (S.mode==="review") syncReview(); renderDocs(); save(); render(); window.scrollTo(0,0); }
+
+function useSet(id, again){
+  D = setOf(id);
   Q = Object.fromEntries(D.questions.map(q => [q.id, q]));
   ALL = D.questions.map(q => q.id);
   RANGES = [{id:"all", name:`全${ALL.length}問`, group:"", ids:ALL},
-    ...D.splits.map(([rid,name,a,b]) => ({id:rid, name, group:"3回に分ける", ids:ALL.filter(i => i>=a && i<=b)})),
+    ...D.starts.map((a,n) => { const ids = ALL.filter(i => i >= a && !(i >= D.starts[n+1])); return {id:"p"+(n+1), name:`${n+1}回目（Q${ids[0]}〜Q${ids[ids.length-1]}）`, group:`${D.starts.length}回に分ける`, ids}; }).filter(r => r.ids.length),
     ...Object.entries(D.domains).map(([d,name]) => { const ids = ALL.filter(i => Q[i].domain==d); return {id:"d"+d, name:`分野${d}：${name}（${ids.length}問）`, group:"分野別", ids}; })];
-  if (states[id]) S = states[id];
+  if (again || !states[id]) states[id] = clean(canStore ? read(D.key) : null);
+  S = states[id];
 }
 const rangeOf = () => RANGES.find(r => r.id === S.range);
 const keyOf = (m, r) => r === "all" ? m : m + "@" + r;
@@ -140,35 +179,58 @@ const wrongIn = () => rangeOf().ids.filter(i => S.wrong[i]);
 const makeSession = m => newSession(m==="order" ? rangeOf().ids.slice() : m==="shuffle" ? shuffled(rangeOf().ids) : wrongIn());
 
 /* ---------- 保存 ---------- */
-const fresh = () => ({mode:"order", range:"all", wrong:{}, sessions:{}});
+const fresh = () => ({mode:"order", range:"all", wrong:{}, sessions:{}, kept:{}});   // kept：いま読めない問題の記録（書き誤りを直すと戻る）
 function clean(raw){
   const b = fresh();
   if (!raw || typeof raw !== "object") return b;
+  raw = {wrong:{}, sessions:{}, kept:{}, ...raw};
+  for (const i of new Set([...Object.keys(raw.wrong), ...Object.values(raw.sessions).flatMap(s => Object.keys(s && s.ans || {}))])) {   // 読めなくなった問題の記録を、よける
+    if (Q[i]) continue;
+    const k = raw.kept[i] = {fp:raw.fp && raw.fp[i], wrong:!!raw.wrong[i], ans:{}};
+    for (const [key, s] of Object.entries(raw.sessions)) if (s && s.ans && s.ans[i]) k.ans[key] = s.ans[i];
+  }
+  for (const [i, k] of Object.entries(raw.kept)) {                       // 読めるようになった問題の記録を、戻す
+    if (!Q[i]) { b.kept[i] = k; continue; }
+    if (k.fp && k.fp !== Q[i].fp) continue;
+    if (k.wrong) raw.wrong[i] = true;
+    for (const [key, a] of Object.entries(k.ans || {})) {
+      const s = raw.sessions[key] ||= {ids:[], ans:{}, pos:0};
+      if (!s.ids.includes(+i)) s.ids.push(+i);
+      s.ans[i] ||= a;
+    }
+    if (raw.fp) raw.fp[i] = Q[i].fp;
+  }
   if (MODES[raw.mode]) b.mode = raw.mode;
   if (RANGES.some(r => r.id === raw.range)) b.range = raw.range;
-  for (const id of ALL) if (raw.wrong && raw.wrong[id]) b.wrong[id] = true;
+  const same = i => Q[i] && (!raw.fp || raw.fp[i] === Q[i].fp);      // 問題文・選択肢・正解が前と同じ（印のない古い記録は、同じとみなす）
+  for (const id of ALL) if (raw.wrong && raw.wrong[id] && same(id)) b.wrong[id] = true;
   for (const [key, s] of Object.entries(raw.sessions || {})){
     const [m, rid = "all"] = key.split("@"), r = RANGES.find(x => x.id === rid);
     if (!MODES[m] || !r || !s || !Array.isArray(s.ids)) continue;
     const ids = [...new Set(s.ids.filter(i => r.ids.includes(i)))];
-    if (m !== "review" && ids.length !== r.ids.length) continue;
+    const here = s.ids[s.pos|0];
+    if (m === "order") ids.splice(0, ids.length, ...r.ids);                              // 増えた問題を、番号の順に入れる
+    else if (m === "shuffle") ids.push(...r.ids.filter(i => !ids.includes(i)));           // 増えた問題は、最後に足す
     const ans = {};
-    for (const i of ids) if (s.ans && /^[A-D]$/.test(s.ans[i])) ans[i] = s.ans[i];
-    b.sessions[key] = {ids, ans, pos:Math.max(0, Math.min(ids.length-1, s.pos|0)), result:!!s.result};
+    for (const i of ids) if (s.ans && /^[A-D]$/.test(s.ans[i]) && same(i)) ans[i] = s.ans[i];
+    const at = ids.indexOf(here);
+    b.sessions[key] = {ids, ans, pos:Math.max(0, at >= 0 ? at : Math.min(ids.length-1, s.pos|0)), result:!!s.result};
   }
   return b;
 }
 const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } };
-function load(backup){
+function load(){
   try { localStorage.setItem(PREFS+"-t","1"); localStorage.removeItem(PREFS+"-t"); } catch(e){ canStore = false; }
-  const p = (canStore ? read(PREFS) : backup?.prefs) || {};
+  const p = (canStore ? read(PREFS) : null) || {};
   if (SIZES[p.size]) prefs.size = p.size;
   if (["auto","light","dark"].includes(p.theme)) prefs.theme = p.theme;
   if (DATA.sets.some(x => x.id === p.set)) prefs.set = p.set;
-  for (const set of DATA.sets){ useSet(set.id); states[set.id] = clean(canStore ? read(set.key) : backup?.states?.[set.id]); }
+  const want = DATA.sets.find(x => x.dir === new URLSearchParams(location.search).get("set"));   // quiz.html?set=ccao-f
+  if (want) prefs.set = want.id;
   useSet(prefs.set);
 }
 function save(){
+  S.fp = Object.fromEntries(D.questions.map(q => [q.id, q.fp]));
   try { localStorage.setItem(D.key, JSON.stringify(S)); localStorage.setItem(PREFS, JSON.stringify(prefs)); }
   catch(e){ canStore = false; $("nostore").hidden = false; }
 }
@@ -201,6 +263,7 @@ function go(pos){ const s = cur(); s.pos = pos; s.result = false; save(); render
 function toTop(){ const v = $("view"); if (v.getBoundingClientRect().top < 0) v.scrollIntoView({block:"start"}); }
 function showResult(){ cur().result = true; save(); render(); toTop(); }
 function restartMode(){
+  for (const k of Object.values(S.kept)) delete k.ans[keyOf(S.mode, S.range)];
   S.sessions[keyOf(S.mode, S.range)] = makeSession(S.mode);
   save(); render(); window.scrollTo(0,0);
 }
@@ -212,7 +275,22 @@ function ask(title, text, yes){
 /* ---------- 表示 ---------- */
 const esc = t => t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 const link = h => h.replace(/https:\/\/[A-Za-z0-9\-._~:\/?#@!$&=+%,;]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
-const inline = t => t.split(/(`[^`]+`)/).map((p,i) => i%2 ? `<code>${esc(p.slice(1,-1))}</code>` : link(esc(p)).replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")).join("");
+/* [題](行き先)：https と、questions.md からの相対パスだけをリンクにする。相対パスの .md は、公開サイトのページに直す */
+function target(href){
+  if (/^https:\/\//.test(href)) return href;
+  const base = new URL(D.dir + "/questions.md", ONLINE ? location.href : DATA.site + "exams/");
+  let u; try { u = new URL(href, base); } catch(e){ return ""; }
+  if (u.origin !== base.origin || href[0] === "#") return "";              // javascript: や、ほかのサイトへの相対表記は、リンクにしない
+  u.pathname = u.pathname.replace(/\.md$/, "");
+  return u.href;
+}
+const plainText = t => link(esc(t)).replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>");
+const inline = t => t.split(/(`[^`]+`|\[[^\]]+\]\([^()\s]+\))/).map((p,i) => {
+  if (!(i%2)) return plainText(p);
+  if (p[0] === "`") return `<code>${esc(p.slice(1,-1))}</code>`;
+  const [, name, href] = p.match(/^\[([^\]]+)\]\((.+)\)$/), to = target(href);
+  return to ? `<a href="${esc(to).replace(/"/g,"&quot;")}" target="_blank" rel="noopener">${esc(name)}</a>` : esc(name);
+}).join("");
 function md(src){
   const lines = src.split("\n"); let out = "", list = "", rows = [];
   const endList = () => { if (list) { out += `</${list}>`; list = ""; } };
@@ -244,9 +322,9 @@ function questionHTML(s){
   }).join("");
   const last = s.pos === s.ids.length-1;
   const fb = !a ? "" : `<div class="verdict ${a===q.answer?"ok":"ng"}" id="verdict" tabindex="-1" role="status">${a===q.answer?"○ 正解！":"× 不正解（正解は "+q.answer+"）"}</div>
-    <div class="explain"><h3>正解 ${q.answer}（${q.code} ${inline(q.theme)}）${q.v12?"★v1.2":""}</h3>${md(q.explain)}</div>
+    <div class="explain"><h3>正解 ${q.answer}（${q.code} ${inline(q.theme)}）${esc(q.tag)}</h3>${md(q.explain)}</div>
     <div class="actions"><button class="primary" data-act="${last?"result":"next"}">${last?"成績を見る":"次の問題へ →"}</button></div>`;
-  return `<article class="card"><div class="chips"><span class="no">Q${q.id}</span><span>${s.pos+1} / ${s.ids.length}問目</span><span>分野${q.domain}：${inline(D.domains[q.domain])}</span><span>${inline(q.scene)}</span>${q.v12?"<span>★v1.2</span>":""}</div>
+  return `<article class="card"><div class="chips"><span class="no">Q${q.id}</span><span>${s.pos+1} / ${s.ids.length}問目</span><span>分野${q.domain}：${inline(D.domains[q.domain])}</span><span>${inline(/^シナリオ/.test(q.scene) ? q.scene : "場面："+q.scene)}</span>${q.tag?`<span>${esc(q.tag)}</span>`:""}</div>
     <p class="q">${inline(q.text)}</p><div class="opts">${opts}</div>${fb}</article>`;
 }
 function resultHTML(s){
@@ -276,12 +354,22 @@ function resultHTML(s){
     ${S.mode==="review" && t.done===t.total && left ? `<button class="primary" data-act="again">残りの${left}問でもう一周</button>`:""}
     <button data-act="restart">この範囲を最初から</button></div></article>`;
 }
+function showIssues(exam, head){                 // 誤りは全員に、注意は書く人（手元のファイルか、手元のサーバー）にだけ出す
+  const list = [...exam.errors.map(e => ["誤り", e]), ...(D.local || DEV ? exam.warnings.map(e => ["注意", e]) : [])];
+  $("issuesBox").hidden = !list.length; $("issuesBox").open = list.some(([k]) => k === "誤り");
+  $("issuesHead").textContent = `${head}（${list.length}件）`;
+  $("issues").innerHTML = "<ul>" + list.map(([k,e]) => `<li>${k}：${e.line}行目${e.q?` Q${e.q}`:""}　${esc(e.msg)}</li>`).join("") + "</ul>";
+}
 function renderDocs(){
   $("title").textContent = D.title;
   $("about").innerHTML = `<p>${inline(D.meta)}</p>` + md(D.about);
   $("howto").innerHTML = md(D.review);
   $("refsBox").hidden = !D.refs;
   $("refs").innerHTML = md(D.refs);
+  document.title = D.title;
+  $("source").textContent = {live:"問題：questions.md の最新の内容", copy:"問題：このページに同梱の写し（最新とは限りません）", local:`問題：手元のファイル「${D.local}」`}[D.source];
+  $("closeMd").hidden = !D.local;
+  showIssues(D, D.source === "local" ? `「${D.local}」に直すところがあります` : D.source === "copy" && ONLINE ? "最新の questions.md を読めず、写しを表示しています" : "questions.md に直すところがあります");
   const groups = [...new Set(RANGES.map(r => r.group))];
   $("range").innerHTML = groups.map(g => { const o = RANGES.filter(r => r.group===g).map(r => `<option value="${r.id}">${inline(r.name)}</option>`).join(""); return g ? `<optgroup label="${g}">${o}</optgroup>` : o; }).join("");
 }
@@ -289,7 +377,7 @@ function render(){
   const s = cur(), t = stats(s), left = wrongIn().length, n = rangeOf().ids.length;
   MODES.review[1] = "未克服 " + left + "問";
   MODES.order[1] = n + "問";
-  $("sets").innerHTML = DATA.sets.map(x => `<button data-set="${x.id}" aria-pressed="${x.id===D.id}">${x.short}<small>予想問題 ${x.questions.length}問</small></button>`).join("");
+  $("sets").innerHTML = DATA.sets.map(x => setOf(x.id)).map(x => `<button data-set="${x.id}" aria-pressed="${x.id===D.id}">${x.short}<small>予想問題 ${x.questions.length}問</small></button>`).join("");
   $("modes").innerHTML = Object.entries(MODES).map(([m,[name,d]]) => `<button data-mode="${m}" aria-pressed="${m===S.mode}">${name}<small>${d}</small></button>`).join("");
   $("range").value = S.range;
   $("stat").textContent = `回答 ${t.done} / ${t.total}　正解 ${t.ok}`;
@@ -320,9 +408,12 @@ function setMode(m){ S.mode = m; if (m==="review") syncReview(); save(); render(
 function setRange(r){ S.range = r; if (S.mode==="review") syncReview(); save(); render(); }
 function setSet(id){ prefs.set = id; useSet(id); if (S.mode==="review") syncReview(); renderDocs(); save(); render(); }
 $("range").addEventListener("change", e => setRange(e.target.value));
+$("mdFile").addEventListener("change", async e => { const f = e.target.files[0]; if (f) await openMd(f); e.target.value = ""; });   // 空に戻すと、直した同じファイルをまた選べる
 document.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b || b.disabled) return;
   const d = b.dataset, s = cur();
+  if (b.id === "openMd") return $("mdFile").click();
+  if (b.id === "closeMd") { delete LOCAL[D.id]; return reload(D.id); }
   if (d.set) setSet(d.set);
   else if (d.mode) setMode(d.mode);
   else if (d.key) answer(d.key);
@@ -347,13 +438,14 @@ document.addEventListener("click", e => {
     for (let k=1;k<=n;k++){ const i = (from+k+n)%n; if (!s.ans[s.ids[i]]) { go(i); break; } }
   }
 });
-function start(hot){
-  load(hot);
+async function start(){
+  await loadSets();
+  load();
   if (S.mode === "review") syncReview();
   renderDocs();
   render();
 }
-start({});
+start();
 </script>
 </body>
 </html>

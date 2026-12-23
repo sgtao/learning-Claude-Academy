@@ -24,7 +24,7 @@ def broken_links(root):
             if in_code:
                 continue
             for m in LINK.finditer(line):
-                p = m.group(1).split("#")[0]
+                p = re.split(r"[?#]", m.group(1))[0]
                 if p and not (f.parent / p).resolve().exists():
                     bad.append((f, ln, m.group(1)))
     return bad

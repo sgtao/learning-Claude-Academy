@@ -44,6 +44,15 @@ class SiteTests(unittest.TestCase):
                 self.assertEqual((self.out / r["page_dir"] / "docs" / f.name).read_bytes(), f.read_bytes(), r["id"])
         self.assertGreaterEqual(n, 60)
 
+    def test_exam_page_and_raw_questions_are_copied(self):
+        """画面（quiz.html）は、開くたびに questions.md（生の Markdown）を読むので、両方がそのまま出ること。"""
+        files = [ROOT / "exams/quiz.html", *(ROOT / "exams").glob("*/quiz.html"), *(ROOT / "exams").glob("*/questions.md")]
+        self.assertGreaterEqual(len(files), 4)
+        for f in files:
+            self.assertEqual((self.out / f.relative_to(ROOT)).read_bytes(), f.read_bytes(), f)
+        html = (self.out / "exams/README.html").read_text(encoding="utf-8")
+        self.assertRegex(html, r'<a [^>]*href="[^"]*quiz\.html\?set=ccar-f"[^>]*target="_blank"')
+
     def test_working_dirs_and_slide_sources_are_not_published(self):
         for pat in (".work", "intermediate", "00_manifest.json"):
             self.assertEqual([p for p in self.out.rglob("*") if pat in p.name], [], pat)
@@ -108,6 +117,10 @@ class DevServerTests(unittest.TestCase):
             self.assertIn("text/html", ctype)
             self.assertIn("data-view", body)                      # スライド（mdss の HTML）の印。VitePress の外枠ではない
             self.assertNotIn("/@vite/client", body)
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/exams/ccao-f/questions.md", timeout=5) as r:
+                self.assertEqual(r.read(), (ROOT / "exams/ccao-f/questions.md").read_bytes())   # 模擬テストの画面が読む生の Markdown
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/exams/quiz.html?set=ccar-f", timeout=5) as r:
+                self.assertIn("function parseExam", r.read().decode("utf-8"))
             with urllib.request.urlopen(f"http://127.0.0.1:{port}/{self.PAGE}/README", timeout=5) as r:
                 self.assertEqual(r.status, 200)                   # ふつうのページは、これまでどおり VitePress が出す
         finally:

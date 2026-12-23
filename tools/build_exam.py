@@ -1,91 +1,60 @@
 #!/usr/bin/env python3
-"""模擬テストの正本 exams/<名前>/questions.md から、ブラウザで解く quiz.html を作る。
+"""模擬テストの画面 exams/quiz.html を作る。問題の中身は、開くたびに exams/<名前>/questions.md から読む。
 
-使い方:  python3 tools/build_exam.py           quiz.html を作り直す
+quiz.html に入れるもの：ひな形（exam_template.html）、パーサ（exam_parser.cjs）、設定（exams/sets.json）、
+questions.md の写し（ネットに出られないときと、ファイルを直接開いたときに使う）。
+
+使い方:  python3 tools/build_exam.py           作り直す
          python3 tools/build_exam.py --check   古ければ終了コード 1
 """
-import json, re, sys
+import json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 EXAMS = ROOT / "exams"
-TEMPLATE = Path(__file__).resolve().parent / "exam_template.html"
-# 問題集ごとの設定（Markdown に書かないもの）
-SETS = {"ccao-f": {"id": "ccao", "short": "CCAO-F", "key": "ccao-quiz-v1",
-                   "splits": [["p1", "1回目（Q1〜Q25）", 1, 25], ["p2", "2回目（Q26〜Q48）", 26, 48],
-                              ["p3", "3回目（Q49〜Q70）", 49, 70]]}}
+TOOLS = Path(__file__).resolve().parent
+# 前の版で公開した URL（exams/ccao-f/quiz.html）は、新しい画面へ送る
+MOVED = ["ccao-f"]
 
 
-def section(md, title):
-    """「## 題」の下の本文（次の「## 」か、区切りの「---」まで）。"""
-    m = re.search(rf"^## {re.escape(title)}\n(.*?)(?=^## |^---$|\Z)", md, re.M | re.S)
-    if not m:
-        raise ValueError(f"節がない: {title}")
-    return m.group(1).strip()
+def read(path):
+    return path.read_text(encoding="utf-8")
 
 
-def blocks(part, head):
-    """head に合う見出しごとに、(match, 本文) を返す。"""
-    for m in re.finditer(head, part, re.M):
-        body = re.split(r"^(?:#{1,3} |---$)", part[m.end():], maxsplit=1, flags=re.M)[0]
-        yield m, body.strip()
+def embed(value):
+    """<script> の中に置く JSON。問題文に </script> や <!-- があっても、画面が壊れないように、< を \\u003c にする。"""
+    return json.dumps(value, ensure_ascii=False).replace("<", "\\u003c")
 
 
-def parse(md):
-    if "\n# 問題編\n" not in md or "\n# 解答・解説編\n" not in md:
-        raise ValueError("問題編か解答・解説編がない")
-    front, rest = md.split("\n# 問題編\n", 1)
-    asked, answered = rest.split("\n# 解答・解説編\n", 1)
-    domains = {n: name for n, name in re.findall(r"^## 分野(\d)：(.+)$", asked, re.M)}
-    table = {int(i): (a, c, t.strip()) for i, a, c, t in
-             re.findall(r"\| (\d+) \| ([A-D]) \| (\d\.\d) ([^|]+?) (?=\|)", answered)}
-    explain = {}
-    for m, body in blocks(answered, r"^### Q(\d+) 正解 ([A-D])（.*$"):
-        explain[int(m[1])] = (m[2], body)
-    questions = []
-    for m, body in blocks(asked, r"^### Q(\d+)（(.+?)）.*$"):
-        i = int(m[1])
-        opts = re.findall(r"^- ([A-D])\. (.+)$", body, re.M)
-        text = body.split("\n- A. ")[0].strip()
-        if [k for k, _ in opts] != list("ABCD") or not text:
-            raise ValueError(f"Q{i}: 問題文か選択肢 A〜D がそろっていない")
-        if i not in table or i not in explain or table[i][0] != explain[i][0] or not explain[i][1]:
-            raise ValueError(f"Q{i}: 正解一覧と解説がそろっていない")
-        answer, code, theme = table[i]
-        questions.append({"id": i, "domain": int(code[0]), "scene": f"場面：{m[2]}", "v12": False, "text": text,
-                          "options": [o for _, o in opts], "answer": answer, "code": code, "theme": theme,
-                          "explain": explain[i][1]})
-    if not questions or len(questions) != len(table):
-        raise ValueError(f"問題の数が合わない: 問題 {len(questions)}、正解一覧 {len(table)}")
-    title = re.search(r"^# (.+)$", front, re.M)
-    meta = re.search(r"^作成日：.+$", front, re.M)
-    if not title or not meta:
-        raise ValueError("題か作成日の行がない")
-    # HTML は Markdown の相対リンクを扱わないので、題だけを残す（公式の URL は残る）
-    plain = lambda s: re.sub(r"\[([^\]]+)\]\((?!https?:)[^)]+\)", r"\1", s)
-    return {"title": title[1], "meta": meta[0], "about": section(front, "この問題集について"),
-            "review": section(answered, "復習の進め方"), "refs": plain(section(answered, "参照")),
-            "domains": domains, "questions": questions}
+def render():
+    conf = json.loads(read(EXAMS / "sets.json"))
+    for s in conf["sets"]:
+        s["md"] = read(EXAMS / s["dir"] / "questions.md")
+    html = read(TOOLS / "exam_template.html").replace("__TITLE__", "模擬テスト（非公式の予想問題）")
+    return html.replace("__PARSER__", read(TOOLS / "exam_parser.cjs").strip()).replace("__DATA__", embed(conf))
 
 
-def render(name, md):
-    data = {"sets": [{**SETS[name], **parse(md)}]}
-    js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    return TEMPLATE.read_text(encoding="utf-8").replace("__TITLE__", f"{SETS[name]['short']} 非公式の予想問題クイズ").replace("__DATA__", js)
+def redirect(name):
+    to = f"../quiz.html?set={name}"
+    return (f'<!DOCTYPE html>\n<html lang="ja"><head><meta charset="utf-8"><title>模擬テスト</title>'
+            f'<meta http-equiv="refresh" content="0; url={to}"></head>\n'
+            f'<body><p>場所が変わりました：<a href="{to}">模擬テストを開く</a></p></body></html>\n')
+
+
+def outputs():
+    return {EXAMS / "quiz.html": render(), **{EXAMS / n / "quiz.html": redirect(n) for n in MOVED}}
 
 
 def main():
     stale = 0
-    for name in SETS:
-        out = EXAMS / name / "quiz.html"
-        html = render(name, (EXAMS / name / "questions.md").read_text(encoding="utf-8"))
+    for path, html in outputs().items():
         if "--check" in sys.argv:
-            if not out.exists() or out.read_text(encoding="utf-8") != html:
-                print(f"古い: {out.relative_to(ROOT)}")
+            if not path.exists() or read(path) != html:
+                print(f"古い: {path.relative_to(ROOT)}")
                 stale += 1
         else:
-            out.write_text(html, encoding="utf-8")
-            print(f"作成: {out.relative_to(ROOT)}")
+            path.write_text(html, encoding="utf-8")
+            print(f"作成: {path.relative_to(ROOT)}")
     sys.exit(1 if stale else 0)
 
 

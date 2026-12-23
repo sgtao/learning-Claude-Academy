@@ -1,71 +1,215 @@
 #!/usr/bin/env python3
-"""模擬テスト（exams/）の検査。正本の questions.md の形と偏り、quiz.html が正本と一致することを確かめる。
+"""模擬テスト（exams/）の検査。正本の questions.md の書式と偏り、リンク、quiz.html が最新であること、画面の動作を確かめる。
 
-使い方:  python3 tools/test_exam.py
+使い方:  python3 tools/test_exam.py      （Node.js 20 以上が要る。npm ci は要らない）
+問題の数は決め打ちしない（questions.md を直しても、ここは直さなくてよい）。
 """
-import collections, re, unittest
+import collections, json, re, subprocess, unittest
 
 import build_exam as b
 
-MD = (b.EXAMS / "ccao-f" / "questions.md").read_text(encoding="utf-8")
+PARSER = b.TOOLS / "exam_parser.cjs"
+CONF = json.loads(b.read(b.EXAMS / "sets.json"))
+NAMES = [s["dir"] for s in CONF["sets"]]
+
+
+def node(*args, text=None):
+    return subprocess.run(["node", *map(str, args)], input=text, capture_output=True, text=True, encoding="utf-8")
+
+
+def parse(md):
+    r = node("-e", "const p=require(process.argv[1]);process.stdout.write(JSON.stringify(p.parseExam(require('fs').readFileSync(0,'utf-8'))))", PARSER, text=md)
+    if r.returncode:
+        raise AssertionError(r.stderr)
+    return json.loads(r.stdout)
+
+
+MD = {n: b.read(b.EXAMS / n / "questions.md") for n in NAMES}
+EXAM = {n: parse(MD[n]) for n in NAMES}
+
+
+def pattern(answers):
+    """正解の並びに、同じ答えの 4 連続か、短い周期の繰り返し（例：ACBDACBDAC）があれば、その始まりを返す。"""
+    for gap in range(1, 7):
+        run = 0
+        for i in range(gap, len(answers)):
+            run = run + 1 if answers[i] == answers[i - gap] else 0
+            if run >= (3 if gap == 1 else 6):
+                return "Q%d から、%d 問ごとの繰り返し" % (i - run - gap + 2, gap)
+    return None
 
 
 class ExamTests(unittest.TestCase):
-    @classmethod
-    def setUpClass(cls):
-        cls.data = b.parse(MD)
-        cls.qs = cls.data["questions"]
+    def each(self):
+        for n in NAMES:
+            with self.subTest(n):
+                yield n, EXAM[n], EXAM[n]["questions"]
 
-    def test_count_and_domains(self):
-        self.assertEqual([q["id"] for q in self.qs], list(range(1, 71)))
-        n = collections.Counter(q["domain"] for q in self.qs)
-        self.assertEqual([n[i] for i in range(1, 7)], [11, 14, 10, 13, 10, 12])
+    def test_no_errors_and_no_warnings(self):
+        # 選択肢の数、正解一覧との一致、誤答の解説、題と配分の表の問題数は、パーサが見る
+        for _, e, _ in self.each():
+            self.assertEqual((e["errors"], e["warnings"]), ([], []))
+
+    def test_every_domain_has_questions(self):
+        for _, e, qs in self.each():
+            self.assertEqual({str(q["domain"]) for q in qs}, set(e["domains"]))
 
     def test_answers_are_not_guessable(self):
-        a = collections.Counter(q["answer"] for q in self.qs)
-        for k in "ABCD":
-            self.assertTrue(10 <= a[k] <= 25, a)
-        longest = sum(len(q["options"]["ABCD".index(q["answer"])]) == max(map(len, q["options"])) for q in self.qs)
-        self.assertLessEqual(longest, 35, "正解がいちばん長い問題が半分を超える")
+        for _, _, qs in self.each():
+            size = len(qs)
+            count = collections.Counter(q["answer"] for q in qs)
+            for k in "ABCD":
+                self.assertTrue(0.14 * size <= count[k] <= 0.36 * size, count)
+            longest = top2 = 0
+            for q in qs:
+                own = len(q["options"]["ABCD".index(q["answer"])])
+                longer = sum(len(o) > own for o in q["options"])
+                longest += longer == 0
+                top2 += longer < 2
+            self.assertLessEqual(longest, size * 0.5, "正解がいちばん長い問題が半分を超える")
+            self.assertLessEqual(top2, size * 0.6, "長い選択肢を選べば当たる問題が 6 割を超える")
+            self.assertGreaterEqual(top2, size * 0.3, "短い選択肢を選べば当たる側に偏っている")
 
-    def test_answer_length_is_not_a_clue(self):
-        # 正解より長い選択肢が 1 つ以下（長さが上位 2 位以内）の問題は、偏りがなければ約半分
-        top2 = sum(sum(len(o) > len(q["options"]["ABCD".index(q["answer"])]) for o in q["options"]) < 2 for q in self.qs)
-        self.assertLessEqual(top2, 42, "長い選択肢を選べば当たる問題が 6 割を超える")
-        self.assertGreaterEqual(top2, 21, "短い選択肢を選べば当たる側に偏っている")
+    def test_answers_have_no_pattern(self):
+        for _, _, qs in self.each():
+            self.assertIsNone(pattern([q["answer"] for q in qs]))
 
     def test_says_unofficial(self):
-        self.assertIn("非公式", self.data["title"])
+        for _, e, _ in self.each():
+            self.assertIn("非公式", e["title"])
+            self.assertIn("人による確認はしていません", e["about"])
 
-    def test_every_wrong_option_is_explained(self):
-        for q in self.qs:
-            named = set(re.findall(r"^- ([A-D])：", q["explain"], re.M))
-            self.assertEqual(named, set("ABCD") - {q["answer"]}, q["id"])
+    def test_every_explanation_has_grounds(self):
+        for _, _, qs in self.each():
+            self.assertEqual([q["id"] for q in qs if not re.search(r"^根拠：.+$", q["explain"], re.M)], [])
+
+    def test_links_point_to_readme_in_this_repository(self):
+        for n, _, qs in self.each():
+            found = [(q["id"], h) for q in qs for h in re.findall(r"\]\((?!https:)([^)]+)\)", q["explain"])]
+            self.assertGreaterEqual(len({i for i, _ in found}), len(qs) * 0.6, "解説へのリンクがある問題が 6 割に満たない")
+            for i, href in found:
+                path = (b.EXAMS / n / href).resolve()
+                self.assertTrue(href.endswith("/README.md") and path.is_file() and b.ROOT in path.parents, (i, href))
+
+    def test_counts_in_readme(self):
+        top = b.read(b.EXAMS / "README.md")
+        for n, _, qs in self.each():
+            self.assertIn(f"予想問題 {len(qs)}問", b.read(b.EXAMS / n / "README.md"))
+            self.assertRegex(top, rf"\| {len(qs)} \| \[ブラウザで解く\]\(\./quiz\.html\?set={n}\)")
 
     def test_no_private_paths(self):
-        for word in ("knowledge", "01_source", "00_references", "/Users/", "作業台"):
-            self.assertNotIn(word, MD)
+        for n, _, _ in self.each():
+            for word in ("knowledge フォルダ", "01_source", "00_references", "/Users/", "作業台", "ナレッジ外"):
+                self.assertNotIn(word, MD[n])
 
     def test_html_is_up_to_date(self):
-        self.assertEqual((b.EXAMS / "ccao-f" / "quiz.html").read_text(encoding="utf-8"), b.render("ccao-f", MD))
+        for path, html in b.outputs().items():
+            self.assertEqual(b.read(path), html, path)
+
+    def test_page_behaviour(self):
+        r = node(b.TOOLS / "test_exam_page.cjs")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
 
 class BrokenInputTests(unittest.TestCase):
-    """わざと壊した入力で、不合格になること。"""
+    """わざと壊した入力で、誤りか注意が出ること。"""
 
-    def check(self, old, new):
-        self.assertIn(old, MD)
-        with self.assertRaises(ValueError):
-            b.parse(MD.replace(old, new, 1))
+    def check(self, old, new, kind, word, dropped=None):
+        md = MD["ccao-f"]
+        self.assertIn(old, md)
+        e = parse(md.replace(old, new, 1))
+        self.assertTrue(any(word in x["msg"] for x in e[kind]), e[kind])
+        if dropped:
+            self.assertNotIn(dropped, [q["id"] for q in e["questions"]])
+            self.assertEqual(len(e["questions"]), len(EXAM["ccao-f"]["questions"]) - 1, "ほかの問題は残る")
 
     def test_missing_option(self):
-        self.check("\n- D. ", "\n- E. ")
+        self.check("\n- D. ", "\n- E. ", "errors", "選択肢", 1)
 
-    def test_answer_mismatch_between_table_and_explanation(self):
-        self.check("### Q1 正解 A（", "### Q1 正解 B（")
+    def test_answer_mismatch(self):
+        self.check("### Q1 正解 A（", "### Q1 正解 B（", "errors", "正解一覧", 1)
 
     def test_missing_explanation(self):
-        self.check("### Q2 正解", "#### Q2 正解")
+        self.check("### Q2 正解", "#### Q2 正解", "errors", "解説", 2)
+
+    def test_duplicate_number(self):
+        self.check("### Q2（", "### Q1（", "errors", "同じ番号")
+
+    def test_bad_heading(self):
+        self.check("### Q3（", "### Q3 ", "errors", "見出し", 3)
+
+    def test_count_in_title_and_table(self):
+        self.check("予想問題 70問", "予想問題 71問", "warnings", "題は 71問")
+        self.check("| 11問 |", "| 12問 |", "warnings", "配分の表")
+        self.check("| 70問 |", "| 71問 |", "warnings", "合計")
+        self.check("| Q1〜Q", "| Q2〜Q", "warnings", "Q2〜")
+
+    def test_unexplained_option(self):
+        self.check("\n- B：", "\n- ", "warnings", "誤答の解説")
+
+    def test_pattern_is_found(self):
+        self.assertIsNotNone(pattern("DB" + "ACBD" * 3))
+        self.assertIsNotNone(pattern("ABCCCCD"))
+        self.assertIsNone(pattern("ACBDBCCBABDABCADBA"))
+
+    def test_empty_or_same_option(self):
+        md = MD["ccao-f"]
+        first = re.search(r"\n- C\. (.*)", md)
+        self.check(first[0], "\n- C. ", "errors", "選択肢 C が空", 1)
+        self.check(first[0], "\n- C.", "errors", "選択肢 C が空", 1)
+        self.check(re.search(r"\n- D\. .*", md)[0], first[0].replace("- C.", "- D."), "warnings", "同じ文")
+
+    def test_no_stem(self):
+        head = re.search(r"### Q1（.*\n", MD["ccao-f"])[0]
+        body = re.search(re.escape(head) + r"([\s\S]*?)\n- A\.", MD["ccao-f"])[1]
+        self.check(body, "", "errors", "問題文", 1)
+
+    def test_duplicate_explanation(self):
+        self.check("### Q2 正解", "### Q1 正解", "errors", "同じ番号の解説", 2)
+
+    def test_markdown_that_is_not_supported(self):
+        # 原因の行を指すこと。ほかの問題は巻きこまない
+        n = len(EXAM["ccao-f"]["questions"])
+        for text, word in [("```\ncode\n```", "コードの枠"), ("## 状況", "分野1"), ("# 状況", "「# 」"), ("---\n続きの文", "「---」の後")]:
+            for at in ("\n- A. ", "\n根拠："):
+                if text == "## 状況" and at != "\n- A. ":
+                    continue
+                md = MD["ccao-f"].replace(at, f"\n{text}\n{at}", 1)
+                e = parse(md)
+                hit = [x for x in e["errors"] if word in x["msg"]]
+                self.assertTrue(hit, (text, at, e["errors"][:3]))
+                self.assertIn(text.split("\n")[-1 if "続き" in text else 0], md.split("\n")[hit[0]["line"] - 1])
+                self.assertGreaterEqual(len(e["questions"]), n - 1)
+
+    def test_answer_table_is_required(self):
+        self.check("## 正解一覧", "## 正解の一覧", "errors", "正解一覧")
+
+    def test_wrong_heading_level_does_not_mix(self):
+        e = parse(MD["ccao-f"].replace("### Q2 正解", "#### Q2 正解", 1))
+        self.assertEqual(e["questions"][0]["explain"], EXAM["ccao-f"]["questions"][0]["explain"])
+
+    def test_same_result_for_windows_files(self):
+        md = MD["ccao-f"]
+        for other in ("\ufeff" + md[md.index("# CCAO-F"):], md.replace("\n", "\r\n"), md.replace("- A. ", "- A．")):
+            e = parse(other)
+            self.assertEqual((e["title"], e["errors"], e["questions"]), (EXAM["ccao-f"]["title"], [], EXAM["ccao-f"]["questions"]))
+
+    def test_table_command_uses_the_headings(self):
+        # 正解を変えた直後（表は古い）でも、その問題が表から抜けない
+        old = EXAM["ccao-f"]["questions"][1]["answer"]
+        new = "A" if old != "A" else "B"
+        js = "const p=require(process.argv[1]);console.log(p.answerTable(p.parseExam(require('fs').readFileSync(0,'utf-8'))))"
+        r = node("-e", js, PARSER, text=MD["ccao-f"].replace(f"### Q2 正解 {old}", f"### Q2 正解 {new}", 1))
+        self.assertIn(f"| 2 | {new} |", r.stdout)
+
+    def test_embedded_text_cannot_break_the_page(self):
+        text = "`<!--` と `<script>` と </script>"
+        self.assertNotIn("<", b.embed({"md": text}))
+        self.assertEqual(json.loads(b.embed({"md": text}))["md"], text)
+        self.assertNotIn("<", re.search(r"^const DATA = (.*?);   //", b.render(), re.M)[1])
+
+    def test_empty_file_does_not_crash(self):
+        self.assertTrue(parse("")["errors"])
 
 
 if __name__ == "__main__":

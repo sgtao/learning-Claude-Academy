@@ -12,6 +12,7 @@
 - 出題範囲は公式ガイドをもとにし、解説の裏付けには、このリポジトリの Claude Academy 学習メモと公式ヘルプを使っています。
 - 問題と解説は AI（Claude）が作成しました。内容は AI による審査を経ていますが、人による確認はしていません。公式の情報と違う場合は、公式を優先してください。
 - 各解説の「根拠」に、関係する資料を示しました。「公式試験ガイド」は、出題範囲との対応を示すもので、解説の説明そのものがガイドに書かれているとは限りません。【一般知識】は、一般的な業務知識による説明を含むという印です。
+- 「関連」は、解説の根拠ではなく、あわせて読むとよい、このリポジトリの解説です。
 - 本番は、問題ごとに選ぶ数が示されます。この問題集は、すべて1つ選ぶ形にそろえました。
 - 分野とスキルの日本語名は、英語の公式名を訳したものです。
 
@@ -740,7 +741,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - C：自社の規程と違う内容が、もっともらしく書き込まれる。
 - D：資料は渡せているが、読む人と読む場面に合わない長文になる。
 
-根拠：Claude 101「最初の会話」、Claude 101「より良い結果を得る」
+根拠：[Claude 101「最初の会話」](../../steps/s1_basics/01_academy-courses-claude-101/02_your-first-conversation-with-claude/README.md)、[Claude 101「より良い結果を得る」](../../steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/README.md)
 
 ### Q2 正解 C（1.1 プロンプトの組み立て）
 
@@ -750,7 +751,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - B：Claude がもともと得意な部分で、足しても結果はほぼ変わらない。
 - D：量は増えるが、更新の判断に関わる情報ではない。
 
-根拠：Claude 101「最初の会話」、Claude 101「より良い結果を得る」
+根拠：[Claude 101「最初の会話」](../../steps/s1_basics/01_academy-courses-claude-101/02_your-first-conversation-with-claude/README.md)、[Claude 101「より良い結果を得る」](../../steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/README.md)
 
 ### Q3 正解 A（1.1 プロンプトの組み立て）
 
@@ -760,7 +761,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - C：手がかりが減り、ばらつきはかえって大きくなる。
 - D：原因は能力ではなく、体裁の情報が足りないこと。
 
-根拠：Claude 101「より良い結果を得る」、AI Fluency「フレームワークと基礎」
+根拠：[Claude 101「より良い結果を得る」](../../steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/README.md)、[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
 
 ### Q4 正解 C（1.1 プロンプトの組み立て）
 
@@ -770,7 +771,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - B：防げる誤りを放置し、消し忘れの危険も残る。
 - D：位置の問題が変わらないうえ、読む量だけが増える。
 
-根拠：AI Fluency「AI の能力と限界」
+根拠：[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)
 
 ### Q5 正解 A（1.2 タスクの分解と順序）
 
@@ -780,7 +781,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - C：考える量は増えるが、前提を人が確認する場がないままになる。
 - D：一度に扱う範囲が同じなので、浅さも食い違いも残りやすい。
 
-根拠：AI Fluency「AI の能力と限界」、AI Fluency「フレームワークと基礎」
+根拠：[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)、[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
 
 ### Q6 正解 D（1.2 タスクの分解と順序）
 
@@ -790,7 +791,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - B：誤りに気づくのが遅く、今回と同じやり直しが起きる。
 - C：途中の誤りがますます見えなくなる。
 
-根拠：AI Fluency「AI の能力と限界」
+根拠：[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)
 
 ### Q7 正解 C（1.2 タスクの分解と順序）
 
@@ -800,7 +801,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - B：抜き出しでは、書式がばらつき、根拠も確かめられない。
 - D：それぞれの目的（幅を出す、正確に抜き出す）と逆になる。
 
-根拠：AI Fluency「フレームワークと基礎」、【一般知識】一般的な業務知識
+根拠：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)、【一般知識】一般的な業務知識
 
 ### Q8 正解 B（1.3 プロンプトの診断と改善）
 
@@ -810,7 +811,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - C：足りない情報は同じなので、どれも一般論になる。
 - D：原因は背景情報の不足で、モデルを替えても補えない。
 
-根拠：Claude 101「より良い結果を得る」
+根拠：[Claude 101「より良い結果を得る」](../../steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/README.md)
 
 ### Q9 正解 B（1.3 プロンプトの診断と改善）
 
@@ -820,7 +821,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - C：運まかせで、必要な項目が残る保証がない。
 - D：短時間で判断してもらうという目的を果たせない。
 
-根拠：AI Fluency「AI の能力と限界」
+根拠：[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)
 
 ### Q10 正解 A（1.3 プロンプトの診断と改善）
 
@@ -830,7 +831,7 @@ Claude が作った顧客向け文書は、人の承認を経て送る決まり�
 - C：会話がさらに長くなり、大事な点が埋もれやすくなる。
 - D：混ざりはなくなるが、固めた決定事項まで失う。
 
-根拠：Claude 101「最初の会話」、AI Fluency「AI の能力と限界」
+根拠：[Claude 101「最初の会話」](../../steps/s1_basics/01_academy-courses-claude-101/02_your-first-conversation-with-claude/README.md)、[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)
 
 ### Q11 正解 D（1.3 プロンプトの診断と改善）
 
@@ -840,7 +841,7 @@ AI は、相手の見方に合わせすぎることがあります。自分の�
 - B：点数に確かな根拠はなく、どこが弱いかも分からない。
 - C：ほめ言葉が長くなるだけで、弱点は出てきにくい。
 
-根拠：AI Fluency「AI の能力と限界」、【一般知識】一般的な業務知識
+根拠：[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)、【一般知識】一般的な業務知識
 
 ## 分野2の解説：出力の評価と品質管理
 
@@ -852,7 +853,7 @@ AI は、相手の見方に合わせすぎることがあります。自分の�
 - B：正確さは満たすが、求めた項目がそろっていない。
 - C：必要な情報を減らして、要件を満たさないまま配ることになる。
 
-根拠：公式試験ガイド、AI Fluency「フレームワークと基礎」
+根拠：公式試験ガイド、[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
 
 ### Q13 正解 B（2.1 出力の評価と目的への適合）
 
@@ -864,6 +865,8 @@ Claude に渡していない事実は、頼み直しても直りません。事�
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
 
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
+
 ### Q14 正解 B（2.1 出力の評価と目的への適合）
 
 正確であることと、目的に合うことは別です。誰が何を決めるための資料かで、必要な情報を選び直します。
@@ -872,7 +875,7 @@ Claude に渡していない事実は、頼み直しても直りません。事�
 - C：さらに長くなり、判断に必要な点は埋もれたままになる。
 - D：枚数だけは合うが、短時間では読めない。
 
-根拠：公式試験ガイド、AI Fluency「フレームワークと基礎」
+根拠：公式試験ガイド、[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
 
 ### Q15 正解 D（2.1 出力の評価と目的への適合）
 
@@ -882,7 +885,7 @@ Claude に渡していない事実は、頼み直しても直りません。事�
 - B：文章の流暢さと、内容の正しさは別のもの。
 - C：自己申告の自信は、正確さの目安にならない。
 
-根拠：公式試験ガイド、Claude 101「より良い結果を得る」
+根拠：公式試験ガイド、[Claude 101「より良い結果を得る」](../../steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/README.md)
 
 ### Q16 正解 A（2.2 ハルシネーションの発見と検証）
 
@@ -892,7 +895,7 @@ Claude に渡していない事実は、頼み直しても直りません。事�
 - C：実在する文献に、架空のものが混じるのはよくある形。
 - D：同じ相手の答えは、独立した確認にならない。
 
-根拠：公式試験ガイド、AI Fluency「AI の能力と限界」
+根拠：公式試験ガイド、[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)
 
 ### Q17 正解 A（2.2 ハルシネーションの発見と検証）
 
@@ -904,6 +907,8 @@ Claude に渡していない事実は、頼み直しても直りません。事�
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
 
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
+
 ### Q18 正解 D（2.2 ハルシネーションの発見と検証）
 
 もっともらしい作り話は、名前・日付・統計・引用・URL などの具体的な情報に集中します。細かく具体的な主張ほど、確認が必要です。
@@ -912,7 +917,7 @@ Claude に渡していない事実は、頼み直しても直りません。事�
 - B：広く知られた一般論で、誤りが混じる危険は比較的小さい。
 - C：手元の資料と見比べれば済み、作り話も起きにくい。
 
-根拠：AI Fluency「AI の能力と限界」
+根拠：[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)
 
 ### Q19 正解 D（2.2 ハルシネーションの発見と検証）
 
@@ -922,7 +927,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：中身と合わない注記で、偏りは直らない。
 - C：名前を隠しても、役割の描き方の偏りは残る。
 
-根拠：AI Fluency「AI の能力と限界」、【一般知識】一般的な業務知識
+根拠：[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)、【一般知識】一般的な業務知識
 
 ### Q20 正解 C（2.3 確認の深さと引き継ぎ）
 
@@ -934,6 +939,8 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
 
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
+
 ### Q21 正解 B（2.3 確認の深さと引き継ぎ）
 
 自分に正しさを判断する知識がなく、誤りの影響も大きいときは、専門家へ引き継ぎます。引き継ぎは失敗ではなく、確認の手段の1つです。
@@ -943,6 +950,8 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - D：注記しても、誤った手続きが行われる危険は減らない。
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
+
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
 
 ### Q22 正解 B（2.3 確認の深さと引き継ぎ）
 
@@ -954,6 +963,8 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
 
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
+
 ### Q23 正解 D（2.4 出力の調整と形式の選択）
 
 正確さが必要な計算は、コードの実行に任せます。そのうえで、件数や総額などの分かりやすい数字を元の表と照合します。
@@ -962,7 +973,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：文章として答えを作るため、多量の計算では誤りが出やすい。
 - C：推計では、1円単位の正しさを満たせない。
 
-根拠：公式試験ガイド、AI Fluency「AI の能力と限界」
+根拠：公式試験ガイド、[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)
 
 ### Q24 正解 B（2.4 出力の調整と形式の選択）
 
@@ -982,7 +993,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：言葉は易しくなるが、顧客が知りたいことの順になっていない。
 - D：自分が影響を受けたかどうかを、顧客が判断できない。
 
-根拠：公式試験ガイド、AI Fluency「フレームワークと基礎」
+根拠：公式試験ガイド、[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
 
 ## 分野3の解説：機能・モデル・コンテキストの選択
 
@@ -994,7 +1005,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：会話が長くなるほど、初めの情報が埋もれやすくなる。
 - D：貼り付ける手間がなくならない。
 
-根拠：Claude 101「プロジェクト入門」
+根拠：[Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)
 
 ### Q27 正解 A（3.1 機能の選択）
 
@@ -1004,7 +1015,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：メモリは資料の置き場ではなく、出典も示せない。
 - D：社内の情報も、最新の公開情報も入らない。
 
-根拠：Claude 101「リサーチ」、Claude 101「ツールの接続」
+根拠：[Claude 101「リサーチ」](../../steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/README.md)、[Claude 101「ツールの接続」](../../steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/README.md)
 
 ### Q28 正解 B（3.1 機能の選択）
 
@@ -1014,7 +1025,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：そのプロジェクトの中でしか使われない。
 - D：検査報告と関係のない会話にも、常に読み込まれる。
 
-根拠：Claude 101「Skill」、Academy「Cowork のカスタマイズ」
+根拠：[Claude 101「Skill」](../../steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/README.md)、[Academy「Cowork のカスタマイズ」](../../steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/README.md)
 
 ### Q29 正解 A（3.1 機能の選択）
 
@@ -1024,7 +1035,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：準備の手間に見合わず、最新の移転情報も得られない。
 - D：数分以上かかり、1つの事実の確認には大がかりすぎる。
 
-根拠：Claude 101「リサーチ」
+根拠：[Claude 101「リサーチ」](../../steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/README.md)
 
 ### Q30 正解 C（3.2 モデルとエフォートの選択）
 
@@ -1066,7 +1077,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：何が残るかは確実でなく、正式な決定の記録には向かない。
 - D：書き漏れや書き間違いで、チャットごとに前提がずれる。
 
-根拠：Claude 101「プロジェクト入門」、公式試験ガイド
+根拠：[Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)、公式試験ガイド
 
 ### Q34 正解 A（3.3 コンテキストとメモリの管理）
 
@@ -1100,6 +1111,8 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
 
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
+
 ### Q37 正解 A（4.1 成果物を仕上げる流れ）
 
 調査、分析、まとめの各段階で合う機能を選び、根拠を確かめてから計画に進みます。
@@ -1108,7 +1121,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：途中の誤りが計画に混ざっても、気づきにくい。
 - D：自社の実態と違う計画になる。
 
-根拠：公式試験ガイド、Claude 101「リサーチ」
+根拠：公式試験ガイド、[Claude 101「リサーチ」](../../steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/README.md)
 
 ### Q38 正解 D（4.1 成果物を仕上げる流れ）
 
@@ -1128,7 +1141,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：下書きなど、安全に任せられる作業の効果まで捨てている。
 - D：責任の重い判断を任せ、軽い作業を人に残している。
 
-根拠：公式試験ガイド、Anthropic 利用ポリシー、AI Fluency「フレームワークと基礎」
+根拠：公式試験ガイド、Anthropic 利用ポリシー、[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
 
 ### Q40 正解 C（4.2 任せ方と業務の再設計）
 
@@ -1138,7 +1151,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：誤りは減っても残り、送った後では取り消せない。
 - D：顧客に届いた後の発見になり、損害を防げない。
 
-根拠：公式試験ガイド、AI Fluency「フレームワークと基礎」、Anthropic 利用ポリシー
+根拠：公式試験ガイド、[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)、Anthropic 利用ポリシー
 
 ### Q41 正解 A（4.2 任せ方と業務の再設計）
 
@@ -1150,6 +1163,8 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
 
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
+
 ### Q42 正解 D（4.2 任せ方と業務の再設計）
 
 共感や信頼関係が中心の場面は、人が担います。Claude は、その前の情報整理で役に立ちます。
@@ -1158,7 +1173,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：相手の様子に応じて話すことができなくなる。
 - C：本人の事情に合わない文章が、上司の確認なしに届く。
 
-根拠：公式試験ガイド、AI Fluency「フレームワークと基礎」
+根拠：公式試験ガイド、[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
 
 ### Q43 正解 D（4.3 くり返せるワークフロー）
 
@@ -1168,7 +1183,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：その人が休むと止まり、仕組みとして続かない。
 - C：直し方が人によって違い、再びばらばらになる。
 
-根拠：Claude 101「Skill」、Claude 101「プロジェクト入門」、公式試験ガイド
+根拠：[Claude 101「Skill」](../../steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/README.md)、[Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)、公式試験ガイド
 
 ### Q44 正解 C（4.3 くり返せるワークフロー）
 
@@ -1188,7 +1203,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：同じ誤りを3回くり返しているだけかもしれない。
 - C：正解がないので、誤りがあっても気づけない。
 
-根拠：Claude 101「より良い結果を得る」
+根拠：[Claude 101「より良い結果を得る」](../../steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/README.md)
 
 ### Q46 正解 D（4.4 能力の伝え方）
 
@@ -1198,7 +1213,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：残る1割の誤りが、そのまま外に出ることになる。
 - C：確認と組み合わせれば得られる効果を、見落としている。
 
-根拠：公式試験ガイド、AI Fluency「フレームワークと基礎」、【一般知識】一般的な業務知識
+根拠：公式試験ガイド、[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)、【一般知識】一般的な業務知識
 
 ### Q47 正解 B（4.4 能力の伝え方）
 
@@ -1208,7 +1223,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：補う手段があることを伝えておらず、能力を小さく見せている。
 - D：検索しても、読み違いや質の低い情報源はありうる。
 
-根拠：AI Fluency「AI の能力と限界」
+根拠：[AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)
 
 ### Q48 正解 B（4.4 能力の伝え方）
 
@@ -1230,7 +1245,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：書き方の決まりは参照資料ではなく、仕様書は指示に書く量ではない。
 - D：見積もり手順が、他のプロジェクトで使えない。
 
-根拠：Claude 101「Skill」、Academy「Cowork のカスタマイズ」、公式試験ガイド
+根拠：[Claude 101「Skill」](../../steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/README.md)、[Academy「Cowork のカスタマイズ」](../../steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/README.md)、公式試験ガイド
 
 ### Q50 正解 B（5.1 プロジェクトの設定）
 
@@ -1242,6 +1257,8 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 
 根拠：公式ヘルプ「メモリ」、公式試験ガイド
 
+関連：[Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)
+
 ### Q51 正解 C（5.1 プロジェクトの設定）
 
 「閲覧可能」の人も、資料を参照してチャットはできますが、変更はできません。必要な人にだけ、必要な権限を渡します。
@@ -1250,7 +1267,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：誤って変えられる可能性がそのまま残る。
 - D：規程が変わるたびに、30か所の更新が必要になる。
 
-根拠：Claude 101「プロジェクト入門」
+根拠：[Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)
 
 ### Q52 正解 B（5.2 コネクタとナレッジの管理）
 
@@ -1260,7 +1277,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：書き出したファイルは自動では更新されず、案件一覧がすぐに古くなる。
 - D：手間がかかり、貼る範囲を間違える危険もある。
 
-根拠：Claude 101「ツールの接続」、公式ヘルプ「Google Workspace コネクタ」、公式試験ガイド
+根拠：[Claude 101「ツールの接続」](../../steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/README.md)、公式ヘルプ「Google Workspace コネクタ」、公式試験ガイド
 
 ### Q53 正解 C（5.2 コネクタとナレッジの管理）
 
@@ -1270,7 +1287,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：名前から内容も版も分からなくなる。
 - D：関係の薄い情報が増え、さらに探しにくくなる。
 
-根拠：Claude 101「プロジェクト入門」、公式試験ガイド
+根拠：[Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)、公式試験ガイド
 
 ### Q54 正解 D（5.3 常設の指示の設計）
 
@@ -1280,7 +1297,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：毎回同じことを書く手間がかかり、書き漏れも起きる。
 - C：書き換え忘れると、前回の製品や日付が残る。
 
-根拠：Claude 101「プロジェクト入門」、Academy「Cowork のカスタマイズ」、公式試験ガイド
+根拠：[Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)、[Academy「Cowork のカスタマイズ」](../../steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/README.md)、公式試験ガイド
 
 ### Q55 正解 B（5.3 常設の指示の設計）
 
@@ -1292,6 +1309,8 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
 
+関連：[Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)
+
 ### Q56 正解 C（5.4 設定の保守と劣化）
 
 質が変わったときは、同じ時期に何が変わったかを層ごとに確かめます。崩れ始めた時期と一致するのは Skill の更新です。
@@ -1300,7 +1319,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：変わっていない層で、列の並びとの関係も薄い。
 - D：原因を確かめないまま、別の層で打ち消そうとしている。
 
-根拠：公式試験ガイド、Claude 101「Skill」
+根拠：公式試験ガイド、[Claude 101「Skill」](../../steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/README.md)
 
 ### Q57 正解 C（5.4 設定の保守と劣化）
 
@@ -1310,7 +1329,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：全員が同じものを使っており、1人だけ違う理由にならない。
 - D：古ければ、他の9人の回答にも影響が出るはず。
 
-根拠：公式ヘルプ「メモリ」、Academy「Cowork のカスタマイズ」、公式試験ガイド
+根拠：公式ヘルプ「メモリ」、[Academy「Cowork のカスタマイズ」](../../steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/README.md)、公式試験ガイド
 
 ### Q58 正解 A（5.4 設定の保守と劣化）
 
@@ -1320,7 +1339,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - C：誰かが誤った案内を受けた後の対応になる。
 - D：手間が大きいうえ、改定の時期とも合わない。
 
-根拠：Claude 101「プロジェクト入門」、公式試験ガイド
+根拠：[Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)、公式試験ガイド
 
 ## 分野6の解説：責任ある利用・データ保護・ガバナンス
 
@@ -1334,6 +1353,8 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 
 根拠：Anthropic 利用ポリシー
 
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
+
 ### Q60 正解 C（6.1 用途の適切さの判断）
 
 Skill には、実行されるコードが含まれることがあります。信頼できる提供元かを確かめ、中身を見て、組織の手続きを踏みます。
@@ -1342,7 +1363,7 @@ Skill には、実行されるコードが含まれることがあります。�
 - B：危険は共有とは関係なく、使った時点で生じる。
 - D：問題に気づいた時点で、機密が外に出ているかもしれない。
 
-根拠：Claude 101「Skill」、公式試験ガイド
+根拠：[Claude 101「Skill」](../../steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/README.md)、公式試験ガイド
 
 ### Q61 正解 C（6.1 用途の適切さの判断）
 
@@ -1354,6 +1375,8 @@ Skill には、実行されるコードが含まれることがあります。�
 
 根拠：Anthropic 利用ポリシー、【一般知識】一般的な業務知識
 
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
+
 ### Q62 正解 B（6.1 用途の適切さの判断）
 
 1つの提案でも、用途ごとに分けて判断します。個人の症状の解釈は医療の高リスク領域に当たり、適任者の関与なしに任せられません。
@@ -1364,6 +1387,8 @@ Skill には、実行されるコードが含まれることがあります。�
 
 根拠：Anthropic 利用ポリシー、公式試験ガイド
 
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
+
 ### Q63 正解 A（6.2 データ保護の実践）
 
 目的から逆算すると、傾向の分析に氏名や電話番号は要りません。必要な項目だけを、渡す前に選びます。
@@ -1372,7 +1397,7 @@ Skill には、実行されるコードが含まれることがあります。�
 - C：渡した時点で規程に反しており、指示では取り消せない。
 - D：不要な列を削れば、規程を守って分析できる。
 
-根拠：AI Fluency「非営利団体向け」、公式試験ガイド
+根拠：[AI Fluency「非営利団体向け」](../../courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/README.md)、公式試験ガイド
 
 ### Q64 正解 B（6.2 データ保護の実践）
 
@@ -1382,7 +1407,7 @@ Skill には、実行されるコードが含まれることがあります。�
 - C：見る人を絞っても、渡すデータは個人が分かるまま。
 - D：残った項目の組み合わせで、誰かが分かる。
 
-根拠：Academy「社員アンケートのテーマ分析」、【一般知識】一般的な業務知識
+根拠：[Academy「社員アンケートのテーマ分析」](../../steps/s3_roles/04_hr/04_engagement-survey-themes/README.md)、【一般知識】一般的な業務知識
 
 ### Q65 正解 D（6.2 データ保護の実践）
 
@@ -1402,7 +1427,7 @@ Skill には、実行されるコードが含まれることがあります。�
 - B：対応が遅れ、とれる対策が減ってしまう。
 - D：影響の範囲を判断するのは、本人ではなく担当部門。
 
-根拠：AI Fluency「非営利団体向け」、公式ヘルプ「メモリ」、【一般知識】一般的な業務知識
+根拠：[AI Fluency「非営利団体向け」](../../courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/README.md)、公式ヘルプ「メモリ」、【一般知識】一般的な業務知識
 
 ### Q67 正解 D（6.3 規程・倫理・説明責任）
 
@@ -1432,7 +1457,7 @@ Skill には、実行されるコードが含まれることがあります。�
 - B：直した量にかかわらず、契約の約束に反する。
 - D：知らせる義務は、聞かれるかどうかで変わらない。
 
-根拠：AI Fluency「フレームワークと基礎」、【一般知識】一般的な業務知識
+根拠：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)、【一般知識】一般的な業務知識
 
 ### Q70 正解 A（6.3 規程・倫理・説明責任）
 
@@ -1443,6 +1468,8 @@ Skill には、実行されるコードが含まれることがあります。�
 - D：読まずに承認していれば、承認率は質を示さない。
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
+
+関連：[AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)
 
 ---
 
@@ -1474,9 +1501,9 @@ Skill には、実行されるコードが含まれることがあります。�
 - [Claude 101「Skill」](../../steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/working-with-skills
 - [Claude 101「ツールの接続」](../../steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/connecting-your-tools
 - [Claude 101「リサーチ」](../../steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/research-mode-for-deep-dives
-- [AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/README.md)　公式：https://academy.claude.com/ja/courses/ai-fluency-framework-foundations
-- [AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview/README.md)　公式：https://academy.claude.com/ja/courses/ai-capabilities-and-limitations
-- [AI Fluency「非営利団体向け」](../../courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/README.md)　公式：https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits
+- [AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)　公式：https://academy.claude.com/ja/courses/ai-fluency-framework-foundations
+- [AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)　公式：https://academy.claude.com/ja/courses/ai-capabilities-and-limitations
+- [AI Fluency「非営利団体向け」](../../courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/README.md)　公式：https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits
 - [Academy「社員アンケートのテーマ分析」](../../steps/s3_roles/04_hr/04_engagement-survey-themes/README.md)　公式：https://academy.claude.com/ja/use-cases/engagement-survey-themes
 - [Academy「Cowork のカスタマイズ」](../../steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/README.md)　公式：https://academy.claude.com/ja/tutorials/customize-claude-cowork
 
