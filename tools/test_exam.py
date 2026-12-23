@@ -98,6 +98,22 @@ class ExamTests(unittest.TestCase):
                 themes = [ids[x] for x, lv, t in topics.headings(md) if lv == 2 and topics.THEME.match(t)]
                 self.assertIn(slug, themes, (i, href))
 
+    def test_reference_lines_have_lecture_memos(self):
+        """「参照」の各行は、講義メモ（またはガイドの索引）へのリンクを持つ。合う講義がない行は、ここに名前を書く。"""
+        none = {"ccar-f": ["公式試験ガイド", "公式ドキュメント「セッション」", "公式ドキュメント「ツール」"],
+                "ccao-f": ["公式ヘルプ「シークレットチャット」", "公式ヘルプ「メモリ」", "Anthropic 利用ポリシー",
+                           "Academy「エフォートの選び方」"]}
+        for n, names in none.items():
+            refs = MD[n].partition("\n## 参照")[2]
+            lines = [x for x in refs.split("\n") if x.startswith("- ")]
+            without = [x for x in lines if not re.search(r"\]\([^)]*(02_explanation_memo\.md|guide_index\.md)[^)]*\)", x)]
+            self.assertEqual(len(without), len(names), without)
+            for x, name in zip(without, names):
+                self.assertTrue(x.startswith("- " + name), (name, x))
+            self.assertNotIn("/README.md)", refs)
+            for href in re.findall(r"\]\((?!https:)([^)#]+)(?:#[^)]*)?\)", refs):
+                self.assertTrue((b.EXAMS / n / href).is_file(), href)
+
     def test_counts_in_readme(self):
         top = b.read(b.EXAMS / "README.md")
         for n, _, qs in self.each():

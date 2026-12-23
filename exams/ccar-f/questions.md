@@ -694,39 +694,39 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 
 解説メモ（このリポジトリのページと、公式ページ）
 
-- [Claude Code 101「Claude Code の仕組み」](../../courses/c1_getting-started/02_claude-code-101/02_how-claude-code-works/README.md)　公式：https://academy.claude.com/ja/courses/claude-code-101/how-claude-code-works
-- [Claude Code 101「コンテキスト管理」](../../courses/c1_getting-started/02_claude-code-101/06_context-management/README.md)　公式：https://academy.claude.com/ja/courses/claude-code-101/context-management
-- [Claude Code 101「コードレビュー」](../../courses/c1_getting-started/02_claude-code-101/07_code-review/README.md)　公式：https://academy.claude.com/ja/courses/claude-code-101/code-review
-- [Claude Code 101「サブエージェント」](../../courses/c1_getting-started/02_claude-code-101/09_subagents/README.md)　公式：https://academy.claude.com/ja/courses/claude-code-101/subagents
-- [Claude Code 101「MCP」](../../courses/c1_getting-started/02_claude-code-101/11_mcp/README.md)　公式：https://academy.claude.com/ja/courses/claude-code-101/mcp
-- [Academy「Claude Platform 101」](../../courses/c1_getting-started/05_claude-platform-101/README.md)　公式：https://academy.claude.com/ja/courses/claude-platform-101
-- [実践 Claude Code「CLAUDE.md の書き方」](../../courses/c2_products/06_claude-code-in-action/02_a-claude-md-that-follows/README.md)　公式：https://academy.claude.com/ja/courses/claude-code-in-action/a-claude-md-that-follows
-- [実践 Claude Code「フック」](../../courses/c2_products/06_claude-code-in-action/05_hooks/README.md)　公式：https://academy.claude.com/ja/courses/claude-code-in-action/hooks
-- [実践 Claude Code「スケジュールタスクとヘッドレス」](../../courses/c2_products/06_claude-code-in-action/06_routines-and-headless/README.md)　公式：https://academy.claude.com/ja/courses/claude-code-in-action/routines-and-headless
-- [実践 Claude Code「GitHub Actions とコードレビュー」](../../courses/c2_products/06_claude-code-in-action/07_github-actions-and-code-review/README.md)　公式：https://academy.claude.com/ja/courses/claude-code-in-action/github-actions-and-code-review
-- [サブエージェント入門「サブエージェントとは」](../../courses/c2_products/09_introduction-to-subagents/01_what-are-subagents/README.md)　公式：https://academy.claude.com/ja/courses/introduction-to-subagents/what-are-subagents
-- [サブエージェント入門「効果的な設計」](../../courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/README.md)　公式：https://academy.claude.com/ja/courses/introduction-to-subagents/designing-effective-subagents
-- [サブエージェント入門「効果的に使う」](../../courses/c2_products/09_introduction-to-subagents/04_using-subagents-effectively/README.md)　公式：https://academy.claude.com/ja/courses/introduction-to-subagents/using-subagents-effectively
-- [Agent Skills 入門「設定と複数ファイルスキル」](../../courses/c2_products/10_introduction-to-agent-skills/03_configuration-and-multi-file-skills/README.md)　公式：https://academy.claude.com/ja/courses/introduction-to-agent-skills/configuration-and-multi-file-skills
-- [AI ネイティブ SDLC「プランモード」](../../courses/c2_products/11_ai-native-sdlc-playbook/04_plan-mode/README.md)　公式：https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/plan-mode
-- [AI ネイティブ SDLC「フィードバックループ」](../../courses/c2_products/11_ai-native-sdlc-playbook/08_give-claude-a-feedback-loop/README.md)　公式：https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop
-- [AI ネイティブ SDLC「PR レビューループ」](../../courses/c2_products/11_ai-native-sdlc-playbook/10_ai-in-the-pr-review-loop/README.md)　公式：https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop
-- [Academy「Claude API で構築する」](../../courses/c4_api/25_building-with-the-claude-api/README.md)　公式：https://academy.claude.com/ja/courses/building-with-the-claude-api
-- [Academy「Messages API を使ったツール使用」](../../courses/c4_api/26_tool-use-with-the-messages-api/README.md)　公式：https://academy.claude.com/ja/courses/tool-use-with-the-messages-api
-- [Academy「評価入門」](../../courses/c4_api/27_introduction-to-evals/README.md)　公式：https://academy.claude.com/ja/courses/introduction-to-evals
-- [Claude 101「リサーチ」](../../steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/research-mode-for-deep-dives
+- [Claude Code 101「Claude Code の仕組み」](../../courses/c1_getting-started/02_claude-code-101/02_how-claude-code-works/02_explanation_memo.md#テーマ-ループ・コンテキスト・ツール・権限)　公式：https://academy.claude.com/ja/courses/claude-code-101/how-claude-code-works
+- [Claude Code 101「コンテキスト管理」](../../courses/c1_getting-started/02_claude-code-101/06_context-management/02_explanation_memo.md#テーマ-コンテキストの仕組みと管理の手段)　公式：https://academy.claude.com/ja/courses/claude-code-101/context-management
+- [Claude Code 101「コードレビュー」](../../courses/c1_getting-started/02_claude-code-101/07_code-review/02_explanation_memo.md#テーマ-変更を二度確認する)　公式：https://academy.claude.com/ja/courses/claude-code-101/code-review
+- [Claude Code 101「サブエージェント」](../../courses/c1_getting-started/02_claude-code-101/09_subagents/02_explanation_memo.md#テーマ-重い調査をサブエージェントに任せる)　公式：https://academy.claude.com/ja/courses/claude-code-101/subagents
+- [Claude Code 101「MCP」](../../courses/c1_getting-started/02_claude-code-101/11_mcp/02_explanation_memo.md#テーマ-mcp-の仕組みと管理)　公式：https://academy.claude.com/ja/courses/claude-code-101/mcp
+- [Academy「Claude Platform 101」](../../courses/c1_getting-started/05_claude-platform-101/00_course-overview/02_explanation_memo.md)　公式：https://academy.claude.com/ja/courses/claude-platform-101
+- [実践 Claude Code「CLAUDE.md の書き方」](../../courses/c2_products/06_claude-code-in-action/02_a-claude-md-that-follows/02_explanation_memo.md#テーマ-claude-md-を引き締めて、従わせる)　公式：https://academy.claude.com/ja/courses/claude-code-in-action/a-claude-md-that-follows
+- [実践 Claude Code「フック」](../../courses/c2_products/06_claude-code-in-action/05_hooks/02_explanation_memo.md#テーマ-フックで、見張らない実行にも守らせる)　公式：https://academy.claude.com/ja/courses/claude-code-in-action/hooks
+- [実践 Claude Code「スケジュールタスクとヘッドレス」](../../courses/c2_products/06_claude-code-in-action/06_routines-and-headless/02_explanation_memo.md#テーマ-繰り返し作業を任せる方法と選び方)　公式：https://academy.claude.com/ja/courses/claude-code-in-action/routines-and-headless
+- [実践 Claude Code「GitHub Actions とコードレビュー」](../../courses/c2_products/06_claude-code-in-action/07_github-actions-and-code-review/02_explanation_memo.md#テーマ-プルリクエストで-claude-に任せる-2-つの方法)　公式：https://academy.claude.com/ja/courses/claude-code-in-action/github-actions-and-code-review
+- [サブエージェント入門「サブエージェントとは」](../../courses/c2_products/09_introduction-to-subagents/01_what-are-subagents/02_explanation_memo.md#テーマ-サブエージェントの仕組みと使いどころ)　公式：https://academy.claude.com/ja/courses/introduction-to-subagents/what-are-subagents
+- [サブエージェント入門「効果的な設計」](../../courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/02_explanation_memo.md#テーマ-サブエージェントを効果的にする-4-つのパターン)　公式：https://academy.claude.com/ja/courses/introduction-to-subagents/designing-effective-subagents
+- [サブエージェント入門「効果的に使う」](../../courses/c2_products/09_introduction-to-subagents/04_using-subagents-effectively/02_explanation_memo.md#テーマ-中間作業が重要かで、委任を決める)　公式：https://academy.claude.com/ja/courses/introduction-to-subagents/using-subagents-effectively
+- [Agent Skills 入門「設定と複数ファイルスキル」](../../courses/c2_products/10_introduction-to-agent-skills/03_configuration-and-multi-file-skills/02_explanation_memo.md#テーマ-スキルを設定し、複数ファイルで整理する)　公式：https://academy.claude.com/ja/courses/introduction-to-agent-skills/configuration-and-multi-file-skills
+- [AI ネイティブ SDLC「プランモード」](../../courses/c2_products/11_ai-native-sdlc-playbook/04_plan-mode/02_explanation_memo.md#テーマ-計画を承認してから実装する)　公式：https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/plan-mode
+- [AI ネイティブ SDLC「フィードバックループ」](../../courses/c2_products/11_ai-native-sdlc-playbook/08_give-claude-a-feedback-loop/02_explanation_memo.md#テーマ-作業を自分で検証する手段を、claude-に与える)　公式：https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop
+- [AI ネイティブ SDLC「PR レビューループ」](../../courses/c2_products/11_ai-native-sdlc-playbook/10_ai-in-the-pr-review-loop/02_explanation_memo.md#テーマ-pr-レビューを-ai-と人で分担する)　公式：https://academy.claude.com/ja/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop
+- [Academy「Claude API で構築する」](../../courses/c4_api/25_building-with-the-claude-api/00_course-overview/02_explanation_memo.md)　公式：https://academy.claude.com/ja/courses/building-with-the-claude-api
+- [Academy「Messages API を使ったツール使用」](../../courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md)　公式：https://academy.claude.com/ja/courses/tool-use-with-the-messages-api
+- [Academy「評価入門」](../../courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md)　公式：https://academy.claude.com/ja/courses/introduction-to-evals
+- [Claude 101「リサーチ」](../../steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/02_explanation_memo.md#テーマ-リサーチ機能の使いどころと進め方)　公式：https://academy.claude.com/ja/courses/claude-101/research-mode-for-deep-dives
 
 公式ページ
 
 - 公式試験ガイド（v1.2）：https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf
-- 公式ドキュメント「フック」：https://code.claude.com/docs/en/hooks
+- 公式ドキュメント「フック」：https://code.claude.com/docs/en/hooks　講義メモ：[実践 Claude Code「フック」 › フックで、見張らない実行にも守らせる](../../courses/c2_products/06_claude-code-in-action/05_hooks/02_explanation_memo.md#テーマ-フックで、見張らない実行にも守らせる)
 - 公式ドキュメント「セッション」：https://code.claude.com/docs/en/agent-sdk/sessions
 - 公式ドキュメント「ツール」：https://code.claude.com/docs/en/tools-reference
-- 公式ドキュメント「スキル」：https://code.claude.com/docs/en/skills
-- 公式ドキュメント「メモリ」：https://code.claude.com/docs/en/memory
-- 公式ドキュメント「MCP」：https://code.claude.com/docs/en/mcp
-- 公式ドキュメント「権限」：https://code.claude.com/docs/en/permissions
-- 公式ドキュメント「ヘッドレス」：https://code.claude.com/docs/en/headless
-- 公式ドキュメント「バッチ処理」：https://platform.claude.com/docs/en/build-with-claude/batch-processing
+- 公式ドキュメント「スキル」：https://code.claude.com/docs/en/skills　講義メモ：[Agent Skills 入門「Skills とは」 › Skills の仕組みと置き場所、使いどころ](../../courses/c2_products/10_introduction-to-agent-skills/01_what-are-skills/02_explanation_memo.md#テーマ-skills-の仕組みと置き場所、使いどころ)
+- 公式ドキュメント「メモリ」：https://code.claude.com/docs/en/memory　講義メモ：[Claude Code 101「CLAUDE.md」 › CLAUDE.md でプロジェクトの記憶を持たせる](../../courses/c1_getting-started/02_claude-code-101/08_the-claude-md-file/02_explanation_memo.md#テーマ-claude-md-でプロジェクトの記憶を持たせる)
+- 公式ドキュメント「MCP」：https://code.claude.com/docs/en/mcp　講義メモ：[Claude Code 101「MCP」 › MCP の仕組みと管理](../../courses/c1_getting-started/02_claude-code-101/11_mcp/02_explanation_memo.md#テーマ-mcp-の仕組みと管理)
+- 公式ドキュメント「権限」：https://code.claude.com/docs/en/permissions　講義メモ：[実践 Claude Code「権限モード」 › 6 つの権限モードと使い分け](../../courses/c2_products/06_claude-code-in-action/04_permission-modes/02_explanation_memo.md#テーマ-6-つの権限モードと使い分け)
+- 公式ドキュメント「ヘッドレス」：https://code.claude.com/docs/en/headless　講義メモ：[実践 Claude Code「スケジュールタスクとヘッドレス」 › 繰り返し作業を任せる方法と選び方](../../courses/c2_products/06_claude-code-in-action/06_routines-and-headless/02_explanation_memo.md#テーマ-繰り返し作業を任せる方法と選び方)
+- 公式ドキュメント「バッチ処理」：https://platform.claude.com/docs/en/build-with-claude/batch-processing　講義メモ：[Academy「評価入門」 › 本番で回し続ける](../../courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-本番で回し続ける)
 
 （公式ページの確認日：2026-12-23）

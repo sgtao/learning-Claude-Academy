@@ -1483,23 +1483,23 @@ Skill には、実行されるコードが含まれることがあります。�
 
 解説メモ（このリポジトリのページと、公式ページ）
 
-- [Claude 101「最初の会話」](../../steps/s1_basics/01_academy-courses-claude-101/02_your-first-conversation-with-claude/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/your-first-conversation-with-claude
-- [Claude 101「より良い結果を得る」](../../steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/getting-better-results
-- [Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/introduction-to-projects
-- [Claude 101「Skill」](../../steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/working-with-skills
-- [Claude 101「ツールの接続」](../../steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/connecting-your-tools
-- [Claude 101「リサーチ」](../../steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/README.md)　公式：https://academy.claude.com/ja/courses/claude-101/research-mode-for-deep-dives
-- [AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/README.md)　公式：https://academy.claude.com/ja/courses/ai-fluency-framework-foundations
-- [AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/README.md)　公式：https://academy.claude.com/ja/courses/ai-capabilities-and-limitations
-- [AI Fluency「非営利団体向け」](../../courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/README.md)　公式：https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits
-- [Academy「社員アンケートのテーマ分析」](../../steps/s3_roles/04_hr/04_engagement-survey-themes/README.md)　公式：https://academy.claude.com/ja/use-cases/engagement-survey-themes
-- [Academy「Cowork のカスタマイズ」](../../steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/README.md)　公式：https://academy.claude.com/ja/tutorials/customize-claude-cowork
+- [Claude 101「最初の会話」](../../steps/s1_basics/01_academy-courses-claude-101/02_your-first-conversation-with-claude/02_explanation_memo.md#テーマ-最初の会話の進め方)　公式：https://academy.claude.com/ja/courses/claude-101/your-first-conversation-with-claude
+- [Claude 101「より良い結果を得る」](../../steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/02_explanation_memo.md#テーマ-課題への対処・改善の姿勢・claudeの評価)　公式：https://academy.claude.com/ja/courses/claude-101/getting-better-results
+- [Claude 101「プロジェクト入門」](../../steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/02_explanation_memo.md#テーマ-プロジェクト入門-全体)　公式：https://academy.claude.com/ja/courses/claude-101/introduction-to-projects
+- [Claude 101「Skill」](../../steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/02_explanation_memo.md#テーマ-スキルの基本と使い方)　公式：https://academy.claude.com/ja/courses/claude-101/working-with-skills
+- [Claude 101「ツールの接続」](../../steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/02_explanation_memo.md#テーマ-コネクタの仕組み・接続手順・使い方と安全面)　公式：https://academy.claude.com/ja/courses/claude-101/connecting-your-tools
+- [Claude 101「リサーチ」](../../steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/02_explanation_memo.md#テーマ-リサーチ機能の使いどころと進め方)　公式：https://academy.claude.com/ja/courses/claude-101/research-mode-for-deep-dives
+- [AI Fluency「フレームワークと基礎」](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md)　公式：https://academy.claude.com/ja/courses/ai-fluency-framework-foundations
+- [AI Fluency「AI の能力と限界」](../../courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview/02_explanation_memo.md)　公式：https://academy.claude.com/ja/courses/ai-capabilities-and-limitations
+- [AI Fluency「非営利団体向け」](../../courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/02_explanation_memo.md)　公式：https://academy.claude.com/ja/courses/ai-fluency-for-nonprofits
+- [Academy「社員アンケートのテーマ分析」](../../steps/s3_roles/04_hr/04_engagement-survey-themes/02_explanation_memo.md#テーマ-調査回答からpeopleブリーフを作る手順)　公式：https://academy.claude.com/ja/use-cases/engagement-survey-themes
+- [Academy「Cowork のカスタマイズ」](../../steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/02_explanation_memo.md#テーマ-claudeを自分仕様にする道具立て)　公式：https://academy.claude.com/ja/tutorials/customize-claude-cowork
 
 公式ページ
 
-- 公式試験ガイド：https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf
+- 公式試験ガイド：https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf　講義メモ：[試験ガイドから引く講義メモの索引](./guide_index.md)
 - 公式ヘルプ「シークレットチャット」：https://support.claude.com/en/articles/12260368-use-incognito-chats
 - 公式ヘルプ「メモリ」：https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context
 - Anthropic 利用ポリシー：https://www.anthropic.com/legal/aup
 - Academy「エフォートの選び方」：https://academy.claude.com/tutorials/how-to-select-the-right-effort-setting-for-claude-cowork-and-chat
-- 公式ヘルプ「Google Workspace コネクタ」：https://support.claude.com/en/articles/10166901-use-google-workspace-connectors
+- 公式ヘルプ「Google Workspace コネクタ」：https://support.claude.com/en/articles/10166901-use-google-workspace-connectors　講義メモ：[Claude 101「ツールの接続」 › コネクタの仕組み・接続手順・使い方と安全面](../../steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/02_explanation_memo.md#テーマ-コネクタの仕組み・接続手順・使い方と安全面)

@@ -19,7 +19,7 @@
 | `upgrade_explained.py <ページのフォルダ>` | 旧版のスキルで作った解説メモの形を、今の版にそろえる（本文は変えない） | 旧版のページを直すとき |
 | `build_exam.py`（`--check`） | 模擬テストの画面 `exams/quiz.html` を作る（ひな形 `exam_template.html`、パーサ、`exams/sets.json`、`questions.md` の写しを 1 つにまとめる）。問題は、開くたびに `questions.md` から読む | 問題・ひな形・パーサを直したあと |
 | `exam_parser.cjs check\|table\|json <questions.md>` | 模擬テストの正本を読むパーサ（画面と検査が同じものを使う）。`check` は書き方の誤りを行番号つきで出す。`table` は正解一覧の表を作る | 問題を直しているとき |
-| `test_exam.py` | 模擬テストの書き方・正解の偏り・解説へのリンク・`quiz.html` が最新か・画面の動作の検査。壊した入力で誤りが出ることも確かめる（Node が要る） | `build_exam.py` を動かしたあと |
+| `test_exam.py` | 模擬テストの書き方・正解の偏り・解説と参照のリンク（テーマ見出し）・下のボタン・`quiz.html` が最新か・画面の動作の検査。壊した入力で誤りが出ることも確かめる（Node が要る） | `build_exam.py` を動かしたあと |
 | `test_exam_page.cjs` | 画面の動作の検査（読み込み・写しへの切り替え・リンク・進捗の引き継ぎ）。`test_exam.py` から呼ばれる | ひな形を直したとき |
 | `build_topics.py`（`--check`） | 講義メモの索引 `topics.md` と、CCAO-F の試験ガイド軸の索引 `exams/ccao-f/guide_index.md`（対応は `guide_map.json`）を作る | 解説メモのテーマ見出し、問題の項目番号やリンクを直したあと |
 | `test_topics.py` | 索引が全部の解説メモと 21 項目を載せ、最新で、見出しが実在するかの検査（印が公開用の HTML にあるかは `test_site.py`） | `build_topics.py` を動かしたあと |
