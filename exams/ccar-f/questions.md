@@ -371,8 +371,6 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド
 
-関連：[サブエージェント入門「効果的に使う」 › 中間作業が重要かで、委任を決める](../../courses/c2_products/09_introduction-to-subagents/04_using-subagents-effectively/02_explanation_memo.md#テーマ-中間作業が重要かで、委任を決める)
-
 ### Q3 正解 B（1.3 サブエージェントの起動）
 
 サブエージェントは、通常、親の会話を引き継ぎません。条件や前提は、起動時のプロンプトに書いて渡します。
@@ -422,8 +420,6 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 - D：圧縮しても、古い内容の要約が残るだけで、最新にはなりません。
 
 根拠：公式試験ガイド、公式ドキュメント「セッション」
-
-関連：[Claude Code 101「コンテキスト管理」 › コンテキストの仕組みと管理の手段](../../courses/c1_getting-started/02_claude-code-101/06_context-management/02_explanation_memo.md#テーマ-コンテキストの仕組みと管理の手段)
 
 ### Q8 正解 B（2.1 ツール定義）
 
@@ -642,8 +638,6 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 - C：1つの失敗で、十分にそろっている3つの結果まで捨てることになります。
 
 根拠：公式試験ガイド
-
-関連：[サブエージェント入門「効果的な設計」 › サブエージェントを効果的にする 4 つのパターン](../../courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/02_explanation_memo.md#テーマ-サブエージェントを効果的にする-4-つのパターン)
 
 ### Q28 正解 C（5.4 大規模コードの探索）
 

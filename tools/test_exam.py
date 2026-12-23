@@ -88,7 +88,7 @@ class ExamTests(unittest.TestCase):
         """解説のリンクは、解説メモのテーマ見出しへ（README 行きにしない）。印が公開用の HTML にあるかは test_site.py。"""
         for n, _, qs in self.each():
             found = [(q["id"], h) for q in qs for h in re.findall(r"\]\((?!https:)([^)]+)\)", q["explain"])]
-            self.assertGreaterEqual(len({i for i, _ in found}), {"ccar-f": 25, "ccao-f": 53}[n], "解説へのリンクがある問題が減った")
+            self.assertGreaterEqual(len({i for i, _ in found}), {"ccar-f": 22, "ccao-f": 50}[n], "解説へのリンクがある問題が減った")
             for i, href in found:
                 file, _, slug = href.partition("#")
                 path = (b.EXAMS / n / file).resolve()

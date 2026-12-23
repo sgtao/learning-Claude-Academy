@@ -37,7 +37,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### コンテキスト管理（Claude Code 101 レッスン 6）
 
-- [コンテキストの仕組みと管理の手段](courses/c1_getting-started/02_claude-code-101/06_context-management/02_explanation_memo.md#テーマ-コンテキストの仕組みと管理の手段)（CCAR-F Q7・Q25・Q28）
+- [コンテキストの仕組みと管理の手段](courses/c1_getting-started/02_claude-code-101/06_context-management/02_explanation_memo.md#テーマ-コンテキストの仕組みと管理の手段)（CCAR-F Q25・Q28）
 
 ### コードレビュー（Claude Code 101 レッスン 7）
 
@@ -155,11 +155,11 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### 効果的なサブエージェントの設計（サブエージェント入門 レッスン 3）
 
-- [サブエージェントを効果的にする 4 つのパターン](courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/02_explanation_memo.md#テーマ-サブエージェントを効果的にする-4-つのパターン)（CCAR-F Q10・Q12・Q27）
+- [サブエージェントを効果的にする 4 つのパターン](courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/02_explanation_memo.md#テーマ-サブエージェントを効果的にする-4-つのパターン)（CCAR-F Q10・Q12）
 
 ### サブエージェントを効果的に使う（サブエージェント入門 レッスン 4）
 
-- [中間作業が重要かで、委任を決める](courses/c2_products/09_introduction-to-subagents/04_using-subagents-effectively/02_explanation_memo.md#テーマ-中間作業が重要かで、委任を決める)（CCAR-F Q2）
+- [中間作業が重要かで、委任を決める](courses/c2_products/09_introduction-to-subagents/04_using-subagents-effectively/02_explanation_memo.md#テーマ-中間作業が重要かで、委任を決める)
 
 ### Agent Skills入門（レッスン原本の連結）
 
@@ -189,7 +189,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### スキルのトラブルシューティング（Agent Skills入門 レッスン 6）
 
-- [スキルの不調を、原因の種類ごとに切り分ける](courses/c2_products/10_introduction-to-agent-skills/06_troubleshooting-skills/02_explanation_memo.md#テーマ-スキルの不調を、原因の種類ごとに切り分ける)（CCAO-F Q56）
+- [スキルの不調を、原因の種類ごとに切り分ける](courses/c2_products/10_introduction-to-agent-skills/06_troubleshooting-skills/02_explanation_memo.md#テーマ-スキルの不調を、原因の種類ごとに切り分ける)
 
 ### AIネイティブSDLCプレイブック（レッスン原本の連結）
 
@@ -439,7 +439,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### プロジェクト入門（Claude 101 レッスン 5）
 
-- [プロジェクト入門（全体）](steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/02_explanation_memo.md#テーマ-プロジェクト入門-全体)（CCAO-F Q26・Q33・Q43・Q50・Q51・Q53・Q54・Q55・Q58）
+- [プロジェクト入門（全体）](steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/02_explanation_memo.md#テーマ-プロジェクト入門-全体)（CCAO-F Q26・Q33・Q43・Q50・Q51・Q53・Q54・Q58）
 
 ### アーティファクトで作成する（Claude 101 レッスン 6）
 
@@ -451,7 +451,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### ツールを接続する（Claude 101 レッスン 8）
 
-- [コネクタの仕組み・接続手順・使い方と安全面](steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/02_explanation_memo.md#テーマ-コネクタの仕組み・接続手順・使い方と安全面)（CCAO-F Q27・Q52）
+- [コネクタの仕組み・接続手順・使い方と安全面](steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/02_explanation_memo.md#テーマ-コネクタの仕組み・接続手順・使い方と安全面)（CCAO-F Q27）
 
 ### Enterprise Search（Claude 101 レッスン 9）
 
