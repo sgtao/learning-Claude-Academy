@@ -129,6 +129,7 @@ def guide_index(conf):
                 out.append("- 対応する講義なし")
             if skill.get("note"):
                 out += ["", f"補足：{skill['note']}"]
+            out += ["", f"原本：[試験ガイド]({conf['guide']['url']}) の {code}"]
             out += ["", "問題：" + "・".join(f"Q{q['id']}" for q in qs)]
     return "\n".join(out) + "\n"
 

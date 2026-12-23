@@ -359,7 +359,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 - C：文言での判定は、プロンプトで強調しても、確率的にしか守られません。
 - D：モデルの文章を解析する点は C と同じです。API が返す終了理由を使うほうが確実です。
 
-根拠：公式試験ガイド、[Academy「Messages API を使ったツール使用」](../../courses/c4_api/26_tool-use-with-the-messages-api/README.md)、[Academy「Claude Platform 101」](../../courses/c1_getting-started/05_claude-platform-101/README.md)
+根拠：公式試験ガイド、[Academy「Claude Platform 101」 › エージェントに教える](../../courses/c1_getting-started/05_claude-platform-101/00_course-overview/02_explanation_memo.md#テーマ-エージェントに教える)
 
 ### Q2 正解 C（1.2 マルチエージェント）
 
@@ -371,7 +371,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド
 
-関連：[サブエージェント入門「効果的に使う」](../../courses/c2_products/09_introduction-to-subagents/04_using-subagents-effectively/README.md)
+関連：[サブエージェント入門「効果的に使う」 › 中間作業が重要かで、委任を決める](../../courses/c2_products/09_introduction-to-subagents/04_using-subagents-effectively/02_explanation_memo.md#テーマ-中間作業が重要かで、委任を決める)
 
 ### Q3 正解 B（1.3 サブエージェントの起動）
 
@@ -381,7 +381,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 - C：順番に起動しても、条件を書いて渡さなければ同じことが起きます。
 - D：無駄な調査をさせたうえ、条件に合う情報が集まっていないおそれが残ります。
 
-根拠：公式試験ガイド、[サブエージェント入門「サブエージェントとは」](../../courses/c2_products/09_introduction-to-subagents/01_what-are-subagents/README.md)
+根拠：公式試験ガイド、[サブエージェント入門「サブエージェントとは」 › サブエージェントの仕組みと使いどころ](../../courses/c2_products/09_introduction-to-subagents/01_what-are-subagents/02_explanation_memo.md#テーマ-サブエージェントの仕組みと使いどころ)
 
 ### Q4 正解 D（1.4 ワークフローの強制と引き継ぎ）
 
@@ -403,8 +403,6 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド、公式ドキュメント「フック」
 
-関連：[実践 Claude Code「フック」](../../courses/c2_products/06_claude-code-in-action/05_hooks/README.md)
-
 ### Q6 正解 C（1.6 タスク分解）
 
 手順が決まっている処理には、固定した段階を順に進めるプロンプトチェインが向きます。何を調べるべきか事前に分からない調査には、途中の発見に合わせて次の作業を決める、動的な分解が向きます。
@@ -413,7 +411,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 - B：決まった処理まで動的にすると、手順が毎回変わり、結果がそろいにくくなります。
 - D：原因の調査は、途中の発見で次の手が変わるので、固定の手順では対応しきれません。
 
-根拠：公式試験ガイド、[Academy「Claude API で構築する」](../../courses/c4_api/25_building-with-the-claude-api/README.md)
+根拠：公式試験ガイド、[Academy「Claude API で構築する」 › ワークフローとエージェント](../../courses/c4_api/25_building-with-the-claude-api/00_course-overview/02_explanation_memo.md#テーマ-ワークフローとエージェント)
 
 ### Q7 正解 C（1.7 セッション管理）
 
@@ -425,7 +423,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド、公式ドキュメント「セッション」
 
-関連：[Claude Code 101「コンテキスト管理」](../../courses/c1_getting-started/02_claude-code-101/06_context-management/README.md)
+関連：[Claude Code 101「コンテキスト管理」 › コンテキストの仕組みと管理の手段](../../courses/c1_getting-started/02_claude-code-101/06_context-management/02_explanation_memo.md#テーマ-コンテキストの仕組みと管理の手段)
 
 ### Q8 正解 B（2.1 ツール定義）
 
@@ -435,7 +433,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 - C：名前と形容だけを変えても、3つの用途は区別できません。
 - D：あいまいな定義が残るので、呼び直しても同じずれが起きます。
 
-根拠：公式試験ガイド、[Academy「Messages API を使ったツール使用」](../../courses/c4_api/26_tool-use-with-the-messages-api/README.md)
+根拠：公式試験ガイド、[Academy「Messages API を使ったツール使用」 › ツール定義と厳格な入力](../../courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md#テーマ-ツール定義と厳格な入力)
 
 ### Q9 正解 A（2.2 エラー応答）
 
@@ -447,7 +445,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド
 
-関連：[Academy「Messages API を使ったツール使用」](../../courses/c4_api/26_tool-use-with-the-messages-api/README.md)
+関連：[Academy「Messages API を使ったツール使用」 › 並列呼び出しとストリーミング](../../courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md#テーマ-並列呼び出しとストリーミング)
 
 ### Q10 正解 B（2.3 ツールの配分）
 
@@ -459,7 +457,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド
 
-関連：[サブエージェント入門「効果的な設計」](../../courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/README.md)
+関連：[サブエージェント入門「効果的な設計」 › サブエージェントを効果的にする 4 つのパターン](../../courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/02_explanation_memo.md#テーマ-サブエージェントを効果的にする-4-つのパターン)
 
 ### Q11 正解 D（2.4 MCP 設定）
 
@@ -471,7 +469,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド、公式ドキュメント「MCP」
 
-関連：[Claude Code 101「MCP」](../../courses/c1_getting-started/02_claude-code-101/11_mcp/README.md)
+関連：[Claude Code 101「MCP」 › MCP の仕組みと管理](../../courses/c1_getting-started/02_claude-code-101/11_mcp/02_explanation_memo.md#テーマ-mcp-の仕組みと管理)
 
 ### Q12 正解 A（2.5 組み込みツール）
 
@@ -483,7 +481,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド、公式ドキュメント「ツール」
 
-関連：[Claude Code 101「Claude Code の仕組み」](../../courses/c1_getting-started/02_claude-code-101/02_how-claude-code-works/README.md)
+関連：[サブエージェント入門「効果的な設計」 › サブエージェントを効果的にする 4 つのパターン](../../courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/02_explanation_memo.md#テーマ-サブエージェントを効果的にする-4-つのパターン)
 
 ### Q13 正解 B（3.1 CLAUDE.md）★v1.2
 
@@ -493,7 +491,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 - C：好みのためにフックを使うのは過剰です。必ず実行する処理を CLAUDE.md に頼るのは不確実です。
 - D：「なるべく」という好みを deny で縛るのは過剰です。必ず実行する処理も CLAUDE.md 頼みになっています。
 
-根拠：公式試験ガイド、[実践 Claude Code「CLAUDE.md の書き方」](../../courses/c2_products/06_claude-code-in-action/02_a-claude-md-that-follows/README.md)、[実践 Claude Code「フック」](../../courses/c2_products/06_claude-code-in-action/05_hooks/README.md)、公式ドキュメント「権限」
+根拠：公式試験ガイド、[実践 Claude Code「CLAUDE.md の書き方」 › CLAUDE.md を引き締めて、従わせる](../../courses/c2_products/06_claude-code-in-action/02_a-claude-md-that-follows/02_explanation_memo.md#テーマ-claude-md-を引き締めて、従わせる)、[実践 Claude Code「フック」 › フックで、見張らない実行にも守らせる](../../courses/c2_products/06_claude-code-in-action/05_hooks/02_explanation_memo.md#テーマ-フックで、見張らない実行にも守らせる)、公式ドキュメント「権限」
 
 ### Q14 正解 C（3.2 コマンドとスキル）
 
@@ -505,7 +503,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド、公式ドキュメント「スキル」
 
-関連：[Agent Skills 入門「設定と複数ファイルスキル」](../../courses/c2_products/10_introduction-to-agent-skills/03_configuration-and-multi-file-skills/README.md)
+関連：[Agent Skills 入門「設定と複数ファイルスキル」 › スキルを設定し、複数ファイルで整理する](../../courses/c2_products/10_introduction-to-agent-skills/03_configuration-and-multi-file-skills/02_explanation_memo.md#テーマ-スキルを設定し、複数ファイルで整理する)
 
 ### Q15 正解 A（3.3 パス別ルール）
 
@@ -527,7 +525,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 
 根拠：公式試験ガイド
 
-関連：[AI ネイティブ SDLC「プランモード」](../../courses/c2_products/11_ai-native-sdlc-playbook/04_plan-mode/README.md)
+関連：[AI ネイティブ SDLC「プランモード」 › 計画を承認してから実装する](../../courses/c2_products/11_ai-native-sdlc-playbook/04_plan-mode/02_explanation_memo.md#テーマ-計画を承認してから実装する)
 
 ### Q17 正解 B（3.5 反復改善）
 
@@ -537,7 +535,7 @@ CI で Claude Code に PR を自動レビューさせたい。結果は、後段
 - C：出力の長さは、境界ケースを間違える原因ではありません。
 - D：伝える情報が増えないので、同じ誤りを繰り返します。正しいかどうかも確かめられません。
 
-根拠：公式試験ガイド、[AI ネイティブ SDLC「フィードバックループ」](../../courses/c2_products/11_ai-native-sdlc-playbook/08_give-claude-a-feedback-loop/README.md)
+根拠：公式試験ガイド、[AI ネイティブ SDLC「フィードバックループ」 › 作業を自分で検証する手段を、Claude に与える](../../courses/c2_products/11_ai-native-sdlc-playbook/08_give-claude-a-feedback-loop/02_explanation_memo.md#テーマ-作業を自分で検証する手段を、claude-に与える)
 
 ### Q18 正解 A（3.6 CI/CD）★v1.2
 
@@ -549,7 +547,7 @@ CI では `-p`（非対話）で実行し、`--output-format json` と `--json-s
 
 根拠：公式試験ガイド、公式ドキュメント「ヘッドレス」
 
-関連：[実践 Claude Code「スケジュールタスクとヘッドレス」](../../courses/c2_products/06_claude-code-in-action/06_routines-and-headless/README.md)、[実践 Claude Code「GitHub Actions とコードレビュー」](../../courses/c2_products/06_claude-code-in-action/07_github-actions-and-code-review/README.md)
+関連：[実践 Claude Code「スケジュールタスクとヘッドレス」 › 繰り返し作業を任せる方法と選び方](../../courses/c2_products/06_claude-code-in-action/06_routines-and-headless/02_explanation_memo.md#テーマ-繰り返し作業を任せる方法と選び方)、[実践 Claude Code「GitHub Actions とコードレビュー」 › プルリクエストで Claude に任せる 2 つの方法](../../courses/c2_products/06_claude-code-in-action/07_github-actions-and-code-review/02_explanation_memo.md#テーマ-プルリクエストで-claude-に任せる-2-つの方法)
 
 ### Q19 正解 B（4.1 明示的な基準）
 
@@ -559,7 +557,7 @@ CI では `-p`（非対話）で実行し、`--output-format json` と `--json-s
 - C：モデルが自己申告する自信度は、指摘の正しさや重要さと一致するとは限りません。
 - D：見る範囲を狭めても、何を指摘するかの基準は変わりません。
 
-根拠：公式試験ガイド、[AI ネイティブ SDLC「PR レビューループ」](../../courses/c2_products/11_ai-native-sdlc-playbook/10_ai-in-the-pr-review-loop/README.md)
+根拠：公式試験ガイド、[AI ネイティブ SDLC「PR レビューループ」 › PR レビューを AI と人で分担する](../../courses/c2_products/11_ai-native-sdlc-playbook/10_ai-in-the-pr-review-loop/02_explanation_memo.md#テーマ-pr-レビューを-ai-と人で分担する)
 
 ### Q20 正解 B（4.2 Few-shot）
 
@@ -569,7 +567,7 @@ CI では `-p`（非対話）で実行し、`--output-format json` と `--json-s
 - C：ばらつきをならすだけで、判断の基準そのものは良くなりません。
 - D：定義を短くすると、判断の材料がかえって減ります。
 
-根拠：公式試験ガイド、[Academy「Claude API で構築する」](../../courses/c4_api/25_building-with-the-claude-api/README.md)
+根拠：公式試験ガイド、[Amazon Bedrock で使う Claude › プロンプトエンジニアリングとツール使用](../../courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/02_explanation_memo.md#テーマ-プロンプトエンジニアリングとツール使用)
 
 ### Q21 正解 C（4.3 構造化出力）
 
@@ -581,7 +579,7 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 
 根拠：公式試験ガイド
 
-関連：[Academy「Messages API を使ったツール使用」](../../courses/c4_api/26_tool-use-with-the-messages-api/README.md)
+関連：[Academy「Messages API を使ったツール使用」 › ツール定義と厳格な入力](../../courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md#テーマ-ツール定義と厳格な入力)
 
 ### Q22 正解 D（4.4 検証と再試行）
 
@@ -601,7 +599,7 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 - B：約束は守れますが、間隔をまだ2倍に延ばせます。
 - D：最長で48時間かかるので、約束を守れません。
 
-根拠：公式試験ガイド、[Academy「評価入門」](../../courses/c4_api/27_introduction-to-evals/README.md)、公式ドキュメント「バッチ処理」
+根拠：公式試験ガイド、[Academy「評価入門」 › 本番で回し続ける](../../courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-本番で回し続ける)、公式ドキュメント「バッチ処理」
 
 ### Q24 正解 A（4.6 レビュー設計）
 
@@ -611,7 +609,7 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 - C：経緯をすべて残すと、かえって生成のときの前提に引きずられます。
 - D：指示を強めても、生成のときの推論が残っている点は同じです。
 
-根拠：公式試験ガイド、[Claude Code 101「コードレビュー」](../../courses/c1_getting-started/02_claude-code-101/07_code-review/README.md)
+根拠：公式試験ガイド、[Claude Code 101「コードレビュー」 › 変更を二度確認する](../../courses/c1_getting-started/02_claude-code-101/07_code-review/02_explanation_memo.md#テーマ-変更を二度確認する)
 
 ### Q25 正解 D（5.1 長い会話）
 
@@ -623,7 +621,7 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 
 根拠：公式試験ガイド
 
-関連：[Claude Code 101「コンテキスト管理」](../../courses/c1_getting-started/02_claude-code-101/06_context-management/README.md)
+関連：[Claude Code 101「コンテキスト管理」 › コンテキストの仕組みと管理の手段](../../courses/c1_getting-started/02_claude-code-101/06_context-management/02_explanation_memo.md#テーマ-コンテキストの仕組みと管理の手段)
 
 ### Q26 正解 A（5.2 エスカレーション）
 
@@ -645,7 +643,7 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 
 根拠：公式試験ガイド
 
-関連：[サブエージェント入門「効果的な設計」](../../courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/README.md)
+関連：[サブエージェント入門「効果的な設計」 › サブエージェントを効果的にする 4 つのパターン](../../courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/02_explanation_memo.md#テーマ-サブエージェントを効果的にする-4-つのパターン)
 
 ### Q28 正解 C（5.4 大規模コードの探索）
 
@@ -657,7 +655,7 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 
 根拠：公式試験ガイド
 
-関連：[Claude Code 101「サブエージェント」](../../courses/c1_getting-started/02_claude-code-101/09_subagents/README.md)、[Claude Code 101「コンテキスト管理」](../../courses/c1_getting-started/02_claude-code-101/06_context-management/README.md)
+関連：[Claude Code 101「サブエージェント」 › 重い調査をサブエージェントに任せる](../../courses/c1_getting-started/02_claude-code-101/09_subagents/02_explanation_memo.md#テーマ-重い調査をサブエージェントに任せる)、[Claude Code 101「コンテキスト管理」 › コンテキストの仕組みと管理の手段](../../courses/c1_getting-started/02_claude-code-101/06_context-management/02_explanation_memo.md#テーマ-コンテキストの仕組みと管理の手段)
 
 ### Q29 正解 C（5.5 人によるレビュー）
 
@@ -667,7 +665,7 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 - B：全体から抜き取る限り、件数の少ない種類は少ししか選ばれず、種類ごとの差も見えません。
 - D：業務に必要な文書を外すことになり、精度の問題は解決しません。
 
-根拠：公式試験ガイド
+根拠：公式試験ガイド、[評価（Evals）入門 › プロンプトを直してから上げる](../../courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-プロンプトを直してから上げる)
 
 ### Q30 正解 D（5.6 出典と不確実性）
 
@@ -679,7 +677,7 @@ JSON Schema は形式を保証しますが、中身の正しさは保証しま�
 
 根拠：公式試験ガイド
 
-関連：[Claude 101「リサーチ」](../../steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/README.md)
+関連：[研究の役割「文献レビューの計画」 › 文献レビューの計画から検証までの流れ](../../steps/s3_roles/09_research/02_plan-your-literature-review/02_explanation_memo.md#テーマ-文献レビューの計画から検証までの流れ)
 
 ---
 

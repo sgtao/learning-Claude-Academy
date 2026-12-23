@@ -39,12 +39,12 @@
      "theme": "委任力と記述力"
     },
     {
-     "dir": "steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects",
-     "theme": "プロジェクト入門（全体）"
+     "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
+     "theme": "ワーキングメモリとステアラビリティ"
     },
     {
-     "dir": "steps/s3_roles/03_operations/02_workflow-improvement-planner",
-     "theme": "ワークフロー改善テンプレートの作り方と使い方"
+     "dir": "courses/c3_ai-fluency/16_ai-fluency-for-builders/00_course-overview",
+     "theme": "委任力と記述力（クリニック待ち時間プロジェクト）"
     }
    ]
   },
@@ -103,18 +103,15 @@
    "summary": "誤ったときの影響と使い道から、どこまで確かめ、いつ人に引き継ぐかを決める。",
    "memos": [
     {
-     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
-     "theme": "倫理的責任とまとめ"
+     "dir": "courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview",
+     "theme": "依頼の書き方と任せる範囲の広げ方"
     },
     {
      "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
      "theme": "特性の衝突と調整された信頼"
-    },
-    {
-     "dir": "steps/s3_roles/09_research/03_verify-statistics-from-raw-data",
-     "theme": "生データで論文の統計を検証する"
     }
-   ]
+   ],
+   "note": "どこで人（専門家）に引き継ぐかを中心に扱う解説メモは見当たりません。上の講義は、リスクに応じた確認と、調整して信頼することを扱います。"
   },
   "2.4": {
    "summary": "読み手と渡し方に合わせて出力を直し、形式を選ぶ（本文、アーティファクト、表、計算結果、文書）。",
@@ -124,8 +121,8 @@
      "theme": "アーティファクトの作り方・直し方・共有の仕方"
     },
     {
-     "dir": "steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills",
-     "theme": "スキルの基本と使い方"
+     "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
+     "theme": "特性の衝突と調整された信頼"
     },
     {
      "dir": "steps/s0_intro/01_claude-ai-learning/01_learning",
@@ -164,9 +161,17 @@
     {
      "dir": "courses/c4_api/27_introduction-to-evals/00_course-overview",
      "theme": "測ってモデルを選ぶ"
+    },
+    {
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/02_your-first-conversation-with-claude",
+     "theme": "最初の会話の進め方"
+    },
+    {
+     "dir": "courses/c4_api/27_introduction-to-evals/00_course-overview",
+     "theme": "プロンプトを直してから上げる"
     }
    ],
-   "note": "モデルとエフォートの選び方を、claude.ai の利用者向けにまとめて扱う解説メモは見当たりません。上の講義は、API で評価してモデルを選ぶ話です。公式の [エフォートの選び方](https://academy.claude.com/tutorials/how-to-select-the-right-effort-setting-for-claude-cowork-and-chat) もあわせて読んでください。"
+   "note": "モデルとエフォートの選び方を、claude.ai の利用者向けにまとめて扱う解説メモは見当たりません。最初の会話の講義はモデルの選び方を、評価の講義は API で比べて決める方法を扱います。公式の [エフォートの選び方](https://academy.claude.com/tutorials/how-to-select-the-right-effort-setting-for-claude-cowork-and-chat) もあわせて読んでください。"
   },
   "3.3": {
    "summary": "長い作業で、やり直す、要約する、プロジェクトに残す、メモリに任せる、を選び、メモリを手入れする。",
@@ -216,10 +221,6 @@
     {
      "dir": "courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview",
      "theme": "データの共有と業務の自動化"
-    },
-    {
-     "dir": "steps/s3_roles/03_operations/02_workflow-improvement-planner",
-     "theme": "ワークフロー改善テンプレートの作り方と使い方"
     }
    ]
   },
@@ -256,8 +257,8 @@
      "theme": "特性の衝突と調整された信頼"
     },
     {
-     "dir": "steps/s1_basics/01_academy-courses-claude-101/01_what-is-claude",
-     "theme": "Claudeの特徴・得意分野・使える場所"
+     "dir": "courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview",
+     "theme": "次トークン予測と知識"
     }
    ]
   },
@@ -322,20 +323,28 @@
     {
      "dir": "courses/c4_api/27_introduction-to-evals/00_course-overview",
      "theme": "本番で回し続ける"
+    },
+    {
+     "dir": "courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview",
+     "theme": "メモリ・指示・自発的な動きによる働き方の形づくり"
+    },
+    {
+     "dir": "courses/c2_products/10_introduction-to-agent-skills/06_troubleshooting-skills",
+     "theme": "スキルの不調を、原因の種類ごとに切り分ける"
     }
    ],
-   "note": "設定が古くなって質が落ちたときの直し方を、まとめて扱う解説メモは見当たりません。上の講義は、関係する部分だけです。"
+   "note": "設定の劣化を全体としてまとめて扱う解説メモは見当たりません。上の講義は、指示、メモリ、スキルなど、それぞれの不調の直し方を扱います。"
   },
   "6.1": {
    "summary": "その使い方が適切か、安全策があればよいか、向かないかを、利用ポリシーや任せる範囲から判断する。",
    "memos": [
     {
-     "dir": "courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview",
-     "theme": "倫理的責任とまとめ"
+     "dir": "courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview",
+     "theme": "データの共有と業務の自動化"
     },
     {
-     "dir": "steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools",
-     "theme": "コネクタの仕組み・接続手順・使い方と安全面"
+     "dir": "steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills",
+     "theme": "スキルの基本と使い方"
     },
     {
      "dir": "courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview",
@@ -353,10 +362,6 @@
     {
      "dir": "courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview",
      "theme": "データの共有と業務の自動化"
-    },
-    {
-     "dir": "steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools",
-     "theme": "コネクタの仕組み・接続手順・使い方と安全面"
     }
    ]
   },

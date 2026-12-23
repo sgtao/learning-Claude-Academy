@@ -408,6 +408,16 @@ function setMode(m){ S.mode = m; if (m==="review") syncReview(); save(); render(
 function setRange(r){ S.range = r; if (S.mode==="review") syncReview(); save(); render(); }
 function setSet(id){ prefs.set = id; useSet(id); if (S.mode==="review") syncReview(); renderDocs(); save(); render(); }
 $("range").addEventListener("change", e => setRange(e.target.value));
+/* 下のボタンは、指を離した時点で動かす。回答の直後は、指が触れている間にページが動くと、iOS がクリックを取り消すため */
+for (const id of ["prev", "skip", "next"]) {
+  let at = null;
+  $(id).addEventListener("touchstart", e => { at = e.touches.length === 1 ? e.touches[0] : null; }, {passive:true});
+  $(id).addEventListener("touchend", e => {
+    const to = e.changedTouches[0];
+    if (!at || Math.hypot(to.clientX - at.clientX, to.clientY - at.clientY) > 10) return;   // 指が動いた＝スクロールの操作
+    at = null; e.preventDefault(); $(id).click();   // preventDefault で、後から来る本物のクリックは起きない
+  });
+}
 $("mdFile").addEventListener("change", async e => { const f = e.target.files[0]; if (f) await openMd(f); e.target.value = ""; });   // 空に戻すと、直した同じファイルをまた選べる
 document.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b || b.disabled) return;

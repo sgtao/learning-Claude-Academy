@@ -7,6 +7,7 @@
 import collections, json, re, subprocess, unittest
 
 import build_exam as b
+import build_topics as topics
 
 PARSER = b.TOOLS / "exam_parser.cjs"
 CONF = json.loads(b.read(b.EXAMS / "sets.json"))
@@ -83,13 +84,19 @@ class ExamTests(unittest.TestCase):
         for _, _, qs in self.each():
             self.assertEqual([q["id"] for q in qs if not re.search(r"^根拠：.+$", q["explain"], re.M)], [])
 
-    def test_links_point_to_readme_in_this_repository(self):
+    def test_links_point_to_memo_themes_in_this_repository(self):
+        """解説のリンクは、解説メモのテーマ見出しへ（README 行きにしない）。印が公開用の HTML にあるかは test_site.py。"""
         for n, _, qs in self.each():
             found = [(q["id"], h) for q in qs for h in re.findall(r"\]\((?!https:)([^)]+)\)", q["explain"])]
-            self.assertGreaterEqual(len({i for i, _ in found}), len(qs) * 0.6, "解説へのリンクがある問題が 6 割に満たない")
+            self.assertGreaterEqual(len({i for i, _ in found}), {"ccar-f": 25, "ccao-f": 58}[n], "解説へのリンクがある問題が減った")
             for i, href in found:
-                path = (b.EXAMS / n / href).resolve()
-                self.assertTrue(href.endswith("/README.md") and path.is_file() and b.ROOT in path.parents, (i, href))
+                file, _, slug = href.partition("#")
+                path = (b.EXAMS / n / file).resolve()
+                self.assertTrue(file.endswith("/02_explanation_memo.md") and path.is_file() and b.ROOT in path.parents, (i, href))
+                md = b.read(path)
+                ids = topics.slugs(md)
+                themes = [ids[x] for x, lv, t in topics.headings(md) if lv == 2 and topics.THEME.match(t)]
+                self.assertIn(slug, themes, (i, href))
 
     def test_counts_in_readme(self):
         top = b.read(b.EXAMS / "README.md")
@@ -115,6 +122,10 @@ class ExamTests(unittest.TestCase):
         self.assertGreaterEqual(max([int(x) for x in re.findall(r"min-height:(\d+)px", foot)] or [0]), 48)
         self.assertRegex(html, r"(?m)^button\{[^}]*touch-action:manipulation")
         self.assertNotIn('behavior:"smooth"', html)
+        for i in ("prev", "skip", "next"):                       # 下の指を離す処理が、実在するボタンを指していること
+            self.assertIn(f'<button id="{i}"', html)
+        # 指が触れている間にスクロールすると、iOS はクリックを取り消すので、下の 3 ボタンは指を離した時点で動かす
+        self.assertRegex(html, r'(?s)for \(const id of \["prev", "skip", "next"\]\).{0,400}"touchend".{0,400}\$\(id\)\.click\(\)')
 
     def test_page_behaviour(self):
         r = node(b.TOOLS / "test_exam_page.cjs")

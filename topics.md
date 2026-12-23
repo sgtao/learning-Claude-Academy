@@ -37,11 +37,11 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### コンテキスト管理（Claude Code 101 レッスン 6）
 
-- [コンテキストの仕組みと管理の手段](courses/c1_getting-started/02_claude-code-101/06_context-management/02_explanation_memo.md#テーマ-コンテキストの仕組みと管理の手段)
+- [コンテキストの仕組みと管理の手段](courses/c1_getting-started/02_claude-code-101/06_context-management/02_explanation_memo.md#テーマ-コンテキストの仕組みと管理の手段)（CCAR-F Q7・Q25・Q28）
 
 ### コードレビュー（Claude Code 101 レッスン 7）
 
-- [変更を二度確認する](courses/c1_getting-started/02_claude-code-101/07_code-review/02_explanation_memo.md#テーマ-変更を二度確認する)
+- [変更を二度確認する](courses/c1_getting-started/02_claude-code-101/07_code-review/02_explanation_memo.md#テーマ-変更を二度確認する)（CCAR-F Q24）
 
 ### CLAUDE.mdファイル（Claude Code 101 レッスン 8）
 
@@ -49,7 +49,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### サブエージェント（Claude Code 101 レッスン 9）
 
-- [重い調査をサブエージェントに任せる](courses/c1_getting-started/02_claude-code-101/09_subagents/02_explanation_memo.md#テーマ-重い調査をサブエージェントに任せる)
+- [重い調査をサブエージェントに任せる](courses/c1_getting-started/02_claude-code-101/09_subagents/02_explanation_memo.md#テーマ-重い調査をサブエージェントに任せる)（CCAR-F Q28）
 
 ### Skills（Claude Code 101 レッスン 10）
 
@@ -57,7 +57,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### MCP（Claude Code 101 レッスン 11）
 
-- [MCP の仕組みと管理](courses/c1_getting-started/02_claude-code-101/11_mcp/02_explanation_memo.md#テーマ-mcp-の仕組みと管理)
+- [MCP の仕組みと管理](courses/c1_getting-started/02_claude-code-101/11_mcp/02_explanation_memo.md#テーマ-mcp-の仕組みと管理)（CCAR-F Q11）
 
 ### フック（Claude Code 101 レッスン 12）
 
@@ -68,12 +68,12 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 - [使い始めと DM での使い方](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/02_explanation_memo.md#テーマ-使い始めと-dm-での使い方)
 - [チャンネルでの使い方と場所の選び方](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/02_explanation_memo.md#テーマ-チャンネルでの使い方と場所の選び方)
 - [メモリ・指示・自発的な動きによる働き方の形づくり](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/02_explanation_memo.md#テーマ-メモリ・指示・自発的な動きによる働き方の形づくり)
-- [依頼の書き方と任せる範囲の広げ方](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/02_explanation_memo.md#テーマ-依頼の書き方と任せる範囲の広げ方)
+- [依頼の書き方と任せる範囲の広げ方](courses/c1_getting-started/04_introduction-to-claude-tag/00_course-overview/02_explanation_memo.md#テーマ-依頼の書き方と任せる範囲の広げ方)（CCAO-F Q7・Q20・Q22）
 
 ### Claude Platform 101（レッスン原本の連結）
 
 - [Claude Platformとは？](courses/c1_getting-started/05_claude-platform-101/00_course-overview/02_explanation_memo.md#テーマ-claude-platformとは)
-- [エージェントに教える](courses/c1_getting-started/05_claude-platform-101/00_course-overview/02_explanation_memo.md#テーマ-エージェントに教える)
+- [エージェントに教える](courses/c1_getting-started/05_claude-platform-101/00_course-overview/02_explanation_memo.md#テーマ-エージェントに教える)（CCAR-F Q1）
 - [エージェントを拡張する](courses/c1_getting-started/05_claude-platform-101/00_course-overview/02_explanation_memo.md#テーマ-エージェントを拡張する)
 - [Managed Agents](courses/c1_getting-started/05_claude-platform-101/00_course-overview/02_explanation_memo.md#テーマ-managed-agents)
 - [Claude Codeで構築する](courses/c1_getting-started/05_claude-platform-101/00_course-overview/02_explanation_memo.md#テーマ-claude-codeで構築する)
@@ -94,7 +94,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### Claudeが実際に従うCLAUDE.mdの書き方（実践Claude Code レッスン 2）
 
-- [CLAUDE.md を引き締めて、従わせる](courses/c2_products/06_claude-code-in-action/02_a-claude-md-that-follows/02_explanation_memo.md#テーマ-claude-md-を引き締めて、従わせる)
+- [CLAUDE.md を引き締めて、従わせる](courses/c2_products/06_claude-code-in-action/02_a-claude-md-that-follows/02_explanation_memo.md#テーマ-claude-md-を引き締めて、従わせる)（CCAR-F Q13）
 
 ### 検証スキル（実践Claude Code レッスン 3）
 
@@ -106,15 +106,15 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### フック（実践Claude Code レッスン 5）
 
-- [フックで、見張らない実行にも守らせる](courses/c2_products/06_claude-code-in-action/05_hooks/02_explanation_memo.md#テーマ-フックで、見張らない実行にも守らせる)
+- [フックで、見張らない実行にも守らせる](courses/c2_products/06_claude-code-in-action/05_hooks/02_explanation_memo.md#テーマ-フックで、見張らない実行にも守らせる)（CCAR-F Q13）
 
 ### スケジュールタスクとヘッドレス（実践Claude Code レッスン 6）
 
-- [繰り返し作業を任せる方法と選び方](courses/c2_products/06_claude-code-in-action/06_routines-and-headless/02_explanation_memo.md#テーマ-繰り返し作業を任せる方法と選び方)
+- [繰り返し作業を任せる方法と選び方](courses/c2_products/06_claude-code-in-action/06_routines-and-headless/02_explanation_memo.md#テーマ-繰り返し作業を任せる方法と選び方)（CCAR-F Q18）
 
 ### GitHub Actionsとコードレビュー（実践Claude Code レッスン 7）
 
-- [プルリクエストで Claude に任せる 2 つの方法](courses/c2_products/06_claude-code-in-action/07_github-actions-and-code-review/02_explanation_memo.md#テーマ-プルリクエストで-claude-に任せる-2-つの方法)
+- [プルリクエストで Claude に任せる 2 つの方法](courses/c2_products/06_claude-code-in-action/07_github-actions-and-code-review/02_explanation_memo.md#テーマ-プルリクエストで-claude-に任せる-2-つの方法)（CCAR-F Q18）
 
 ### 信頼する：無人実行の検証（実践Claude Code レッスン 8）
 
@@ -147,7 +147,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### サブエージェントとは?（サブエージェント入門 レッスン 1）
 
-- [サブエージェントの仕組みと使いどころ](courses/c2_products/09_introduction-to-subagents/01_what-are-subagents/02_explanation_memo.md#テーマ-サブエージェントの仕組みと使いどころ)
+- [サブエージェントの仕組みと使いどころ](courses/c2_products/09_introduction-to-subagents/01_what-are-subagents/02_explanation_memo.md#テーマ-サブエージェントの仕組みと使いどころ)（CCAR-F Q3）
 
 ### サブエージェントを作成する（サブエージェント入門 レッスン 2）
 
@@ -155,11 +155,11 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### 効果的なサブエージェントの設計（サブエージェント入門 レッスン 3）
 
-- [サブエージェントを効果的にする 4 つのパターン](courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/02_explanation_memo.md#テーマ-サブエージェントを効果的にする-4-つのパターン)
+- [サブエージェントを効果的にする 4 つのパターン](courses/c2_products/09_introduction-to-subagents/03_designing-effective-subagents/02_explanation_memo.md#テーマ-サブエージェントを効果的にする-4-つのパターン)（CCAR-F Q10・Q12・Q27）
 
 ### サブエージェントを効果的に使う（サブエージェント入門 レッスン 4）
 
-- [中間作業が重要かで、委任を決める](courses/c2_products/09_introduction-to-subagents/04_using-subagents-effectively/02_explanation_memo.md#テーマ-中間作業が重要かで、委任を決める)
+- [中間作業が重要かで、委任を決める](courses/c2_products/09_introduction-to-subagents/04_using-subagents-effectively/02_explanation_memo.md#テーマ-中間作業が重要かで、委任を決める)（CCAR-F Q2）
 
 ### Agent Skills入門（レッスン原本の連結）
 
@@ -177,7 +177,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### 設定と複数ファイルスキル（Agent Skills入門 レッスン 3）
 
-- [スキルを設定し、複数ファイルで整理する](courses/c2_products/10_introduction-to-agent-skills/03_configuration-and-multi-file-skills/02_explanation_memo.md#テーマ-スキルを設定し、複数ファイルで整理する)
+- [スキルを設定し、複数ファイルで整理する](courses/c2_products/10_introduction-to-agent-skills/03_configuration-and-multi-file-skills/02_explanation_memo.md#テーマ-スキルを設定し、複数ファイルで整理する)（CCAR-F Q14）
 
 ### Skillsとその他のClaude Code機能の比較（Agent Skills入門 レッスン 4）
 
@@ -189,7 +189,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### スキルのトラブルシューティング（Agent Skills入門 レッスン 6）
 
-- [スキルの不調を、原因の種類ごとに切り分ける](courses/c2_products/10_introduction-to-agent-skills/06_troubleshooting-skills/02_explanation_memo.md#テーマ-スキルの不調を、原因の種類ごとに切り分ける)
+- [スキルの不調を、原因の種類ごとに切り分ける](courses/c2_products/10_introduction-to-agent-skills/06_troubleshooting-skills/02_explanation_memo.md#テーマ-スキルの不調を、原因の種類ごとに切り分ける)（CCAO-F Q56）
 
 ### AIネイティブSDLCプレイブック（レッスン原本の連結）
 
@@ -213,7 +213,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### Claude Codeのプランモードをデフォルトの出発点にする（AIネイティブSDLCプレイブック レッスン 4）
 
-- [計画を承認してから実装する](courses/c2_products/11_ai-native-sdlc-playbook/04_plan-mode/02_explanation_memo.md#テーマ-計画を承認してから実装する)
+- [計画を承認してから実装する](courses/c2_products/11_ai-native-sdlc-playbook/04_plan-mode/02_explanation_memo.md#テーマ-計画を承認してから実装する)（CCAR-F Q16）
 
 ### CLAUDE.mdについて（AIネイティブSDLCプレイブック レッスン 5）
 
@@ -229,7 +229,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### Claudeにフィードバックループを与える（AIネイティブSDLCプレイブック レッスン 8）
 
-- [作業を自分で検証する手段を、Claude に与える](courses/c2_products/11_ai-native-sdlc-playbook/08_give-claude-a-feedback-loop/02_explanation_memo.md#テーマ-作業を自分で検証する手段を、claude-に与える)
+- [作業を自分で検証する手段を、Claude に与える](courses/c2_products/11_ai-native-sdlc-playbook/08_give-claude-a-feedback-loop/02_explanation_memo.md#テーマ-作業を自分で検証する手段を、claude-に与える)（CCAR-F Q17）
 
 ### CIにおける継続的評価（AIネイティブSDLCプレイブック レッスン 9）
 
@@ -237,7 +237,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### PRレビューループにおけるAI（AIネイティブSDLCプレイブック レッスン 10）
 
-- [PR レビューを AI と人で分担する](courses/c2_products/11_ai-native-sdlc-playbook/10_ai-in-the-pr-review-loop/02_explanation_memo.md#テーマ-pr-レビューを-ai-と人で分担する)
+- [PR レビューを AI と人で分担する](courses/c2_products/11_ai-native-sdlc-playbook/10_ai-in-the-pr-review-loop/02_explanation_memo.md#テーマ-pr-レビューを-ai-と人で分担する)（CCAR-F Q19）
 
 ### 承認ゲートとしてのフック（AIネイティブSDLCプレイブック レッスン 11）
 
@@ -274,16 +274,16 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 - [全体像とAI活用力の定義](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-全体像とai活用力の定義)
 - [生成AIの基礎と限界](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-生成aiの基礎と限界)
-- [委任力と記述力](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-委任力と記述力)
-- [評価力と記述・評価のループ](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-評価力と記述・評価のループ)
-- [倫理的責任とまとめ](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-倫理的責任とまとめ)
+- [委任力と記述力](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-委任力と記述力)（CCAO-F Q3・Q5・Q25）
+- [評価力と記述・評価のループ](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-評価力と記述・評価のループ)（CCAO-F Q12・Q14・Q17・Q46）
+- [倫理的責任とまとめ](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-倫理的責任とまとめ)（CCAO-F Q21・Q59・Q61・Q62・Q69・Q70）
 
 ### AIの能力と限界（レッスン原本の連結）
 
 - [導入と生成AIの前提](courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview/02_explanation_memo.md#テーマ-導入と生成aiの前提)
-- [次トークン予測と知識](courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview/02_explanation_memo.md#テーマ-次トークン予測と知識)
-- [ワーキングメモリとステアラビリティ](courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview/02_explanation_memo.md#テーマ-ワーキングメモリとステアラビリティ)
-- [特性の衝突と調整された信頼](courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview/02_explanation_memo.md#テーマ-特性の衝突と調整された信頼)
+- [次トークン予測と知識](courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview/02_explanation_memo.md#テーマ-次トークン予測と知識)（CCAO-F Q16・Q18・Q19・Q47）
+- [ワーキングメモリとステアラビリティ](courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview/02_explanation_memo.md#テーマ-ワーキングメモリとステアラビリティ)（CCAO-F Q4・Q5・Q6・Q9・Q10）
+- [特性の衝突と調整された信頼](courses/c3_ai-fluency/14_ai-capabilities-and-limitations/00_course-overview/02_explanation_memo.md#テーマ-特性の衝突と調整された信頼)（CCAO-F Q11・Q23）
 
 ### 効果的な人間とエージェントのチームを構築する（ベータ）（レッスン原本の連結）
 
@@ -331,15 +331,15 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 ### 非営利団体向けAI活用力（レッスン原本の連結）
 
 - [土台：ミッションと4Dフレームワーク](courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/02_explanation_memo.md#テーマ-土台-ミッションと4dフレームワーク)
-- [リサーチと文章作成](courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/02_explanation_memo.md#テーマ-リサーチと文章作成)
-- [プライバシーとデータ分析](courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/02_explanation_memo.md#テーマ-プライバシーとデータ分析)
+- [リサーチと文章作成](courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/02_explanation_memo.md#テーマ-リサーチと文章作成)（CCAO-F Q13）
+- [プライバシーとデータ分析](courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/02_explanation_memo.md#テーマ-プライバシーとデータ分析)（CCAO-F Q63・Q66）
 - [自動化・統合・次のステップ](courses/c3_ai-fluency/22_ai-fluency-for-nonprofits/00_course-overview/02_explanation_memo.md#テーマ-自動化・統合・次のステップ)
 
 ### 中小企業のためのAI活用力（レッスン原本の連結）
 
 - [4Dフレームワークの全体像](courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview/02_explanation_memo.md#テーマ-4dフレームワークの全体像)
 - [AIの限界を試し、リサーチを検証する](courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview/02_explanation_memo.md#テーマ-aiの限界を試し、リサーチを検証する)
-- [データの共有と業務の自動化](courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview/02_explanation_memo.md#テーマ-データの共有と業務の自動化)
+- [データの共有と業務の自動化](courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview/02_explanation_memo.md#テーマ-データの共有と業務の自動化)（CCAO-F Q39・Q40・Q41・Q42）
 - [AI利用ポリシーと実践](courses/c3_ai-fluency/23_ai-fluency-for-small-businesses/00_course-overview/02_explanation_memo.md#テーマ-ai利用ポリシーと実践)
 
 ### 学生向けAI活用力（レッスン原本の連結）
@@ -357,26 +357,26 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 - [プロンプトエンジニアリングとツール使用](courses/c4_api/25_building-with-the-claude-api/00_course-overview/02_explanation_memo.md#テーマ-プロンプトエンジニアリングとツール使用)
 - [RAGとClaudeの機能](courses/c4_api/25_building-with-the-claude-api/00_course-overview/02_explanation_memo.md#テーマ-ragとclaudeの機能)
 - [MCPとClaude Code](courses/c4_api/25_building-with-the-claude-api/00_course-overview/02_explanation_memo.md#テーマ-mcpとclaude-code)
-- [ワークフローとエージェント](courses/c4_api/25_building-with-the-claude-api/00_course-overview/02_explanation_memo.md#テーマ-ワークフローとエージェント)
+- [ワークフローとエージェント](courses/c4_api/25_building-with-the-claude-api/00_course-overview/02_explanation_memo.md#テーマ-ワークフローとエージェント)（CCAR-F Q6）
 
 ### Messages API を使ったツール使用（レッスン原本の連結）
 
-- [ツール定義と厳格な入力](courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md#テーマ-ツール定義と厳格な入力)
-- [並列呼び出しとストリーミング](courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md#テーマ-並列呼び出しとストリーミング)
+- [ツール定義と厳格な入力](courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md#テーマ-ツール定義と厳格な入力)（CCAR-F Q8・Q21）
+- [並列呼び出しとストリーミング](courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md#テーマ-並列呼び出しとストリーミング)（CCAR-F Q9）
 - [Anthropic が提供するツール](courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md#テーマ-anthropic-が提供するツール)
 - [コスト削減と次の一手](courses/c4_api/26_tool-use-with-the-messages-api/00_course-overview/02_explanation_memo.md#テーマ-コスト削減と次の一手)
 
 ### 評価（Evals）入門（レッスン原本の連結）
 
-- [測ってモデルを選ぶ](courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-測ってモデルを選ぶ)
+- [測ってモデルを選ぶ](courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-測ってモデルを選ぶ)（CCAO-F Q30）
 - [小さな評価を作る](courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-小さな評価を作る)
-- [プロンプトを直してから上げる](courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-プロンプトを直してから上げる)
-- [本番で回し続ける](courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-本番で回し続ける)
+- [プロンプトを直してから上げる](courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-プロンプトを直してから上げる)（CCAR-F Q29）
+- [本番で回し続ける](courses/c4_api/27_introduction-to-evals/00_course-overview/02_explanation_memo.md#テーマ-本番で回し続ける)（CCAR-F Q23）
 
 ### Amazon BedrockでのClaude（レッスン原本の連結）
 
 - [APIの操作とプロンプト評価](courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/02_explanation_memo.md#テーマ-apiの操作とプロンプト評価)
-- [プロンプトエンジニアリングとツール使用](courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/02_explanation_memo.md#テーマ-プロンプトエンジニアリングとツール使用)
+- [プロンプトエンジニアリングとツール使用](courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/02_explanation_memo.md#テーマ-プロンプトエンジニアリングとツール使用)（CCAR-F Q20）
 - [RAGとClaudeの機能](courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/02_explanation_memo.md#テーマ-ragとclaudeの機能)
 - [Model Context Protocol](courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/02_explanation_memo.md#テーマ-model-context-protocol)
 - [Claude Codeとエージェント](courses/c4_api/28_claude-with-amazon-bedrock/00_course-overview/02_explanation_memo.md#テーマ-claude-codeとエージェント)
@@ -416,7 +416,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### Claudeをカスタマイズする
 
-- [Claudeを自分仕様にする道具立て](steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/02_explanation_memo.md#テーマ-claudeを自分仕様にする道具立て)
+- [Claudeを自分仕様にする道具立て](steps/s0_intro/03_academy-tutorials/04_customize-claude-cowork/02_explanation_memo.md#テーマ-claudeを自分仕様にする道具立て)（CCAO-F Q28・Q49・Q54・Q57）
 
 -----
 ## ステップ 1：基礎
@@ -427,11 +427,11 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### Claudeとの最初の会話（Claude 101 レッスン 2）
 
-- [最初の会話の進め方](steps/s1_basics/01_academy-courses-claude-101/02_your-first-conversation-with-claude/02_explanation_memo.md#テーマ-最初の会話の進め方)
+- [最初の会話の進め方](steps/s1_basics/01_academy-courses-claude-101/02_your-first-conversation-with-claude/02_explanation_memo.md#テーマ-最初の会話の進め方)（CCAO-F Q1・Q2）
 
 ### より良い結果を得る（Claude 101 レッスン 3）
 
-- [課題への対処・改善の姿勢・Claudeの評価](steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/02_explanation_memo.md#テーマ-課題への対処・改善の姿勢・claudeの評価)
+- [課題への対処・改善の姿勢・Claudeの評価](steps/s1_basics/01_academy-courses-claude-101/03_getting-better-results/02_explanation_memo.md#テーマ-課題への対処・改善の姿勢・claudeの評価)（CCAO-F Q1・Q2・Q3・Q8・Q10・Q15・Q45）
 
 ### デスクトップでClaudeとどのように仕事をするか（Claude 101 レッスン 4）
 
@@ -439,7 +439,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### プロジェクト入門（Claude 101 レッスン 5）
 
-- [プロジェクト入門（全体）](steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/02_explanation_memo.md#テーマ-プロジェクト入門-全体)
+- [プロジェクト入門（全体）](steps/s1_basics/01_academy-courses-claude-101/05_introduction-to-projects/02_explanation_memo.md#テーマ-プロジェクト入門-全体)（CCAO-F Q26・Q33・Q43・Q50・Q51・Q53・Q54・Q55・Q58）
 
 ### アーティファクトで作成する（Claude 101 レッスン 6）
 
@@ -447,11 +447,11 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### スキルを活用する（Claude 101 レッスン 7）
 
-- [スキルの基本と使い方](steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/02_explanation_memo.md#テーマ-スキルの基本と使い方)
+- [スキルの基本と使い方](steps/s1_basics/01_academy-courses-claude-101/07_working-with-skills/02_explanation_memo.md#テーマ-スキルの基本と使い方)（CCAO-F Q28・Q43・Q49・Q60）
 
 ### ツールを接続する（Claude 101 レッスン 8）
 
-- [コネクタの仕組み・接続手順・使い方と安全面](steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/02_explanation_memo.md#テーマ-コネクタの仕組み・接続手順・使い方と安全面)
+- [コネクタの仕組み・接続手順・使い方と安全面](steps/s1_basics/01_academy-courses-claude-101/08_connecting-your-tools/02_explanation_memo.md#テーマ-コネクタの仕組み・接続手順・使い方と安全面)（CCAO-F Q27・Q52）
 
 ### Enterprise Search（Claude 101 レッスン 9）
 
@@ -459,7 +459,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### 深掘り調査のためのリサーチ機能（Claude 101 レッスン 10）
 
-- [リサーチ機能の使いどころと進め方](steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/02_explanation_memo.md#テーマ-リサーチ機能の使いどころと進め方)
+- [リサーチ機能の使いどころと進め方](steps/s1_basics/01_academy-courses-claude-101/10_research-mode-for-deep-dives/02_explanation_memo.md#テーマ-リサーチ機能の使いどころと進め方)（CCAO-F Q27・Q29・Q37）
 
 ### Claudeの活用例：職種別ユースケース（Claude 101 レッスン 11）
 
@@ -547,7 +547,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### 人事：サーベイからアクションプラン（★3）
 
-- [調査回答からPeopleブリーフを作る手順](steps/s3_roles/04_hr/04_engagement-survey-themes/02_explanation_memo.md#テーマ-調査回答からpeopleブリーフを作る手順)
+- [調査回答からPeopleブリーフを作る手順](steps/s3_roles/04_hr/04_engagement-survey-themes/02_explanation_memo.md#テーマ-調査回答からpeopleブリーフを作る手順)（CCAO-F Q64）
 
 ### プロダクトの役割ページ（Claude Academy）
 
@@ -555,7 +555,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### プロダクト：PRD 作成（★1）
 
-- [PRD の下書きを Cowork と作る手順](steps/s3_roles/05_product/02_prd-from-a-one-pager/02_explanation_memo.md#テーマ-prd-の下書きを-cowork-と作る手順)
+- [PRD の下書きを Cowork と作る手順](steps/s3_roles/05_product/02_prd-from-a-one-pager/02_explanation_memo.md#テーマ-prd-の下書きを-cowork-と作る手順)（CCAO-F Q36）
 
 ### プロダクト：フィードバック統合（★2）
 
@@ -619,7 +619,7 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 
 ### 研究：文献レビュー計画（★1）
 
-- [文献レビューの計画から検証までの流れ](steps/s3_roles/09_research/02_plan-your-literature-review/02_explanation_memo.md#テーマ-文献レビューの計画から検証までの流れ)
+- [文献レビューの計画から検証までの流れ](steps/s3_roles/09_research/02_plan-your-literature-review/02_explanation_memo.md#テーマ-文献レビューの計画から検証までの流れ)（CCAR-F Q30）
 
 ### 研究：生データから統計を検証（★2）
 
