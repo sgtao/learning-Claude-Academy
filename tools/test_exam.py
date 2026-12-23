@@ -106,6 +106,16 @@ class ExamTests(unittest.TestCase):
         for path, html in b.outputs().items():
             self.assertEqual(b.read(path), html, path)
 
+    def test_footer_buttons_are_easy_to_tap(self):
+        """スマホで下の「次へ」などが押せること：高さ、safe-area、連打の拡大を防ぐ指定、回答後に滑らかにスクロールしない。"""
+        html = b.read(b.TOOLS / "exam_template.html")
+        self.assertRegex(html, r'<meta name="viewport"[^>]*viewport-fit=cover')
+        foot = "".join(re.findall(r"^nav\.foot(?: button)?\{[^}]*\}", html, re.M))
+        self.assertIn("env(safe-area-inset-bottom)", foot)
+        self.assertGreaterEqual(max([int(x) for x in re.findall(r"min-height:(\d+)px", foot)] or [0]), 48)
+        self.assertRegex(html, r"(?m)^button\{[^}]*touch-action:manipulation")
+        self.assertNotIn('behavior:"smooth"', html)
+
     def test_page_behaviour(self):
         r = node(b.TOOLS / "test_exam_page.cjs")
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)

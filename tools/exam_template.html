@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>__TITLE__</title>
 <style>
 :root{--bg:#f4f5f8;--card:#fff;--ink:#1c2230;--sub:#586075;--line:#d8dce6;--accent:#2f55c8;--accent-ink:#fff;--soft:#eaefff;
@@ -11,9 +11,9 @@
 :root[data-theme="dark"]{--bg:#12141a;--card:#1b1e27;--ink:#e8eaf2;--sub:#a6adc0;--line:#343a4a;--accent:#8faaff;--accent-ink:#10142a;--soft:#252d4a;--ok:#6fd69a;--ok-bg:#163524;--ng:#ff9d96;--ng-bg:#43201f;--warn:#f0c265;--code:#272c39;color-scheme:dark}
 html{font-size:18px}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;line-height:1.75;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;line-height:1.75;overflow-wrap:anywhere;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left)}
 .wrap{max-width:54rem;margin:0 auto;padding:0 1rem}
-button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:.5rem;padding:.35rem .85rem;cursor:pointer;line-height:1.5}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:.5rem;padding:.35rem .85rem;cursor:pointer;line-height:1.5;touch-action:manipulation}
 button:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}
 button:disabled{cursor:default;opacity:.45}
 button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -62,9 +62,9 @@ a{color:var(--accent)}
 .explain{border-left:.3rem solid var(--accent);padding-left:.9rem}
 .explain h3{margin-top:0}
 .explain p{margin:.3rem 0}.explain ul,.info ul,.info ol{margin:.3rem 0;padding-left:1.3rem}
-nav.foot{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:.6rem 0;z-index:2}
+nav.foot{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:.6rem 0 calc(.6rem + env(safe-area-inset-bottom));z-index:2}
 nav.foot .wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem}
-nav.foot button{white-space:nowrap;font-size:min(1rem,4.6vw);padding-left:.2rem;padding-right:.2rem}
+nav.foot button{min-height:48px;white-space:nowrap;font-size:min(1rem,4.6vw);padding-left:.2rem;padding-right:.2rem}
 @media (max-width:34rem){.wrap{padding:0 .6rem}.card{padding:.85rem}}
 .map{display:grid;grid-template-columns:repeat(auto-fill,minmax(3.6rem,1fr));gap:.35rem}
 .map button{padding:.25rem 0;font-size:.85rem}
@@ -257,7 +257,7 @@ function answer(k){
   if (k === Q[id].answer) delete S.wrong[id];
   else { S.wrong[id] = true; if (S.mode !== "review") for (const k in S.sessions) if (k.startsWith("review")) delete S.sessions[k].ans[id]; }
   save(); render();
-  const v = $("verdict"); v.focus({preventScroll:true}); v.scrollIntoView({block:"nearest", behavior:"smooth"});
+  const v = $("verdict"); v.focus({preventScroll:true}); v.scrollIntoView({block:"nearest"});
 }
 function go(pos){ const s = cur(); s.pos = pos; s.result = false; save(); render(); toTop(); }
 function toTop(){ const v = $("view"); if (v.getBoundingClientRect().top < 0) v.scrollIntoView({block:"start"}); }
