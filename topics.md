@@ -275,8 +275,8 @@ CCAO-F の試験ガイドの項目から引くときは、[試験ガイド軸の
 - [全体像とAI活用力の定義](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-全体像とai活用力の定義)
 - [生成AIの基礎と限界](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-生成aiの基礎と限界)
 - [委任力と記述力](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-委任力と記述力)（CCAO-F Q3・Q5・Q25）
-- [評価力と記述・評価のループ](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-評価力と記述・評価のループ)（CCAO-F Q12・Q14・Q17・Q46）
-- [倫理的責任とまとめ](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-倫理的責任とまとめ)（CCAO-F Q21・Q59・Q61・Q62・Q69・Q70）
+- [評価力と記述・評価のループ](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-評価力と記述・評価のループ)（CCAO-F Q12・Q14・Q17）
+- [倫理的責任とまとめ](courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-倫理的責任とまとめ)（CCAO-F Q69）
 
 ### AIの能力と限界（レッスン原本の連結）
 

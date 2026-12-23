@@ -951,8 +951,6 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
 
-関連：[AI Fluency「フレームワークと基礎」 › 倫理的責任とまとめ](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-倫理的責任とまとめ)
-
 ### Q22 正解 B（2.3 確認の深さと引き継ぎ）
 
 時間が足りないときは、誤ったときの影響が大きい箇所から確かめます。確かめられなかった部分を黙って残さないことも大切です。
@@ -1213,7 +1211,7 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 - B：残る1割の誤りが、そのまま外に出ることになる。
 - C：確認と組み合わせれば得られる効果を、見落としている。
 
-根拠：公式試験ガイド、[AI Fluency「フレームワークと基礎」 › 評価力と記述・評価のループ](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-評価力と記述・評価のループ)、【一般知識】一般的な業務知識
+根拠：公式試験ガイド、【一般知識】一般的な業務知識
 
 ### Q47 正解 B（4.4 能力の伝え方）
 
@@ -1353,8 +1351,6 @@ AI は、学習した文章にある「普通」の偏りを受け継ぐこと�
 
 根拠：Anthropic 利用ポリシー
 
-関連：[AI Fluency「フレームワークと基礎」 › 倫理的責任とまとめ](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-倫理的責任とまとめ)
-
 ### Q60 正解 C（6.1 用途の適切さの判断）
 
 Skill には、実行されるコードが含まれることがあります。信頼できる提供元かを確かめ、中身を見て、組織の手続きを踏みます。
@@ -1375,8 +1371,6 @@ Skill には、実行されるコードが含まれることがあります。�
 
 根拠：Anthropic 利用ポリシー、【一般知識】一般的な業務知識
 
-関連：[AI Fluency「フレームワークと基礎」 › 倫理的責任とまとめ](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-倫理的責任とまとめ)
-
 ### Q62 正解 B（6.1 用途の適切さの判断）
 
 1つの提案でも、用途ごとに分けて判断します。個人の症状の解釈は医療の高リスク領域に当たり、適任者の関与なしに任せられません。
@@ -1386,8 +1380,6 @@ Skill には、実行されるコードが含まれることがあります。�
 - D：個人の症状の判断は、誤ると健康に関わる。
 
 根拠：Anthropic 利用ポリシー、公式試験ガイド
-
-関連：[AI Fluency「フレームワークと基礎」 › 倫理的責任とまとめ](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-倫理的責任とまとめ)
 
 ### Q63 正解 A（6.2 データ保護の実践）
 
@@ -1468,8 +1460,6 @@ Skill には、実行されるコードが含まれることがあります。�
 - D：読まずに承認していれば、承認率は質を示さない。
 
 根拠：公式試験ガイド、【一般知識】一般的な業務知識
-
-関連：[AI Fluency「フレームワークと基礎」 › 倫理的責任とまとめ](../../courses/c3_ai-fluency/13_ai-fluency-framework-foundations/00_course-overview/02_explanation_memo.md#テーマ-倫理的責任とまとめ)
 
 ---
 
