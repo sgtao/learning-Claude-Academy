@@ -17,8 +17,10 @@
 | `source_nav.py` | 各ページの `01_source.md` の複製の本文に、toTop の区切り（`-----`／`[toTop](#totoppage)`）を置く。コードブロックの外の「## 」の見出しの直前と、ファイルの末尾だけ（「###」以下とコードの中には置かない。冒頭は変えない）。引数なしは過不足の確認、`--apply [--backup DIR]` で置く、`--strip` で取り除く。何度動かしても同じ。取り除くと元の本文に戻る | `page_readme.py` が呼ぶ。単独でも使える |
 | `catalog.py [--due]` | 公開のサイトマップを取り、台帳の対象の消えた件数と、対象外の件数を報告（`catalog/` に記録）。`--due` は 30 日経過の判定 | 30 日ごと |
 | `upgrade_explained.py <ページのフォルダ>` | 旧版のスキルで作った解説メモの形を、今の版にそろえる（本文は変えない） | 旧版のページを直すとき |
-| `build_exam.py`（`--check`） | 模擬テストの正本 `exams/<名前>/questions.md` から `quiz.html` を作る。ひな形は `exam_template.html` | 問題を直したあと |
-| `test_exam.py` | 模擬テストの問題数・分野の配分・正解の偏り・誤答の解説・`quiz.html` が最新かの検査。壊した入力で不合格になることも確かめる | `build_exam.py` を動かしたあと |
+| `build_exam.py`（`--check`） | 模擬テストの画面 `exams/quiz.html` を作る（ひな形 `exam_template.html`、パーサ、`exams/sets.json`、`questions.md` の写しを 1 つにまとめる）。問題は、開くたびに `questions.md` から読む | 問題・ひな形・パーサを直したあと |
+| `exam_parser.cjs check\|table\|json <questions.md>` | 模擬テストの正本を読むパーサ（画面と検査が同じものを使う）。`check` は書き方の誤りを行番号つきで出す。`table` は正解一覧の表を作る | 問題を直しているとき |
+| `test_exam.py` | 模擬テストの書き方・正解の偏り・解説へのリンク・`quiz.html` が最新か・画面の動作の検査。壊した入力で誤りが出ることも確かめる（Node が要る） | `build_exam.py` を動かしたあと |
+| `test_exam_page.cjs` | 画面の動作の検査（読み込み・写しへの切り替え・リンク・進捗の引き継ぎ）。`test_exam.py` から呼ばれる | ひな形を直したとき |
 | `test_structure.py` | 構造の移行スクリプト（記録として残す）と、表紙の更新の検査（見本の木と実物の木）。作業ログは作らない | 移行スクリプトや `page_readme.py` を直したとき |
 | `test_source_nav.py` | `source_nav.py` の検査。区切りの位置、コードの中に置かないこと、取り除いて元に戻ること、何度でも同じこと、壊した入力で不合格になること。実物 138 本に区切りがそろっていること、check_docs（本文のハッシュ）が 12 PASS のままであること | 検査を直したあと |
 | `test_regen.py` | 新しいページ（scaffold.py の出力の形）を `page_readme.py` が、このリポジトリの形（「## 本文」の行は原本へのリンクだけ、01_source.md に toTop の区切り）にすること。何度でも同じで、すでに直したページは変えないこと。表紙のセクション一覧の `./01_source.md#…` を参照 URL に直すこと。台帳を LF のまま書くこと | `page_readme.py` を直したあと |
