@@ -1,0 +1,7 @@
+{
+  "site": "https://sgtao.github.io/learning-Claude-Academy/",
+  "sets": [
+    {"dir": "ccar-f", "id": "ccar", "short": "CCAR-F", "key": "ccar-quiz-v1", "starts": []},
+    {"dir": "ccao-f", "id": "ccao", "short": "CCAO-F", "key": "ccao-quiz-v1", "starts": [1, 26, 49]}
+  ]
+}

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>__TITLE__</title>
+<style>
+:root{--bg:#f4f5f8;--card:#fff;--ink:#1c2230;--sub:#586075;--line:#d8dce6;--accent:#2f55c8;--accent-ink:#fff;--soft:#eaefff;
+--ok:#136c3a;--ok-bg:#e3f5e9;--ng:#b3261e;--ng-bg:#fdeaea;--warn:#8a5a00;--code:#eef0f5;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12141a;--card:#1b1e27;--ink:#e8eaf2;--sub:#a6adc0;--line:#343a4a;--accent:#8faaff;--accent-ink:#10142a;--soft:#252d4a;--ok:#6fd69a;--ok-bg:#163524;--ng:#ff9d96;--ng-bg:#43201f;--warn:#f0c265;--code:#272c39;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12141a;--card:#1b1e27;--ink:#e8eaf2;--sub:#a6adc0;--line:#343a4a;--accent:#8faaff;--accent-ink:#10142a;--soft:#252d4a;--ok:#6fd69a;--ok-bg:#163524;--ng:#ff9d96;--ng-bg:#43201f;--warn:#f0c265;--code:#272c39;color-scheme:dark}
+html{font-size:18px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;line-height:1.75;overflow-wrap:anywhere;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+.wrap{max-width:54rem;margin:0 auto;padding:0 1rem}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:.5rem;padding:.35rem .85rem;cursor:pointer;line-height:1.5;touch-action:manipulation}
+button:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}
+button:disabled{cursor:default;opacity:.45}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+button.primary:hover:not(:disabled){background:var(--accent);filter:brightness(1.1)}
+h1{font-size:1.25rem;margin:0;line-height:1.4}
+h2{font-size:1.15rem;margin:0 0 .5rem}
+h3{font-size:1rem;margin:1.2rem 0 .4rem}
+code{background:var(--code);padding:.05em .35em;border-radius:.3em;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em}
+header{padding:.9rem 0 .2rem}
+.top{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;justify-content:space-between}
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.85rem;align-items:center}
+.group{display:flex;gap:.25rem;align-items:center}
+.group span{color:var(--sub)}
+.status .group{flex-wrap:wrap}.status button{white-space:nowrap}
+[aria-pressed="true"]{background:var(--soft);border-color:var(--accent);font-weight:700}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin:.8rem 0 0}
+.sets button{font-weight:700;border-width:2px}
+.sets small{display:block;font-weight:400;font-size:.75rem;color:var(--sub)}
+.range{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;font-size:.9rem;margin-bottom:.6rem}
+select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:.5rem;padding:.3rem .5rem;cursor:pointer;max-width:100%}
+select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a{color:var(--accent)}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;margin:.8rem 0}
+.modes button{padding:.55rem .3rem}
+.modes button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.modes small{display:block;font-weight:400;font-size:.75rem}
+.status{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;align-items:center;font-size:.9rem;color:var(--sub)}
+.bar{height:.5rem;background:var(--line);border-radius:1rem;overflow:hidden;margin:.4rem 0 .8rem}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1.2rem;margin-bottom:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem;font-size:.78rem;margin-bottom:.7rem}
+.chips span{border:1px solid var(--line);border-radius:.8rem;padding:.05rem .65rem;color:var(--sub)}
+.chips .no{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+.q{font-size:1.08rem;font-weight:600;margin:0 0 1rem;white-space:pre-line}
+.opts{display:grid;gap:.6rem}
+.opt{display:grid;grid-template-columns:2rem 1fr auto;gap:.7rem;align-items:start;text-align:left;width:100%;padding:.75rem .85rem;border-width:2px}
+.opt:disabled{opacity:1;color:var(--ink)}
+.key{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--code);font-weight:700}
+.opt .mark{font-size:.8rem;font-weight:700;white-space:nowrap}
+.opt.ok{border-color:var(--ok);background:var(--ok-bg)}.opt.ok .mark{color:var(--ok)}.opt.ok .key{background:var(--ok);color:var(--card)}
+.opt.ng{border-color:var(--ng);background:var(--ng-bg)}.opt.ng .mark{color:var(--ng)}.opt.ng .key{background:var(--ng);color:var(--card)}
+@media (max-width:34rem){.opt{grid-template-columns:2rem 1fr}.opt .mark{grid-column:2}}
+.verdict{scroll-margin:1rem 0 12rem;border-radius:.6rem;padding:.6rem .9rem;margin:1rem 0 .8rem;font-weight:700;font-size:1.1rem}
+.verdict.ok{background:var(--ok-bg);color:var(--ok)}.verdict.ng{background:var(--ng-bg);color:var(--ng)}
+.explain{border-left:.3rem solid var(--accent);padding-left:.9rem}
+.explain h3{margin-top:0}
+.explain p{margin:.3rem 0}.explain ul,.info ul,.info ol{margin:.3rem 0;padding-left:1.3rem}
+nav.foot{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:.6rem 0 calc(.6rem + env(safe-area-inset-bottom));z-index:2}
+nav.foot .wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+nav.foot button{min-height:48px;white-space:nowrap;font-size:min(1rem,4.6vw);padding-left:.2rem;padding-right:.2rem}
+@media (max-width:34rem){.wrap{padding:0 .6rem}.card{padding:.85rem}}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(3.6rem,1fr));gap:.35rem}
+.map button{padding:.25rem 0;font-size:.85rem}
+.map .ok{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.map .ng{background:var(--ng-bg);border-color:var(--ng);color:var(--ng)}
+.map [aria-current="true"]{outline:3px solid var(--accent);outline-offset:1px}
+.score{font-size:2.4rem;font-weight:800;line-height:1.3;margin:.2rem 0}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{border-bottom:1px solid var(--line);padding:.4rem .5rem;text-align:left;vertical-align:top}
+.meter{height:.45rem;background:var(--line);border-radius:1rem;min-width:4rem;margin-top:.55rem}
+.meter i{display:block;height:100%;background:var(--ok);border-radius:1rem}
+.flag{color:var(--warn);font-weight:700}
+.wrong{display:grid;gap:.35rem}
+.wrong button{text-align:left}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+details{margin-bottom:1rem}
+summary{cursor:pointer;font-weight:700}
+.note{font-size:.85rem;color:var(--sub)}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;padding:1rem;z-index:10}
+.overlay[hidden]{display:none}
+.dialog{max-width:28rem;width:100%;max-height:90vh;overflow:auto;margin:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.source{display:flex;flex-wrap:wrap;gap:.4rem .8rem;align-items:center;justify-content:space-between;color:var(--sub);font-size:.85rem;margin:.4rem 0}
+.issues summary{color:var(--warn);font-weight:700}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="top">
+    <h1 id="title"></h1>
+    <div class="tools">
+      <div class="group" role="group" aria-label="文字サイズ"><span>文字</span><button id="fminus" aria-label="文字を小さく">A−</button><button id="freset" aria-label="標準の文字サイズに戻す">標準</button><button id="fplus" aria-label="文字を大きく">A＋</button></div>
+      <div class="group" role="group" aria-label="配色"><span>配色</span><button data-theme-set="auto">自動</button><button data-theme-set="light">明</button><button data-theme-set="dark">暗</button></div>
+    </div>
+  </div>
+  <div class="sets" id="sets" role="group" aria-label="問題集の切り替え"></div>
+  <div class="modes" id="modes"></div>
+  <label class="range">出題範囲 <select id="range"></select></label>
+  <p class="note" id="nostore" hidden>この環境ではブラウザに保存できないため、ページを閉じると進捗は消えます。</p>
+  <div class="source"><span id="source"></span><span class="group"><button id="openMd">手元の MD を開く</button><button id="closeMd" hidden>公開の問題に戻す</button></span><input type="file" id="mdFile" accept=".md,.markdown,text/markdown,text/plain" hidden></div>
+  <details class="card info issues" id="issuesBox" hidden><summary id="issuesHead"></summary><div id="issues"></div></details>
+  <div class="status"><span id="stat"></span><span class="group"><button id="toResult">成績を見る</button><button id="restart"></button><button id="resetAll">この問題集をリセット</button></span></div>
+  <div class="bar"><i id="progress"></i></div>
+</header>
+<main class="wrap">
+  <div id="view"></div>
+  <section class="card" id="mapCard"><h2>問題一覧</h2><div class="map" id="map"></div><p class="note">○＝正解　×＝不正解。番号を押すとその問題へ移動します。進捗はこのブラウザに自動保存されます。</p></section>
+  <details class="card info"><summary>この問題集について</summary><div id="about"></div></details>
+  <details class="card info"><summary>復習の進め方</summary><div id="howto"></div></details>
+  <details class="card info" id="refsBox"><summary>参照（解説の根拠）</summary><div id="refs"></div></details>
+</main>
+<nav class="foot" id="foot"><div class="wrap"><button id="prev">← 前へ</button><button id="skip">未回答へ</button><button id="next" class="primary">次へ →</button></div></nav>
+<div class="overlay" id="overlay" hidden><div class="card dialog" role="dialog" aria-modal="true" aria-labelledby="dlgTitle"><h2 id="dlgTitle"></h2><p id="dlgText"></p><div class="actions"><button id="dlgNo">キャンセル</button><button id="dlgYes" class="primary">実行する</button></div></div></div>
+<script>
+__PARSER__
+const DATA = __DATA__;   // site：公開サイトの URL、sets：問題集の設定と、questions.md の写し（md）
+const MODES = {order:["順番に解く",""], shuffle:["シャッフル","問題順を入れ替え"], review:["間違い復習",""]};
+const KEYS = "ABCD", PREFS = "exam-quiz-prefs", SIZES = [14,16,18,20,23,26];
+const $ = id => document.getElementById(id);
+const shuffled = a => { a = a.slice(); for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+const newSession = ids => ({ids, ans:{}, pos:0, result:false});
+let D, Q, ALL, RANGES, S, states = {}, canStore = true, prefs = {size:2, theme:"auto", set:DATA.sets[0].id};
+const ONLINE = location.protocol.startsWith("http"), DEV = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+
+/* ---------- questions.md の読み込み ---------- */
+const hash = t => { let h = 5381; for (const c of t) h = (h*33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
+function setExam(set, md, source){               // 読める問題が 1 つもなければ false（今の問題を残す）
+  const exam = parseExam(md);
+  if (!exam.questions.length) return exam;
+  for (const q of exam.questions) q.fp = hash([q.text, ...q.options, q.answer].join("\n"));   // 直した問題の古い回答を捨てるための印
+  Object.assign(set, exam, {source});
+  return null;
+}
+async function fetchMd(set){
+  const r = await fetch(`${set.dir}/questions.md`, {cache:"no-cache", signal:AbortSignal.timeout(8000)});
+  const t = await r.text();
+  if (!r.ok || !/^# 問題編\s*$/m.test(t)) throw new Error("questions.md を読めません");
+  return t;
+}
+async function loadSets(){
+  await Promise.all(DATA.sets.map(async set => {
+    let failed = null;
+    if (ONLINE) try { failed = setExam(set, await fetchMd(set), "live"); if (!failed) return; } catch(e){ /* 下の写しを使う */ }
+    setExam(set, set.md, "copy");
+    if (failed) set.errors = failed.errors;
+  }));
+}
+async function openMd(file){
+  const text = await file.text(), base = DATA.sets.find(x => new RegExp("^# " + x.short, "m").test(text)) || DATA.sets.find(x => x.id === D.id);   // 題の試験のタブで開く
+  const set = {...base, local:file.name}, failed = setExam(set, text, "local");
+  if (failed) { showIssues(failed, `「${file.name}」を開けませんでした。今の問題はそのままです`); return; }
+  set.key = base.key + ":local";      // 公開の問題の進捗と混ぜない
+  LOCAL[set.id] = set; prefs.set = set.id; reload(set.id);
+}
+const LOCAL = {}, setOf = id => LOCAL[id] || DATA.sets.find(x => x.id === id);
+function reload(id){ useSet(id, true); if (S.mode==="review") syncReview(); renderDocs(); save(); render(); window.scrollTo(0,0); }
+
+function useSet(id, again){
+  D = setOf(id);
+  Q = Object.fromEntries(D.questions.map(q => [q.id, q]));
+  ALL = D.questions.map(q => q.id);
+  RANGES = [{id:"all", name:`全${ALL.length}問`, group:"", ids:ALL},
+    ...D.starts.map((a,n) => { const ids = ALL.filter(i => i >= a && !(i >= D.starts[n+1])); return {id:"p"+(n+1), name:`${n+1}回目（Q${ids[0]}〜Q${ids[ids.length-1]}）`, group:`${D.starts.length}回に分ける`, ids}; }).filter(r => r.ids.length),
+    ...Object.entries(D.domains).map(([d,name]) => { const ids = ALL.filter(i => Q[i].domain==d); return {id:"d"+d, name:`分野${d}：${name}（${ids.length}問）`, group:"分野別", ids}; })];
+  if (again || !states[id]) states[id] = clean(canStore ? read(D.key) : null);
+  S = states[id];
+}
+const rangeOf = () => RANGES.find(r => r.id === S.range);
+const keyOf = (m, r) => r === "all" ? m : m + "@" + r;
+const wrongIn = () => rangeOf().ids.filter(i => S.wrong[i]);
+const makeSession = m => newSession(m==="order" ? rangeOf().ids.slice() : m==="shuffle" ? shuffled(rangeOf().ids) : wrongIn());
+
+/* ---------- 保存 ---------- */
+const fresh = () => ({mode:"order", range:"all", wrong:{}, sessions:{}, kept:{}});   // kept：いま読めない問題の記録（書き誤りを直すと戻る）
+function clean(raw){
+  const b = fresh();
+  if (!raw || typeof raw !== "object") return b;
+  raw = {wrong:{}, sessions:{}, kept:{}, ...raw};
+  for (const i of new Set([...Object.keys(raw.wrong), ...Object.values(raw.sessions).flatMap(s => Object.keys(s && s.ans || {}))])) {   // 読めなくなった問題の記録を、よける
+    if (Q[i]) continue;
+    const k = raw.kept[i] = {fp:raw.fp && raw.fp[i], wrong:!!raw.wrong[i], ans:{}};
+    for (const [key, s] of Object.entries(raw.sessions)) if (s && s.ans && s.ans[i]) k.ans[key] = s.ans[i];
+  }
+  for (const [i, k] of Object.entries(raw.kept)) {                       // 読めるようになった問題の記録を、戻す
+    if (!Q[i]) { b.kept[i] = k; continue; }
+    if (k.fp && k.fp !== Q[i].fp) continue;
+    if (k.wrong) raw.wrong[i] = true;
+    for (const [key, a] of Object.entries(k.ans || {})) {
+      const s = raw.sessions[key] ||= {ids:[], ans:{}, pos:0};
+      if (!s.ids.includes(+i)) s.ids.push(+i);
+      s.ans[i] ||= a;
+    }
+    if (raw.fp) raw.fp[i] = Q[i].fp;
+  }
+  if (MODES[raw.mode]) b.mode = raw.mode;
+  if (RANGES.some(r => r.id === raw.range)) b.range = raw.range;
+  const same = i => Q[i] && (!raw.fp || raw.fp[i] === Q[i].fp);      // 問題文・選択肢・正解が前と同じ（印のない古い記録は、同じとみなす）
+  for (const id of ALL) if (raw.wrong && raw.wrong[id] && same(id)) b.wrong[id] = true;
+  for (const [key, s] of Object.entries(raw.sessions || {})){
+    const [m, rid = "all"] = key.split("@"), r = RANGES.find(x => x.id === rid);
+    if (!MODES[m] || !r || !s || !Array.isArray(s.ids)) continue;
+    const ids = [...new Set(s.ids.filter(i => r.ids.includes(i)))];
+    const here = s.ids[s.pos|0];
+    if (m === "order") ids.splice(0, ids.length, ...r.ids);                              // 増えた問題を、番号の順に入れる
+    else if (m === "shuffle") ids.push(...r.ids.filter(i => !ids.includes(i)));           // 増えた問題は、最後に足す
+    const ans = {};
+    for (const i of ids) if (s.ans && /^[A-D]$/.test(s.ans[i]) && same(i)) ans[i] = s.ans[i];
+    const at = ids.indexOf(here);
+    b.sessions[key] = {ids, ans, pos:Math.max(0, at >= 0 ? at : Math.min(ids.length-1, s.pos|0)), result:!!s.result};
+  }
+  return b;
+}
+const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } };
+function load(){
+  try { localStorage.setItem(PREFS+"-t","1"); localStorage.removeItem(PREFS+"-t"); } catch(e){ canStore = false; }
+  const p = (canStore ? read(PREFS) : null) || {};
+  if (SIZES[p.size]) prefs.size = p.size;
+  if (["auto","light","dark"].includes(p.theme)) prefs.theme = p.theme;
+  if (DATA.sets.some(x => x.id === p.set)) prefs.set = p.set;
+  const want = DATA.sets.find(x => x.dir === new URLSearchParams(location.search).get("set"));   // quiz.html?set=ccao-f
+  if (want) prefs.set = want.id;
+  useSet(prefs.set);
+}
+function save(){
+  S.fp = Object.fromEntries(D.questions.map(q => [q.id, q.fp]));
+  try { localStorage.setItem(D.key, JSON.stringify(S)); localStorage.setItem(PREFS, JSON.stringify(prefs)); }
+  catch(e){ canStore = false; $("nostore").hidden = false; }
+}
+
+/* ---------- ロジック ---------- */
+const cur = () => S.sessions[keyOf(S.mode, S.range)] ||= makeSession(S.mode);
+const stats = s => { const done = s.ids.filter(i => s.ans[i]); return {total:s.ids.length, done:done.length, ok:done.filter(i => s.ans[i]===Q[i].answer).length}; };
+function syncReview(){
+  const key = keyOf("review", S.range), s = cur(), here = s.ids[s.pos], wrong = wrongIn();
+  const added = wrong.filter(i => !s.ans[i]);
+  if (added.length && s.ids.length && s.ids.every(i => s.ans[i])) { S.sessions[key] = newSession(wrong); return; }
+  const ids = s.ids.filter(i => s.ans[i] || S.wrong[i]);
+  const extra = added.filter(i => !ids.includes(i));
+  ids.push(...extra);
+  s.ids = ids;
+  const at = ids.indexOf(here);
+  s.pos = at >= 0 ? at : Math.max(0, Math.min(s.pos, ids.length-1));
+  if (extra.length && s.result) { s.result = false; s.pos = ids.indexOf(extra[0]); }
+}
+function answer(k){
+  const s = cur(), id = s.ids[s.pos];
+  if (s.ans[id]) return;
+  s.ans[id] = k;
+  if (k === Q[id].answer) delete S.wrong[id];
+  else { S.wrong[id] = true; if (S.mode !== "review") for (const k in S.sessions) if (k.startsWith("review")) delete S.sessions[k].ans[id]; }
+  save(); render();
+  const v = $("verdict"); v.focus({preventScroll:true}); v.scrollIntoView({block:"nearest"});
+}
+function go(pos){ const s = cur(); s.pos = pos; s.result = false; save(); render(); toTop(); }
+function toTop(){ const v = $("view"); if (v.getBoundingClientRect().top < 0) v.scrollIntoView({block:"start"}); }
+function showResult(){ cur().result = true; save(); render(); toTop(); }
+function restartMode(){
+  for (const k of Object.values(S.kept)) delete k.ans[keyOf(S.mode, S.range)];
+  S.sessions[keyOf(S.mode, S.range)] = makeSession(S.mode);
+  save(); render(); window.scrollTo(0,0);
+}
+function ask(title, text, yes){
+  $("dlgTitle").textContent = title; $("dlgText").textContent = text; $("overlay").hidden = false; $("dlgNo").focus();
+  $("dlgYes").onclick = () => { $("overlay").hidden = true; yes(); };
+}
+
+/* ---------- 表示 ---------- */
+const esc = t => t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const link = h => h.replace(/https:\/\/[A-Za-z0-9\-._~:\/?#@!$&=+%,;]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+/* [題](行き先)：https と、questions.md からの相対パスだけをリンクにする。相対パスの .md は、公開サイトのページに直す */
+function target(href){
+  if (/^https:\/\//.test(href)) return href;
+  const base = new URL(D.dir + "/questions.md", ONLINE ? location.href : DATA.site + "exams/");
+  let u; try { u = new URL(href, base); } catch(e){ return ""; }
+  if (u.origin !== base.origin || href[0] === "#") return "";              // javascript: や、ほかのサイトへの相対表記は、リンクにしない
+  u.pathname = u.pathname.replace(/\.md$/, "");
+  return u.href;
+}
+const plainText = t => link(esc(t)).replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>");
+const inline = t => t.split(/(`[^`]+`|\[[^\]]+\]\([^()\s]+\))/).map((p,i) => {
+  if (!(i%2)) return plainText(p);
+  if (p[0] === "`") return `<code>${esc(p.slice(1,-1))}</code>`;
+  const [, name, href] = p.match(/^\[([^\]]+)\]\((.+)\)$/), to = target(href);
+  return to ? `<a href="${esc(to).replace(/"/g,"&quot;")}" target="_blank" rel="noopener">${esc(name)}</a>` : esc(name);
+}).join("");
+function md(src){
+  const lines = src.split("\n"); let out = "", list = "", rows = [];
+  const endList = () => { if (list) { out += `</${list}>`; list = ""; } };
+  const endTable = () => {
+    if (!rows.length) return;
+    out += '<div class="tbl"><table>' + rows.filter(r => !/^\|[-| :]+\|$/.test(r)).map((r,i) => "<tr>" + r.slice(1,-1).split("|").map(c => i ? `<td>${inline(c.trim())}</td>` : `<th>${inline(c.trim())}</th>`).join("") + "</tr>").join("") + "</table></div>";
+    rows = [];
+  };
+  for (const l of lines){
+    if (l.startsWith("|")) { endList(); rows.push(l.trim()); continue; }
+    endTable();
+    let m;
+    if ((m = l.match(/^(- |\d+\. )(.*)/))) { const t = m[1]==="- " ? "ul" : "ol"; if (list!==t) { endList(); out += `<${t}>`; list = t; } out += `<li>${inline(m[2])}</li>`; continue; }
+    endList();
+    if ((m = l.match(/^###\s+(.*)/))) out += `<h3>${inline(m[1])}</h3>`;
+    else if (l.trim()) out += `<p>${inline(l)}</p>`;
+  }
+  endList(); endTable(); return out;
+}
+function questionHTML(s){
+  const q = Q[s.ids[s.pos]], a = s.ans[q.id];
+  const opts = q.options.map((o,i) => {
+    const k = KEYS[i]; let cls = "", mark = "";
+    if (a) {
+      if (k === q.answer) { cls = "ok"; mark = k === a ? "○ 正解（あなたの回答）" : "○ 正解"; }
+      else if (k === a) { cls = "ng"; mark = "× あなたの回答"; }
+    }
+    return `<button class="opt ${cls}" data-key="${k}" ${a?"disabled":""}><span class="key">${k}</span><span>${inline(o)}</span><span class="mark">${mark}</span></button>`;
+  }).join("");
+  const last = s.pos === s.ids.length-1;
+  const fb = !a ? "" : `<div class="verdict ${a===q.answer?"ok":"ng"}" id="verdict" tabindex="-1" role="status">${a===q.answer?"○ 正解！":"× 不正解（正解は "+q.answer+"）"}</div>
+    <div class="explain"><h3>正解 ${q.answer}（${q.code} ${inline(q.theme)}）${esc(q.tag)}</h3>${md(q.explain)}</div>
+    <div class="actions"><button class="primary" data-act="${last?"result":"next"}">${last?"成績を見る":"次の問題へ →"}</button></div>`;
+  return `<article class="card"><div class="chips"><span class="no">Q${q.id}</span><span>${s.pos+1} / ${s.ids.length}問目</span><span>分野${q.domain}：${inline(D.domains[q.domain])}</span><span>${inline(/^シナリオ/.test(q.scene) ? q.scene : "場面："+q.scene)}</span>${q.tag?`<span>${esc(q.tag)}</span>`:""}</div>
+    <p class="q">${inline(q.text)}</p><div class="opts">${opts}</div>${fb}</article>`;
+}
+function resultHTML(s){
+  const t = stats(s), pct = t.done ? Math.round(t.ok/t.done*100) : 0;
+  const miss = s.ids.filter(i => s.ans[i] && s.ans[i]!==Q[i].answer);
+  const bySkill = new Set(ALL.map(i => Q[i].code)).size < ALL.length;  // 1スキルに複数問ある問題集
+  const rows = Object.keys(D.domains).map(d => {
+    const x = stats({ids:s.ids.filter(i => Q[i].domain==d), ans:s.ans});
+    if (!x.total) return "";
+    const p = x.done ? Math.round(x.ok/x.done*100) : 0;
+    return `<tr><td>分野${d} ${inline(D.domains[d])}${!bySkill && x.done-x.ok>=2?'<br><span class="flag">▲ 要復習（2問以上ミス）</span>':""}</td><td>${x.ok} / ${x.done}<br><span class="note">全${x.total}問</span></td><td>${x.done?p+"%":"—"}<div class="meter"><i style="width:${p}%"></i></div></td></tr>`;
+  }).join("");
+  let skills = "";
+  if (bySkill){
+    const n = {};
+    for (const i of miss) (n[Q[i].code] ||= []).push(i);
+    const weak = Object.keys(n).filter(c => n[c].length >= 2).sort((a,b) => n[b].length - n[a].length || a.localeCompare(b));
+    skills = `<h3>優先して復習するスキル（2問以上ミス）</h3>` + (weak.length ? `<ul class="skills">${weak.map(c => `<li><span class="flag">▲ ${c} ${inline(Q[n[c][0]].theme)}</span>：${n[c].length}問ミス（${n[c].map(i => "Q"+i).join("、")}）</li>`).join("")}</ul>` : "<p>ありません。</p>");
+  }
+  const left = wrongIn().length;
+  return `<article class="card"><h2>成績：${MODES[S.mode][0]}${t.done<t.total?"（途中経過）":""}</h2><p class="note">${D.short} ／ ${inline(rangeOf().name)}</p>
+    <div class="score">${t.ok} / ${t.done}問正解${t.done?`（${pct}%）`:""}</div><p class="note">回答済み ${t.done} / ${t.total}問。正答率は回答した問題に対する割合です。</p>
+    <h3>分野別の成績</h3><div class="tbl"><table><tr><th>分野</th><th>正解 / 回答</th><th>正答率</th></tr>${rows}</table></div>${skills}
+    <h3>間違えた問題（番号は${bySkill?"スキル":"テーマ"}番号）</h3>${miss.length ? `<div class="wrong">${miss.map(i => `<button data-jump="${s.ids.indexOf(i)}">Q${i}　${Q[i].code} ${inline(Q[i].theme)}（あなた：${s.ans[i]} ／ 正解：${Q[i].answer}）</button>`).join("")}</div>` : "<p>ありません。</p>"}
+    <div class="actions">${t.done<t.total?'<button class="primary" data-act="resume">続きを解く</button>':""}
+    ${S.mode!=="review" && left ? `<button data-act="review">間違い復習へ（${left}問）</button>`:""}
+    ${S.mode==="review" && t.done===t.total && left ? `<button class="primary" data-act="again">残りの${left}問でもう一周</button>`:""}
+    <button data-act="restart">この範囲を最初から</button></div></article>`;
+}
+function showIssues(exam, head){                 // 誤りは全員に、注意は書く人（手元のファイルか、手元のサーバー）にだけ出す
+  const list = [...exam.errors.map(e => ["誤り", e]), ...(D.local || DEV ? exam.warnings.map(e => ["注意", e]) : [])];
+  $("issuesBox").hidden = !list.length; $("issuesBox").open = list.some(([k]) => k === "誤り");
+  $("issuesHead").textContent = `${head}（${list.length}件）`;
+  $("issues").innerHTML = "<ul>" + list.map(([k,e]) => `<li>${k}：${e.line}行目${e.q?` Q${e.q}`:""}　${esc(e.msg)}</li>`).join("") + "</ul>";
+}
+function renderDocs(){
+  $("title").textContent = D.title;
+  $("about").innerHTML = `<p>${inline(D.meta)}</p>` + md(D.about);
+  $("howto").innerHTML = md(D.review);
+  $("refsBox").hidden = !D.refs;
+  $("refs").innerHTML = md(D.refs);
+  document.title = D.title;
+  $("source").textContent = {live:"問題：questions.md の最新の内容", copy:"問題：このページに同梱の写し（最新とは限りません）", local:`問題：手元のファイル「${D.local}」`}[D.source];
+  $("closeMd").hidden = !D.local;
+  showIssues(D, D.source === "local" ? `「${D.local}」に直すところがあります` : D.source === "copy" && ONLINE ? "最新の questions.md を読めず、写しを表示しています" : "questions.md に直すところがあります");
+  const groups = [...new Set(RANGES.map(r => r.group))];
+  $("range").innerHTML = groups.map(g => { const o = RANGES.filter(r => r.group===g).map(r => `<option value="${r.id}">${inline(r.name)}</option>`).join(""); return g ? `<optgroup label="${g}">${o}</optgroup>` : o; }).join("");
+}
+function render(){
+  const s = cur(), t = stats(s), left = wrongIn().length, n = rangeOf().ids.length;
+  MODES.review[1] = "未克服 " + left + "問";
+  MODES.order[1] = n + "問";
+  $("sets").innerHTML = DATA.sets.map(x => setOf(x.id)).map(x => `<button data-set="${x.id}" aria-pressed="${x.id===D.id}">${x.short}<small>予想問題 ${x.questions.length}問</small></button>`).join("");
+  $("modes").innerHTML = Object.entries(MODES).map(([m,[name,d]]) => `<button data-mode="${m}" aria-pressed="${m===S.mode}">${name}<small>${d}</small></button>`).join("");
+  $("range").value = S.range;
+  $("stat").textContent = `回答 ${t.done} / ${t.total}　正解 ${t.ok}`;
+  $("progress").style.width = (t.total ? t.done/t.total*100 : 0) + "%";
+  $("restart").textContent = S.mode==="shuffle" ? "シャッフルし直す" : "最初からやり直す";
+  const empty = !s.ids.length;
+  $("view").innerHTML = empty ? `<article class="card"><h2>復習する問題はありません</h2><p>ほかのモードで間違えた問題が、ここに集まります。復習で正解した問題は、次の周から外れます。</p></article>` : s.result ? resultHTML(s) : questionHTML(s);
+  $("mapCard").hidden = $("foot").hidden = empty;
+  $("toResult").disabled = $("restart").disabled = empty;
+  if (S.mode==="review" && empty) $("restart").disabled = true;
+  $("map").innerHTML = s.ids.map((id,i) => {
+    const a = s.ans[id], c = !a ? "" : a===Q[id].answer ? "ok" : "ng";
+    return `<button class="${c}" data-jump="${i}" aria-current="${!s.result && i===s.pos}" aria-label="Q${id} ${c==="ok"?"正解":c==="ng"?"不正解":"未回答"}">${id}${c==="ok"?"○":c==="ng"?"×":""}</button>`;
+  }).join("");
+  $("prev").disabled = !s.result && s.pos === 0;
+  const last = s.pos === s.ids.length-1;
+  $("next").textContent = s.result ? "問題に戻る" : last ? "成績を見る" : "次へ →";
+  $("skip").disabled = t.done === t.total;
+  document.documentElement.style.fontSize = SIZES[prefs.size] + "px";
+  if (prefs.theme === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = prefs.theme;
+  $("fminus").disabled = prefs.size === 0; $("fplus").disabled = prefs.size === SIZES.length-1;
+  document.querySelectorAll("[data-theme-set]").forEach(b => b.setAttribute("aria-pressed", b.dataset.themeSet === prefs.theme));
+  $("nostore").hidden = canStore;
+}
+
+/* ---------- 操作 ---------- */
+function setMode(m){ S.mode = m; if (m==="review") syncReview(); save(); render(); }
+function setRange(r){ S.range = r; if (S.mode==="review") syncReview(); save(); render(); }
+function setSet(id){ prefs.set = id; useSet(id); if (S.mode==="review") syncReview(); renderDocs(); save(); render(); }
+$("range").addEventListener("change", e => setRange(e.target.value));
+/* 下のボタンは、指を離した時点で動かす。回答の直後は、指が触れている間にページが動くと、iOS がクリックを取り消すため */
+for (const id of ["prev", "skip", "next"]) {
+  let at = null;
+  $(id).addEventListener("touchstart", e => { at = e.touches.length === 1 ? e.touches[0] : null; }, {passive:true});
+  $(id).addEventListener("touchend", e => {
+    const to = e.changedTouches[0];
+    if (!at || Math.hypot(to.clientX - at.clientX, to.clientY - at.clientY) > 10) return;   // 指が動いた＝スクロールの操作
+    at = null; e.preventDefault(); $(id).click();   // preventDefault で、後から来る本物のクリックは起きない
+  });
+}
+$("mdFile").addEventListener("change", async e => { const f = e.target.files[0]; if (f) await openMd(f); e.target.value = ""; });   // 空に戻すと、直した同じファイルをまた選べる
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.disabled) return;
+  const d = b.dataset, s = cur();
+  if (b.id === "openMd") return $("mdFile").click();
+  if (b.id === "closeMd") { delete LOCAL[D.id]; return reload(D.id); }
+  if (d.set) setSet(d.set);
+  else if (d.mode) setMode(d.mode);
+  else if (d.key) answer(d.key);
+  else if (d.jump !== undefined) go(+d.jump);
+  else if (d.themeSet) { prefs.theme = d.themeSet; save(); render(); }
+  else if (d.act === "next") go(s.pos+1);
+  else if (d.act === "result") showResult();
+  else if (d.act === "resume") go(s.ids.findIndex(i => !s.ans[i]));
+  else if (d.act === "review") { setMode("review"); window.scrollTo(0,0); }
+  else if (d.act === "again") restartMode();
+  else if (d.act === "restart" || b.id === "restart") ask("この範囲を最初からにしますか？", `${D.short}の「${MODES[S.mode][0]}・${rangeOf().name}」の回答と位置を消します。間違い復習の対象は残ります。`, restartMode);
+  else if (b.id === "resetAll") ask(`${D.short}の進捗をすべてリセットしますか？`, `${D.short}の全モード・全範囲の進捗と、間違い復習の対象を消します。元に戻せません。ほかの問題集と、文字サイズ・配色の設定は残ります。`, () => { S = states[D.id] = fresh(); save(); render(); window.scrollTo(0,0); });
+  else if (b.id === "dlgNo") $("overlay").hidden = true;
+  else if (b.id === "fminus") { prefs.size--; save(); render(); }
+  else if (b.id === "fplus") { prefs.size++; save(); render(); }
+  else if (b.id === "freset") { prefs.size = 2; save(); render(); }
+  else if (b.id === "toResult") showResult();
+  else if (b.id === "prev") go(s.result ? s.pos : s.pos-1);
+  else if (b.id === "next") { if (s.result) go(s.pos); else if (s.pos === s.ids.length-1) showResult(); else go(s.pos+1); }
+  else if (b.id === "skip") {
+    const n = s.ids.length, from = s.result ? -1 : s.pos;
+    for (let k=1;k<=n;k++){ const i = (from+k+n)%n; if (!s.ans[s.ids[i]]) { go(i); break; } }
+  }
+});
+async function start(){
+  await loadSets();
+  load();
+  if (S.mode === "review") syncReview();
+  renderDocs();
+  render();
+}
+start();
+</script>
+</body>
+</html>

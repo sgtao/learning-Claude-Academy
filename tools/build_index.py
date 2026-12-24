@@ -165,7 +165,7 @@ def add_navigation(text):
 
 def index_text(rows):
     """索引が無いときの、ひな形。今の索引の形（フォルダの見方 → ステップごとの表 → 末尾の注記）。"""
-    L = ["# 学習メモ 索引（Claude Academy）", ""]
+    L = ["# 学習メモ 索引（Claude Academy）", "", "テーマから探すときは、[講義メモの索引（テーマ別）](topics.md)を使います。", ""]
     L += FOLDER_GUIDE.split("\n") + [""]
     for s, rs in step_sections(rows).items():
         name, jp = STEPS[s]

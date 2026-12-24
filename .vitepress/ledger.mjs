@@ -75,6 +75,8 @@ export function buildNav(rows = readLedger()) {
   return [
     { text: '地図', link: '/README' },
     { text: '索引', link: '/00_index' },
+    { text: 'テーマ索引', link: '/topics' },
+    { text: '模擬テスト', link: '/exams/README' },
     { text: 'ステップ', items: Object.entries(dirs).map(([s, d]) => ({ text: STEP_LABEL[s] ?? d, link: `/${d}/README` })) },
   ]
 }
